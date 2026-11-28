@@ -214,6 +214,16 @@ Tudo o que é casado pelo nome tem ajuste manual em `data/<fonte>/overrides.json
   Hilux" serve para o Hilux SW4; "Volvo XC90" não serve para o EX40). Linhas que a busca erra têm a
   fonte escolhida à mão em `data/wikidata/fallback-titles.json` (artigo ou arquivo, com o motivo),
   que vale também quando o Wikidata tem um modelo sem foto com outro nome (EX40 → Volvo XC40).
+- **Motos por modelo:** a família FIPE das motos é larga demais ("CG" é a 125, a 150 e a 160), então
+  as motos sem foto do Wikidata buscam também o modelo: a primeira palavra com o número ("CG 160
+  TITAN" → "CG 160", "WEB 97cc" → "WEB 97"), uma palavra que já o tem ("NX-4") ou duas palavras de
+  nome ("FAT BOB", "990 ADVENTURE"). Vale o artigo da Wikipedia (pt, depois en) ou um arquivo do
+  Commons cujo título tenha a marca e o modelo, com ou sem espaço ("CB500F" serve para "CB 500F"),
+  mas não outro modelo ("NXR 150" não é "NX 150", "CB500X" não é "CB 500"); um número sozinho só
+  vale logo depois da marca ("KTM 890"). Fica em `fallback.json` com a família `moto:<modelo>`, e
+  `fallback-titles.json` aceita a mesma família para corrigir à mão. A foto da família continua na
+  frente quando serve (ela traz a galeria). Rendeu ~90 versões (de 1.244 para 1.335 das 2.049 motos); modelos só do Brasil e recentes (CG 160, XRE 190, Factor, Crosser, Fluo,
+  Shineray XY, Dafra Speed) não têm foto livre nem no Commons nem no Openverse.
 - **Foto por geração:** artigos com uma infobox por geração (pt:Volkswagen Gol tem do G1 ao G6, cada
   uma com foto e anos de produção) dão a cada ano-modelo a foto da sua geração: a de período mais
   curto que cobre o ano, e um ano depois do fim só quando nenhuma cobre o ano em si (Brasil primeiro

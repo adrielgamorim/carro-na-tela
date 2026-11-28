@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { findFallback, titleFits } from "./fallback.ts";
+import { findFallback, findMotorcycleFallback, motorcycleLine, motorcycleTitleFits, titleFits } from "./fallback.ts";
 
 describe("titleFits", () => {
   it("needs the brand and the line's telling word", () => {
@@ -168,5 +168,67 @@ describe("lineLabel", () => {
     expect(lineLabel("SERES", "SERES 3")).toBe("SERES 3");
     expect(lineLabel("JAC", "iEV 40")).toBe("JAC iEV 40");
     expect(lineLabel("VW - VolksWagen", "Fusca")).toBe("Volkswagen Fusca");
+  });
+});
+
+describe("motorcycleLine", () => {
+  it("takes the model with its number, or a two-word name", () => {
+    expect(motorcycleLine("CG 160 TITAN FLEXONE/Ed.Especial 40 Anos")).toBe("CG 160");
+    expect(motorcycleLine("XRE 190/ Flex")).toBe("XRE 190");
+    expect(motorcycleLine("WEB 97cc")).toBe("WEB 97");
+    expect(motorcycleLine("NX-4 FALCON 400")).toBe("NX-4");
+    expect(motorcycleLine("CB 500F")).toBe("CB 500F");
+    expect(motorcycleLine("FAT BOB FXDF")).toBe("FAT BOB");
+    expect(motorcycleLine("990 ADVENTURE")).toBe("990 ADVENTURE");
+    expect(motorcycleLine("1190 RC8 R")).toBeNull();
+    expect(motorcycleLine("SBM 600 T")).toBe("SBM 600");
+  });
+
+  it("gives nothing for a plain word or a trim after it", () => {
+    expect(motorcycleLine("SPEED")).toBeNull();
+    expect(motorcycleLine("TURBO PLUS")).toBe("TURBO PLUS");
+    expect(motorcycleLine("CITY FLEX")).toBeNull();
+    expect(motorcycleLine("T1")).toBeNull();
+  });
+});
+
+describe("motorcycleTitleFits", () => {
+  it("finds the model with or without spaces, alone or before a name", () => {
+    expect(motorcycleTitleFits("Moto Honda Flex Titan CG 150 Mix Fuel Injection 06 2009 Itu.jpg", "HONDA", "CG 150")).toBe(true);
+    expect(motorcycleTitleFits("Honda CB500F@Motodays 2017.jpg", "HONDA", "CB 500F")).toBe(true);
+    expect(motorcycleTitleFits("YamahaXTZLander250.JPG", "YAMAHA", "XTZ 250")).toBe(false);
+    expect(motorcycleTitleFits("Yamaha XTZ250Tenere.jpg", "YAMAHA", "XTZ 250")).toBe(true);
+    expect(motorcycleTitleFits("Harley Davidson Fat Bob 114.jpg", "HARLEY-DAVIDSON", "FAT BOB")).toBe(true);
+  });
+
+  it("rejects other models, other brands and drifting searches", () => {
+    expect(motorcycleTitleFits("Honda NXR 150 Bros 01.jpg", "HONDA", "NX 150")).toBe(false);
+    expect(motorcycleTitleFits("Honda CB500X 2024-05-23.jpg", "HONDA", "CB 500")).toBe(false);
+    expect(motorcycleTitleFits("Honda CG 1600.jpg", "HONDA", "CG 160")).toBe(false);
+    expect(motorcycleTitleFits("Sundown on stations - panoramio.jpg", "SUNDOWN", "WEB 97")).toBe(false);
+    expect(motorcycleTitleFits("Yamaha CG 150.jpg", "HONDA", "CG 150")).toBe(false);
+  });
+});
+
+describe("findMotorcycleFallback", () => {
+  it("takes a Commons file naming the model, searching the glued spelling too", async () => {
+    const { getJson, urls } = fakeApis({ commons: ["File:Honda CB500F@Motodays 2017.jpg"] });
+    const found = await findMotorcycleFallback(getJson, "HONDA", "CB 500F");
+    expect(found?.id).toBe("commons:Honda CB500F@Motodays 2017.jpg");
+    expect(found?.label).toBe("Honda CB 500F");
+    expect(urls.some((url) => url.includes("commons") && url.includes("srsearch"))).toBe(true);
+  });
+
+  it("uses a source chosen by hand for the model", async () => {
+    const { getJson } = fakeApis({});
+    const titles = [{ brand: "HONDA", family: "moto:CG 160", source: "commons:Honda CG 160 Titan.jpg" }];
+    expect((await findMotorcycleFallback(getJson, "HONDA", "CG 160", titles))?.id).toBe("commons:Honda CG 160 Titan.jpg");
+  });
+});
+
+describe("motorcycleTitleFits with a bare number", () => {
+  it("needs the brand right before it", () => {
+    expect(motorcycleTitleFits("Husqvarna 701 Supermoto in Fisciano.jpg", "HUSQVARNA", "701")).toBe(true);
+    expect(motorcycleTitleFits("BIRMINGHAM 24 NOV 1997 SABENA SOBELAIR BOEING 737-400 OO-SBM (15842010114).jpg", "SBM", "400")).toBe(false);
   });
 });

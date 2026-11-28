@@ -120,25 +120,27 @@ interface Summary {
   content_urls?: { desktop?: { page?: string } };
 }
 
+type TitleFit = (title: string) => boolean;
+
 async function fromWikipedia(
   getJson: GetJson,
   lang: "pt" | "en",
-  brand: string,
-  family: string,
+  query: string,
+  fits: TitleFit,
 ): Promise<CatalogModelInfo | null> {
   const params = new URLSearchParams({
     action: "query",
     format: "json",
     formatversion: "2",
     list: "search",
-    srsearch: `${searchBrand(brand)} ${family}`,
+    srsearch: query,
     srlimit: "5",
     srnamespace: "0",
   });
   const search = await getJson<{ query?: { search?: { title: string }[] } }>(
     `https://${lang}.wikipedia.org/w/api.php?${params}`,
   );
-  const title = search.query?.search?.find((hit) => titleFits(hit.title, brand, family))?.title;
+  const title = search.query?.search?.find((hit) => fits(hit.title))?.title;
   return title ? fromArticle(getJson, lang, title) : null;
 }
 
@@ -166,13 +168,18 @@ async function fromArticle(
   };
 }
 
-async function fromCommons(getJson: GetJson, brand: string, family: string): Promise<CatalogModelInfo | null> {
+async function fromCommons(
+  getJson: GetJson,
+  query: string,
+  fits: TitleFit,
+  label: string,
+): Promise<CatalogModelInfo | null> {
   const params = new URLSearchParams({
     action: "query",
     format: "json",
     formatversion: "2",
     list: "search",
-    srsearch: `${searchBrand(brand)} ${family}`,
+    srsearch: query,
     srlimit: "10",
     srnamespace: "6",
   });
@@ -180,19 +187,110 @@ async function fromCommons(getJson: GetJson, brand: string, family: string): Pro
     `https://commons.wikimedia.org/w/api.php?${params}`,
   );
   const hit = search.query?.search?.find(
-    ({ title }) => pictureFile.test(title) && titleFits(title.replace(/^File:/, ""), brand, family),
+    ({ title }) => pictureFile.test(title) && fits(title.replace(/^File:/, "")),
   );
   if (!hit) return null;
   const file = hit.title.replace(/^File:/, "");
   const image = await commonsImage(getJson, file);
   if (!image) return null;
-  return { id: `commons:${file}`, label: lineLabel(brand, family), image };
+  return { id: `commons:${file}`, label, image };
 }
 
 /** "JAC iEV 40"; "SERES 3", not "SERES SERES 3", when the line already starts with the brand. */
 export function lineLabel(brand: string, family: string): string {
   const name = searchBrand(brand);
   return words(family)[0] === words(name).join("") ? family : `${name} ${family}`;
+}
+
+// Words after a motorcycle's name that are engine, fuel or trim, not the model.
+const motorcycleTrimWords = new Set(["FLEX", "MIX", "ABS", "CBS", "EFI", "ES", "ED", "EX", "KS", "SE", "SPECIAL", "EDITION", "BASE"]);
+
+/**
+ * A motorcycle's model, more precise than FIPE's family ("CG" covers the 125,
+ * 150 and 160): the first word with its number ("CG 160 TITAN" → "CG 160",
+ * "WEB 97cc" → "WEB 97"), a word that has one already ("NX-4 FALCON 400" →
+ * "NX-4"), or two words of a name ("FAT BOB FXDF" → "FAT BOB"). Null when the
+ * name gives nothing better than one plain word.
+ */
+export function motorcycleLine(name: string): string | null {
+  const parts = name
+    .replace(/(\d)\s*cc\b/gi, "$1")
+    .split(/[\s/]+/)
+    .filter(Boolean);
+  const [first, second] = parts;
+  if (!first) return null;
+  const nameWord = second !== undefined && /^[A-Za-z]{3,}$/.test(second) && !motorcycleTrimWords.has(second.toUpperCase());
+  // A bare number keeps the name after it: KTM's "990 ADVENTURE" is no "990 Super Duke".
+  // Followed by a code ("1190 RC8"), the number alone would be any of them.
+  if (/^\d+$/.test(first)) return nameWord ? `${first} ${second}` : !second && first.length >= 3 ? first : null;
+  if (/\d/.test(first)) return first.length >= 3 ? first : null;
+  if (!second) return null;
+  if (/^\d/.test(second)) return `${first} ${second}`;
+  return nameWord ? `${first} ${second}` : null;
+}
+
+/**
+ * Whether a title shows that motorcycle: it has the brand, and some run of up
+ * to three of its words reads as the model once spaces go ("Honda Flex Titan
+ * CG 150 Mix" is a "CG 150"; "CB500F" a "CB 500F"), alone or followed by a
+ * name ("XTZ250Tenere"). Not a "Honda NXR 150" for an "NX 150", nor a CB500X
+ * for a "CB 500".
+ */
+export function motorcycleTitleFits(title: string, brand: string, line: string): boolean {
+  if (!titleFits(title, brand, line.split(/\s+/)[0] ?? line)) return false;
+  const target = words(line).join("");
+  const titleWords = words(title.replace(/\.[a-z]+$/i, ""));
+  // A bare number ("KTM 890", "Husqvarna 701") must follow the brand: "SBM 400"
+  // is no Boeing "737-400" registered "OO-SBM".
+  if (/^\d+$/.test(target)) {
+    const brandWords = [brand, ...(brandNames[brand] ?? [])].map(words);
+    return titleWords.some(
+      (word, index) =>
+        word === target &&
+        brandWords.some((name) => name.length > 0 && name.every((part, offset) => titleWords[index - name.length + offset] === part)),
+    );
+  }
+  return titleWords.some((_, start) =>
+    [1, 2, 3].some((count) => {
+      if (start + count > titleWords.length) return false;
+      const run = titleWords.slice(start, start + count).join("");
+      return run === target || (run.startsWith(target) && /^[A-Z]{4,}$/.test(run.slice(target.length)));
+    }),
+  );
+}
+
+/** Key of a motorcycle model's picture in fallback.json, apart from the family's. */
+export const motorcycleFallbackKey = (brand: string, line: string) => fallbackKey(brand, `moto:${line}`);
+
+/**
+ * A motorcycle model's picture: the Wikipedia article (pt, then en), else a
+ * Commons file, whose title names the brand and that model. A hand-picked
+ * source in fallback-titles.json uses the family "moto:<line>".
+ */
+export async function findMotorcycleFallback(
+  getJson: GetJson,
+  brand: string,
+  line: string,
+  titles: FallbackTitle[] = [],
+): Promise<CatalogModelInfo | null> {
+  // FIPE writes most motorcycle brands in capitals: "HONDA" → "Honda", "HARLEY-DAVIDSON" → "Harley-Davidson".
+  const brandName = searchBrand(brand).replace(/\b([A-Z])([A-Z]{3,})\b/g, (_, first: string, rest: string) => first + rest.toLowerCase());
+  const label = `${brandName} ${line}`;
+  const chosen = titles.find((item) => item.brand === brand && item.family === `moto:${line}`);
+  if (chosen) return fromSource(getJson, chosen.source, label);
+  if (wordBrands.has(words(brand).join(""))) return null;
+  const fits = (title: string) => motorcycleTitleFits(title, brand, line);
+  // File names often glue the number to the name ("CB500F"): searched both ways.
+  const glued = `${brandName} ${words(line).join("")}`;
+  const commonsQueries = /\d/.test(line) && glued !== label ? [label, glued] : [label];
+  const found =
+    (await fromWikipedia(getJson, "pt", label, fits)) ?? (await fromWikipedia(getJson, "en", label, fits));
+  if (found) return found;
+  for (const query of commonsQueries) {
+    const file = await fromCommons(getJson, query, fits, label);
+    if (file) return file;
+  }
+  return null;
 }
 
 /**
@@ -230,10 +328,12 @@ export async function findFallback(
   if (wordBrands.has(words(brand).join(""))) return null;
   // "SERES / SERES": the family is just the brand again.
   if (words(family).join("") === words(brand).join("")) return null;
+  const query = `${searchBrand(brand)} ${family}`;
+  const fits = (title: string) => titleFits(title, brand, family);
   return (
-    (await fromWikipedia(getJson, "pt", brand, family)) ??
-    (await fromWikipedia(getJson, "en", brand, family)) ??
-    (commonsWordBrands.has(words(brand).join("")) ? null : await fromCommons(getJson, brand, family))
+    (await fromWikipedia(getJson, "pt", query, fits)) ??
+    (await fromWikipedia(getJson, "en", query, fits)) ??
+    (commonsWordBrands.has(words(brand).join("")) ? null : await fromCommons(getJson, query, fits, lineLabel(brand, family)))
   );
 }
 

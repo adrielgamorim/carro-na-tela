@@ -31,7 +31,13 @@ import type { AutosegFile } from "../seguro/autoseg.ts";
 import { catalogBrand } from "../../src/catalog/brands.ts";
 import type { ModelGeneration } from "../wikidata/generations.ts";
 import type { WikidataDetails } from "../wikidata/details.ts";
-import { fallbackFitsModel, fallbackFitsMotorcycle, fallbackKey } from "../wikidata/fallback.ts";
+import {
+  fallbackFitsModel,
+  fallbackFitsMotorcycle,
+  fallbackKey,
+  motorcycleFallbackKey,
+  motorcycleLine,
+} from "../wikidata/fallback.ts";
 import type { FallbackFile } from "../wikidata/fallback.ts";
 import { createWikidataMatcher, findWikidataOverride } from "../wikidata/match.ts";
 import type { WikidataModel, WikidataOverride } from "../wikidata/match.ts";
@@ -320,21 +326,29 @@ export function buildCatalogIndex(
         years: versionYears(version.y.map(([yearCode]) => yearCode), now),
         motorcycle: infos[version.s]?.category === "motorcycles",
       });
+      const motorcycle = infos[version.s]?.category === "motorcycles";
       const lineKey = fallbackKey(brandName(version), getModelFamily(version.n));
       const lineFallback = wikidata.fallback?.[lineKey] ?? undefined;
-      const fallback =
+      const familyFallback =
         lineFallback &&
-        infos[version.s]?.category === "motorcycles" &&
+        motorcycle &&
         !fallbackFitsMotorcycle(lineFallback.label, version.n, brandName(version), version.a?.displacementCc)
           ? undefined
           : lineFallback;
+      // When the family's picture does not fit, a motorcycle's own model
+      // ("CG 160", searched apart from the family "CG") does by construction.
+      const motorcycleModel = motorcycle && !familyFallback ? motorcycleLine(version.n) : null;
+      const modelFallback = motorcycleModel
+        ? (wikidata.fallback?.[motorcycleFallbackKey(brandName(version), motorcycleModel)] ?? undefined)
+        : undefined;
+      const fallback = familyFallback ?? modelFallback;
       const fromWikidata = model ? toCatalogModel(model, wikidata.details?.[model.id], wikidata.specs?.[model.id]) : undefined;
       // A Wikidata model without an image keeps its text and borrows the
       // line's fallback picture.
       const info = fromWikidata
         ? fromWikidata.image ||
           !fallback?.image ||
-          (!chosenFallbacks.has(lineKey) && !fallbackFitsModel(fallback.label, fromWikidata.label, brandName(version)))
+          (!modelFallback && !chosenFallbacks.has(lineKey) && !fallbackFitsModel(fallback.label, fromWikidata.label, brandName(version)))
           ? fromWikidata
           : { ...fromWikidata, image: fallback.image }
         : findWikidataOverride(wikidata.overrides ?? [], { brand: brandName(version), model: version.n })?.none

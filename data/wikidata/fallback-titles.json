@@ -240,6 +240,12 @@
       "family": "iEV 20",
       "source": "none",
       "reason": "A busca acha o \"JAC iEV 002\", que é um iEV5; não há foto do iEV20."
+    },
+    {
+      "brand": "PIAGGIO",
+      "family": "moto:VESPA 946",
+      "source": "none",
+      "reason": "A busca acha uma Vespa Elettrica com 946 no nome do arquivo, não a 946."
     }
   ]
 }

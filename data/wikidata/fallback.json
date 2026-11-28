@@ -6705,17 +6705,6 @@
  "JAC\niEV 350T": null,
  "JAC\niEV 750V": null,
  "JAC\niEV 1200T": null,
- "BYD\neT3": {
-  "id": "wikipedia:en:BYD M3",
-  "label": "BYD M3",
-  "wikipedia": "https://en.wikipedia.org/wiki/BYD_M3",
-  "image": {
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/BYD_M3_DM_01_--_Auto_China_--_2014-04-23.jpg/500px-BYD_M3_DM_01_--_Auto_China_--_2014-04-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:BYD_M3_DM_01_--_Auto_China_--_2014-04-23.jpg",
-   "artist": "Navigator84",
-   "license": "CC BY-SA 3.0"
-  }
- },
  "SERES\nSERES 3": {
   "id": "commons:Seres 3 IAA 2023 1X7A0354.jpg",
   "label": "SERES 3",
@@ -6747,6 +6736,2469 @@
    "license": "CC BY-SA 4.0"
   }
  },
+ "AVELLOZ\nmoto:AZ 01": null,
+ "AVELLOZ\nmoto:AZ 125": null,
+ "AVELLOZ\nmoto:AZ 160": null,
+ "AVELLOZ\nmoto:AZ 170": null,
+ "BAJAJ\nmoto:DOMINAR 160": null,
+ "BAJAJ\nmoto:DOMINAR 200": null,
+ "BAJAJ\nmoto:DOMINAR 250": null,
+ "BAJAJ\nmoto:DOMINAR 400": {
+  "id": "commons:Moscow, Bajaj Dominar 400 green, Aug 2026 05.jpg",
+  "label": "Bajaj DOMINAR 400",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Moscow%2C_Bajaj_Dominar_400_green%2C_Aug_2026_05.jpg/500px-Moscow%2C_Bajaj_Dominar_400_green%2C_Aug_2026_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Moscow%2C_Bajaj_Dominar_400_green%2C_Aug_2026_05.jpg",
+   "artist": "Retired electrician",
+   "license": "CC0"
+  }
+ },
+ "BMW\nmoto:C 400": null,
+ "BMW\nmoto:F 900": null,
+ "BMW\nmoto:G 310": null,
+ "BMW\nmoto:K 1600": null,
+ "BMW\nmoto:R 1300": null,
+ "BRP\nmoto:can-am Commander": null,
+ "BRP\nmoto:can-am Defender": {
+  "id": "commons:Rideau Canal - BRP Can-Am Defender vehicle 1972.jpg",
+  "label": "BRP can-am Defender",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Rideau_Canal_-_BRP_Can-Am_Defender_vehicle_1972.jpg/500px-Rideau_Canal_-_BRP_Can-Am_Defender_vehicle_1972.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Rideau_Canal_-_BRP_Can-Am_Defender_vehicle_1972.jpg",
+   "artist": "Ahunt",
+   "license": "CC0"
+  }
+ },
+ "BRP\nmoto:can-am Maverick": null,
+ "BRP\nmoto:can-am Outlander": null,
+ "CFMOTO\nmoto:IBEX 450": null,
+ "CFMOTO\nmoto:IBEX 700": null,
+ "DAFRA\nmoto:ADXTG 150": null,
+ "DAFRA\nmoto:ADXTG 300": null,
+ "DAFRA\nmoto:CRUISYM 150": null,
+ "DAFRA\nmoto:CRUISYM 300": null,
+ "DAFRA\nmoto:NH 190": null,
+ "DAFRA\nmoto:NH 300": null,
+ "DAFRA\nmoto:NHX 190": null,
+ "DUCATI\nmoto:HYPERMOTARD 698": {
+  "id": "commons:Ducati Hypermotard 698 Mono RVE at EICMA 2023 - right view - 1.jpg",
+  "label": "Ducati HYPERMOTARD 698",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Ducati_Hypermotard_698_Mono_RVE_at_EICMA_2023_-_right_view_-_1.jpg/500px-Ducati_Hypermotard_698_Mono_RVE_at_EICMA_2023_-_right_view_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ducati_Hypermotard_698_Mono_RVE_at_EICMA_2023_-_right_view_-_1.jpg",
+   "artist": "Earthshaker13",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "FEVER\nmoto:FR110": null,
+ "FEVER\nmoto:FR150": null,
+ "FEVER\nmoto:FR250": null,
+ "HAOJUE\nmoto:BURGMAN ADX": null,
+ "HAOJUE\nmoto:DK 160": null,
+ "HAOJUE\nmoto:DL 160": null,
+ "HAOJUE\nmoto:DR 160": null,
+ "HAOJUE\nmoto:MASTER RIDE": null,
+ "HAOJUE\nmoto:NK 150": null,
+ "HAOJUE\nmoto:NK 160": null,
+ "HARLEY-DAVIDSON\nmoto:CVO ROAD": {
+  "id": "commons:2019 Harley-Davidson CVO Road Glide in Red Pepper & Magnetic Grey With Black Hole.jpg",
+  "label": "Harley-Davidson CVO ROAD",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/2019_Harley-Davidson_CVO_Road_Glide_in_Red_Pepper_%26_Magnetic_Grey_With_Black_Hole.jpg/500px-2019_Harley-Davidson_CVO_Road_Glide_in_Red_Pepper_%26_Magnetic_Grey_With_Black_Hole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:2019_Harley-Davidson_CVO_Road_Glide_in_Red_Pepper_%26_Magnetic_Grey_With_Black_Hole.jpg",
+   "artist": "User:Lightburst",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "HARLEY-DAVIDSON\nmoto:CVO STREET": null,
+ "HARLEY-DAVIDSON\nmoto:FAT BOY": {
+  "id": "wikipedia:en:Harley-Davidson Fat Boy",
+  "label": "Harley-Davidson Fat Boy",
+  "wikipedia": "https://en.wikipedia.org/wiki/Harley-Davidson_Fat_Boy",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Harley_Davidson_Fat_Boy_2018_FLFBS.jpg/500px-Harley_Davidson_Fat_Boy_2018_FLFBS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Harley_Davidson_Fat_Boy_2018_FLFBS.jpg",
+   "artist": "Nitot",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "HARLEY-DAVIDSON\nmoto:HERITAGE CLASSIC": {
+  "id": "commons:Harley-Davidson Heritage Classic parked at Hogs for Hospice, Leamington, Ontario, 2025-08-02.jpg",
+  "label": "Harley-Davidson HERITAGE CLASSIC",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Harley-Davidson_Heritage_Classic_parked_at_Hogs_for_Hospice%2C_Leamington%2C_Ontario%2C_2025-08-02.jpg/500px-Harley-Davidson_Heritage_Classic_parked_at_Hogs_for_Hospice%2C_Leamington%2C_Ontario%2C_2025-08-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Harley-Davidson_Heritage_Classic_parked_at_Hogs_for_Hospice%2C_Leamington%2C_Ontario%2C_2025-08-02.jpg",
+   "artist": "Chris Woodrich",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "HARLEY-DAVIDSON\nmoto:LOW RIDER": {
+  "id": "commons:Harley-Davidson Museum May 2024 28 (2024 Low Rider ST).jpg",
+  "label": "Harley-Davidson LOW RIDER",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Harley-Davidson_Museum_May_2024_28_%282024_Low_Rider_ST%29.jpg/500px-Harley-Davidson_Museum_May_2024_28_%282024_Low_Rider_ST%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Harley-Davidson_Museum_May_2024_28_(2024_Low_Rider_ST).jpg",
+   "artist": "Michael Barera",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "HARLEY-DAVIDSON\nmoto:PAN AMERICA": {
+  "id": "wikipedia:en:Harley-Davidson Pan America",
+  "label": "Harley-Davidson Pan America",
+  "wikipedia": "https://en.wikipedia.org/wiki/Harley-Davidson_Pan_America",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Hamburg_Harley_Days_2022_06.jpg/500px-Hamburg_Harley_Days_2022_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Hamburg_Harley_Days_2022_06.jpg",
+   "artist": "Frank Schwichtenberg",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "HARLEY-DAVIDSON\nmoto:ROAD GLIDE": {
+  "id": "commons:Harley-Davidson Road Glide parked at Hogs for Hospice, Leamington, Ontario, 2025-08-02 04.jpg",
+  "label": "Harley-Davidson ROAD GLIDE",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Harley-Davidson_Road_Glide_parked_at_Hogs_for_Hospice%2C_Leamington%2C_Ontario%2C_2025-08-02_04.jpg/500px-Harley-Davidson_Road_Glide_parked_at_Hogs_for_Hospice%2C_Leamington%2C_Ontario%2C_2025-08-02_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Harley-Davidson_Road_Glide_parked_at_Hogs_for_Hospice%2C_Leamington%2C_Ontario%2C_2025-08-02_04.jpg",
+   "artist": "Chris Woodrich",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "HARLEY-DAVIDSON\nmoto:STREET BOB": {
+  "id": "commons:Harley-Davidson \"Street Bob\".jpg",
+  "label": "Harley-Davidson STREET BOB",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Harley-Davidson_%22Street_Bob%22.jpg/500px-Harley-Davidson_%22Street_Bob%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Harley-Davidson_%22Street_Bob%22.jpg",
+   "artist": "Livioandronico2013",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "HARLEY-DAVIDSON\nmoto:STREET GLIDE": {
+  "id": "commons:Harley-Davidson Street Glide, Petrolia, Ontario, 2026-05-17 02.jpg",
+  "label": "Harley-Davidson STREET GLIDE",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Harley-Davidson_Street_Glide%2C_Petrolia%2C_Ontario%2C_2026-05-17_02.jpg/500px-Harley-Davidson_Street_Glide%2C_Petrolia%2C_Ontario%2C_2026-05-17_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Harley-Davidson_Street_Glide%2C_Petrolia%2C_Ontario%2C_2026-05-17_02.jpg",
+   "artist": "Chris Woodrich",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "Hisun\nmoto:Tactic 400i": null,
+ "Hisun\nmoto:Tactic 550": null,
+ "Hisun\nmoto:Tactic 750": null,
+ "HONDA\nmoto:ADV 160": {
+  "id": "commons:2022 Honda ADV160.png",
+  "label": "Honda ADV 160",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/2022_Honda_ADV160.png/500px-2022_Honda_ADV160.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:2022_Honda_ADV160.png",
+   "artist": "Chanokchon",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "HONDA\nmoto:CB 500F": {
+  "id": "commons:Salon de la Moto et du Scooter de Paris 2013 - Honda - CB500F - 006.jpg",
+  "label": "Honda CB 500F",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Salon_de_la_Moto_et_du_Scooter_de_Paris_2013_-_Honda_-_CB500F_-_006.jpg/500px-Salon_de_la_Moto_et_du_Scooter_de_Paris_2013_-_Honda_-_CB500F_-_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Salon_de_la_Moto_et_du_Scooter_de_Paris_2013_-_Honda_-_CB500F_-_006.jpg",
+   "artist": "Thesupermat",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "HONDA\nmoto:CB 500X": {
+  "id": "commons:Honda CB500X 2024-05-23.jpg",
+  "label": "Honda CB 500X",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Honda_CB500X_2024-05-23.jpg/500px-Honda_CB500X_2024-05-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_CB500X_2024-05-23.jpg",
+   "artist": "Wikisympathisant",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "HONDA\nmoto:CG 160": null,
+ "HONDA\nmoto:CRF 250": {
+  "id": "commons:2010 Honda CRF250R at the 2009 Seattle International Motorcycle Show 2.jpg",
+  "label": "Honda CRF 250",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/2010_Honda_CRF250R_at_the_2009_Seattle_International_Motorcycle_Show_2.jpg/500px-2010_Honda_CRF250R_at_the_2009_Seattle_International_Motorcycle_Show_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:2010_Honda_CRF250R_at_the_2009_Seattle_International_Motorcycle_Show_2.jpg",
+   "artist": "Dbratland",
+   "license": "CC BY 3.0"
+  }
+ },
+ "HONDA\nmoto:CRF 300F": null,
+ "HONDA\nmoto:CRF 450": {
+  "id": "commons:Honda CRF 450 Rally.jpg",
+  "label": "Honda CRF 450",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Honda_CRF_450_Rally.jpg/500px-Honda_CRF_450_Rally.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_CRF_450_Rally.jpg",
+   "artist": "MotorideSA",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "HONDA\nmoto:GOLD WING": {
+  "id": "wikipedia:pt:Honda Goldwing",
+  "label": "Honda Goldwing",
+  "description": "Honda Gold Wing é uma motocicleta gran-turismo desenvolvida e fabricada pela Honda. A primeira versão surgiu em Outubro de 1974 e rapidamente se tornou num modelo muito popular no mercado Norte-Americano, no Noroeste Europeu e na Austrália. Durante a sua história, foram introduzidas diversas modificações, tanto no seu desenho como na sua mecânica.",
+  "wikipedia": "https://pt.wikipedia.org/wiki/Honda_Goldwing",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Honda_Gold_Wing_1800_2017.jpg/500px-Honda_Gold_Wing_1800_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_Gold_Wing_1800_2017.jpg",
+   "artist": "Biser Todorov",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "HONDA\nmoto:POP 110i": null,
+ "HONDA\nmoto:TRX 420": {
+  "id": "commons:Honda TRX 420 FM 2012.jpg",
+  "label": "Honda TRX 420",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Honda_TRX_420_FM_2012.jpg/500px-Honda_TRX_420_FM_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_TRX_420_FM_2012.jpg",
+   "artist": "Qwerty242",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "HONDA\nmoto:X-ADV 745": null,
+ "HONDA\nmoto:XRE 190": null,
+ "HONDA\nmoto:CB 300F": null,
+ "HONDA\nmoto:NXR 160": null,
+ "HONDA\nmoto:SAHARA 300": null,
+ "HONDA\nmoto:XR 300L": null,
+ "HUSQVARNA\nmoto:FC 250": null,
+ "HUSQVARNA\nmoto:FC 350": null,
+ "HUSQVARNA\nmoto:FC 450": {
+  "id": "commons:Husqvarna FC 450.jpg",
+  "label": "Husqvarna FC 450",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Husqvarna_FC_450.jpg/500px-Husqvarna_FC_450.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Husqvarna_FC_450.jpg",
+   "artist": "KTM AG",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "HUSQVARNA\nmoto:FE 350": null,
+ "HUSQVARNA\nmoto:FE 450": {
+  "id": "commons:Husqvarna FE 450.jpg",
+  "label": "Husqvarna FE 450",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Husqvarna_FE_450.jpg/500px-Husqvarna_FE_450.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Husqvarna_FE_450.jpg",
+   "artist": "KTM AG",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "HUSQVARNA\nmoto:FE 501": null,
+ "HUSQVARNA\nmoto:TC 125": null,
+ "HUSQVARNA\nmoto:TC 150": null,
+ "HUSQVARNA\nmoto:TC 50": {
+  "id": "commons:Husqvarna TC50.jpg",
+  "label": "Husqvarna TC 50",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Husqvarna_TC50.jpg/500px-Husqvarna_TC50.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Husqvarna_TC50.jpg",
+   "artist": "802xr",
+   "license": "CC BY 4.0"
+  }
+ },
+ "HUSQVARNA\nmoto:TC 65": {
+  "id": "commons:Husqvarna TC65.jpg",
+  "label": "Husqvarna TC 65",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Husqvarna_TC65.jpg/500px-Husqvarna_TC65.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Husqvarna_TC65.jpg",
+   "artist": "802xr",
+   "license": "CC BY 4.0"
+  }
+ },
+ "HUSQVARNA\nmoto:TC 85": null,
+ "HUSQVARNA\nmoto:TE 150": null,
+ "HUSQVARNA\nmoto:TE 250": {
+  "id": "commons:Husqvarna TE 250 2015.JPG",
+  "label": "Husqvarna TE 250",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Husqvarna_TE_250_2015.JPG/500px-Husqvarna_TE_250_2015.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Husqvarna_TE_250_2015.JPG",
+   "artist": "Peprovira",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "HUSQVARNA\nmoto:TE 300": {
+  "id": "commons:Husqvarna TE300.jpg",
+  "label": "Husqvarna TE 300",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Husqvarna_TE300.jpg/500px-Husqvarna_TE300.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Husqvarna_TE300.jpg",
+   "artist": "802xr",
+   "license": "CC BY 4.0"
+  }
+ },
+ "KAWASAKI\nmoto:KLX 110": null,
+ "KAWASAKI\nmoto:KLX 110R": null,
+ "KAWASAKI\nmoto:KLX 230": null,
+ "KAWASAKI\nmoto:KLX 300R": null,
+ "KAWASAKI\nmoto:KX 112": null,
+ "KAWASAKI\nmoto:KX 250": {
+  "id": "commons:Kawasaki KX 250.jpg",
+  "label": "Kawasaki KX 250",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Kawasaki_KX_250.jpg/500px-Kawasaki_KX_250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_KX_250.jpg",
+   "artist": "halseike",
+   "license": "CC BY 2.0"
+  }
+ },
+ "KAWASAKI\nmoto:KX 450": {
+  "id": "commons:Kawasaki KX450 2.jpeg",
+  "label": "Kawasaki KX 450",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Kawasaki_KX450_2.jpeg/500px-Kawasaki_KX450_2.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_KX450_2.jpeg",
+   "artist": "Renthal1969 at English Wikipedia",
+   "license": "Public domain"
+  }
+ },
+ "KAWASAKI\nmoto:NINJA 500": {
+  "id": "commons:Kawasaki Ninja 500.jpg",
+  "label": "Kawasaki NINJA 500",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Kawasaki_Ninja_500.jpg/500px-Kawasaki_Ninja_500.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_500.jpg",
+   "artist": "Kidfly182",
+   "license": "CC BY 4.0"
+  }
+ },
+ "KAWASAKI\nmoto:NINJA 650R": {
+  "id": "wikipedia:en:Kawasaki Ninja 650R",
+  "label": "Kawasaki Ninja 650R",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kawasaki_Ninja_650R",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Kawasaki_Ninja650.jpg/500px-Kawasaki_Ninja650.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja650.jpg",
+   "artist": "Tokumeigakarinoaoshima",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "KAWASAKI\nmoto:Z 1100": null,
+ "KTM\nmoto:ADVENTURE 390": null,
+ "KTM\nmoto:ADVENTURE 890": null,
+ "KTM\nmoto:EXC 150": null,
+ "KTM\nmoto:EXC 300": null,
+ "KTM\nmoto:EXC-F 250": null,
+ "KTM\nmoto:EXC-F 350": null,
+ "KTM\nmoto:EXC-F 450": null,
+ "KTM\nmoto:EXC-F 500": null,
+ "KTM\nmoto:SUPER ADVENTURE": {
+  "id": "wikipedia:en:KTM 1290 Super Adventure",
+  "label": "KTM 1290 Super Adventure",
+  "wikipedia": "https://en.wikipedia.org/wiki/KTM_1290_Super_Adventure",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/KTM_1290_Super_Adventure.jpeg/500px-KTM_1290_Super_Adventure.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:KTM_1290_Super_Adventure.jpeg",
+   "artist": "San Andreas",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "KTM\nmoto:SX 250": null,
+ "KTM\nmoto:SX 300": null,
+ "KTM\nmoto:SX 350": null,
+ "KTM\nmoto:SX 450": null,
+ "KTM\nmoto:SX 65": null,
+ "KTM\nmoto:SX 85": null,
+ "KTM\nmoto:SX-F 250": null,
+ "KTM\nmoto:SX-F 450": {
+  "id": "commons:KTM SX-F 450 - Dungey.jpg",
+  "label": "KTM SX-F 450",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/KTM_SX-F_450_-_Dungey.jpg/500px-KTM_SX-F_450_-_Dungey.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:KTM_SX-F_450_-_Dungey.jpg",
+   "artist": "Desmodromico",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "KYMCO\nmoto:AK 550i": null,
+ "LEVA\nmoto:EG1": null,
+ "LEVA\nmoto:ES1": null,
+ "Mobílli\nmoto:GW12": null,
+ "Mobílli\nmoto:GW12B": null,
+ "MOTOMORINI\nmoto:CALIBRO BAGGER": null,
+ "MOTOMORINI\nmoto:CALIBRO CUSTOM": null,
+ "MOTOMORINI\nmoto:SEIEMMEZZO SCRAMBLE": null,
+ "MOTOMORINI\nmoto:SEIEMMEZZO STREET": null,
+ "MOTOMORINI\nmoto:X-CAPE ALLOY": null,
+ "MOTOMORINI\nmoto:X-CAPE SPOKE": null,
+ "MOTORINO\nmoto:Cappuccino ELETTRICA": null,
+ "MOTORINO\nmoto:Cappuccino Absoluta": null,
+ "MOTORINO\nmoto:Cappuccino Ousada": null,
+ "MOTORINO\nmoto:Cappuccino150": null,
+ "NIU\nmoto:NQI GTS": {
+  "id": "commons:NIU NQi GTS.jpg",
+  "label": "NIU NQI GTS",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/NIU_NQi_GTS.jpg/500px-NIU_NQi_GTS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:NIU_NQi_GTS.jpg",
+   "artist": "Corvettec6r",
+   "license": "CC BY 4.0"
+  }
+ },
+ "NIU\nmoto:NQI Sport": {
+  "id": "commons:Rotterdam - 3016 - 2024.01.07 - Felyx - Niu NQi Sport © Anthony Levrot.jpg",
+  "label": "NIU NQI Sport",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Rotterdam_-_3016_-_2024.01.07_-_Felyx_-_Niu_NQi_Sport_%C2%A9_Anthony_Levrot.jpg/500px-Rotterdam_-_3016_-_2024.01.07_-_Felyx_-_Niu_NQi_Sport_%C2%A9_Anthony_Levrot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Rotterdam_-_3016_-_2024.01.07_-_Felyx_-_Niu_NQi_Sport_%C2%A9_Anthony_Levrot.jpg",
+   "artist": "Anthony Levrot",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "PIAGGIO\nmoto:Liberty150": null,
+ "PIAGGIO\nmoto:MP3": {
+  "id": "wikipedia:en:Piaggio MP3",
+  "label": "Piaggio MP3",
+  "wikipedia": "https://en.wikipedia.org/wiki/Piaggio_MP3",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/17-12-14-Madrid-RalfR-DSCF0973.jpg/500px-17-12-14-Madrid-RalfR-DSCF0973.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:17-12-14-Madrid-RalfR-DSCF0973.jpg",
+   "artist": "Ralf Roletschek",
+   "license": "GFDL 1.2"
+  }
+ },
+ "POLARIS\nmoto:RZR PRO": {
+  "id": "commons:2023 Polaris RZR Pro R.jpg",
+  "label": "Polaris RZR PRO",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/2023_Polaris_RZR_Pro_R.jpg/500px-2023_Polaris_RZR_Pro_R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:2023_Polaris_RZR_Pro_R.jpg",
+   "artist": "Calreyn88",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "POLARIS\nmoto:RZR TRAIL": null,
+ "POLARIS\nmoto:Ranger 1000": {
+  "id": "commons:2021 Polaris Ranger 1000.jpg",
+  "label": "Polaris Ranger 1000",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/2021_Polaris_Ranger_1000.jpg/500px-2021_Polaris_Ranger_1000.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:2021_Polaris_Ranger_1000.jpg",
+   "artist": "DestinationFearFan",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "POLARIS\nmoto:Ranger 500": {
+  "id": "commons:Polaris Ranger 500 Telia.jpg",
+  "label": "Polaris Ranger 500",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Polaris_Ranger_500_Telia.jpg/500px-Polaris_Ranger_500_Telia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Polaris_Ranger_500_Telia.jpg",
+   "artist": "Bene Riobó",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "POLARIS\nmoto:Ranger 570": null,
+ "POLARIS\nmoto:Ranger 570-4": null,
+ "POLARIS\nmoto:Sportsman 570": {
+  "id": "commons:2021 Polaris Sportsman 570.jpg",
+  "label": "Polaris Sportsman 570",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/2021_Polaris_Sportsman_570.jpg/500px-2021_Polaris_Sportsman_570.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:2021_Polaris_Sportsman_570.jpg",
+   "artist": "DestinationFearFan",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "POLARIS\nmoto:XVR XPEDITION": null,
+ "RIGUETE\nmoto:TRC-01": null,
+ "Royal Enfield\nmoto:Classic 350": {
+  "id": "commons:Royal Enfield Classic 350 - Gran Via - Madrid 01.jpg",
+  "label": "Royal Enfield Classic 350",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Royal_Enfield_Classic_350_-_Gran_Via_-_Madrid_01.jpg/500px-Royal_Enfield_Classic_350_-_Gran_Via_-_Madrid_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Royal_Enfield_Classic_350_-_Gran_Via_-_Madrid_01.jpg",
+   "artist": "Javier Perez Montes",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "Royal Enfield\nmoto:Classic 650": null,
+ "Royal Enfield\nmoto:Goan Classic": null,
+ "Royal Enfield\nmoto:Guerrilla 450": {
+  "id": "wikipedia:en:Royal Enfield Guerrilla 450",
+  "label": "Royal Enfield Guerrilla 450",
+  "wikipedia": "https://en.wikipedia.org/wiki/Royal_Enfield_Guerrilla_450",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Royal_Enfield_Guerrilla_450.jpg/500px-Royal_Enfield_Guerrilla_450.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Royal_Enfield_Guerrilla_450.jpg",
+   "artist": "MotorideSA",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "Royal Enfield\nmoto:Himalayan 450": {
+  "id": "commons:Royal Enfield Himalayan 450 Mana Black.jpg",
+  "label": "Royal Enfield Himalayan 450",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Royal_Enfield_Himalayan_450_Mana_Black.jpg/500px-Royal_Enfield_Himalayan_450_Mana_Black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Royal_Enfield_Himalayan_450_Mana_Black.jpg",
+   "artist": "MotorideSA",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "Royal Enfield\nmoto:Meteor 350": {
+  "id": "commons:Royal Enfield Meteor 350 in Pune.jpg",
+  "label": "Royal Enfield Meteor 350",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Royal_Enfield_Meteor_350_in_Pune.jpg/500px-Royal_Enfield_Meteor_350_in_Pune.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Royal_Enfield_Meteor_350_in_Pune.jpg",
+   "artist": "Ashwin Baindur",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "Royal Enfield\nmoto:Shotgun 650": {
+  "id": "commons:Royal Enfield Shotgun 650.jpg",
+  "label": "Royal Enfield Shotgun 650",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Royal_Enfield_Shotgun_650.jpg/500px-Royal_Enfield_Shotgun_650.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Royal_Enfield_Shotgun_650.jpg",
+   "artist": "802xr",
+   "license": "CC BY 4.0"
+  }
+ },
+ "SBM\nmoto:DENVER 250": null,
+ "SBM\nmoto:FLASH 250": null,
+ "SBM\nmoto:IRON 250": null,
+ "SBM\nmoto:STORM 200": null,
+ "SBM\nmoto:TITANIUM 250": null,
+ "SHINERAY\nmoto:FREE 150": null,
+ "SHINERAY\nmoto:IRON 250": null,
+ "SHINERAY\nmoto:JEF 170": null,
+ "SHINERAY\nmoto:JET 125": null,
+ "SHINERAY\nmoto:SHI 170": null,
+ "SHINERAY\nmoto:SHI 175": {
+  "id": "commons:Shineray shi 175 efi.jpg",
+  "label": "Shineray SHI 175",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Shineray_shi_175_efi.jpg/500px-Shineray_shi_175_efi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Shineray_shi_175_efi.jpg",
+   "artist": "Guigag1",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "SHINERAY\nmoto:SHI 250": null,
+ "SHINERAY\nmoto:TITANIUM 250": null,
+ "SHINERAY\nmoto:URBAN 150": null,
+ "SHINERAY\nmoto:URBAN LITE": null,
+ "SHINERAY\nmoto:XY 125": null,
+ "SHINERAY\nmoto:XY 150-8": null,
+ "SHINERAY\nmoto:XY 200": null,
+ "SHINERAY\nmoto:XY 250": null,
+ "SHINERAY\nmoto:XY 50-Q": null,
+ "SHINERAY\nmoto:XY 50-Q2": null,
+ "SHINERAY\nmoto:PT-02": null,
+ "SHINERAY\nmoto:PT-03": null,
+ "SHINERAY\nmoto:PT-04": null,
+ "SHINERAY\nmoto:SE-1": null,
+ "SHINERAY\nmoto:SE-2": null,
+ "SHINERAY\nmoto:SHE-S 3000W": null,
+ "SUZUKI\nmoto:DL 1050": {
+  "id": "commons:Suzuki DL1050 V-Strom XT.jpg",
+  "label": "Suzuki DL 1050",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Suzuki_DL1050_V-Strom_XT.jpg/500px-Suzuki_DL1050_V-Strom_XT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_DL1050_V-Strom_XT.jpg",
+   "artist": "Maaj01",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "SUZUKI\nmoto:DL 800": null,
+ "SWM\nmoto:SHI 400": null,
+ "TRIUMPH\nmoto:BONNEVILLE SPEEDMASTER": {
+  "id": "commons:Triumph Bonneville Speedmaster 2026.jpg",
+  "label": "Triumph BONNEVILLE SPEEDMASTER",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Triumph_Bonneville_Speedmaster_2026.jpg/500px-Triumph_Bonneville_Speedmaster_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Triumph_Bonneville_Speedmaster_2026.jpg",
+   "artist": "MotorideSA",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "TRIUMPH\nmoto:DAYTONA 660": {
+  "id": "commons:2026 Triumph Daytona 660.jpg",
+  "label": "Triumph DAYTONA 660",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/2026_Triumph_Daytona_660.jpg/500px-2026_Triumph_Daytona_660.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:2026_Triumph_Daytona_660.jpg",
+   "artist": "Kawasaki ninja 400",
+   "license": "CC0"
+  }
+ },
+ "TRIUMPH\nmoto:SPEED 400": {
+  "id": "commons:Triumph Speed 400.jpg",
+  "label": "Triumph SPEED 400",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Triumph_Speed_400.jpg/500px-Triumph_Speed_400.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Triumph_Speed_400.jpg",
+   "artist": "Corvettec6r",
+   "license": "CC BY 4.0"
+  }
+ },
+ "TRIUMPH\nmoto:THRUXTON 400": null,
+ "TRIUMPH\nmoto:TIGER 1200": {
+  "id": "commons:2023 Triumph Tiger 1200 Rally Pro.jpg",
+  "label": "Triumph TIGER 1200",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/2023_Triumph_Tiger_1200_Rally_Pro.jpg/500px-2023_Triumph_Tiger_1200_Rally_Pro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:2023_Triumph_Tiger_1200_Rally_Pro.jpg",
+   "artist": "Tasjamescullen",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "TRIUMPH\nmoto:TIGER 660": null,
+ "TRIUMPH\nmoto:TRACKER 400": null,
+ "VAMMO\nmoto:CPX 3500W": null,
+ "VAMMO\nmoto:Comfort 4300W": null,
+ "Ventane Motors\nmoto:MILANO 3000W": null,
+ "Ventane Motors\nmoto:ROMA 3000W": null,
+ "Ventane Motors\nmoto:VTX 3000W": null,
+ "Ventane Motors\nmoto:WIND 2000W": null,
+ "VESPA\nmoto:GTV 300": null,
+ "VESPA\nmoto:SXL 150": null,
+ "VESPA\nmoto:VXL 150": null,
+ "VESPA\nmoto:VXL Dual": null,
+ "VOGE\nmoto:DS 525X": null,
+ "VOGE\nmoto:DS 900X": {
+  "id": "commons:Voge DS900X.jpg",
+  "label": "Voge DS 900X",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Voge_DS900X.jpg/500px-Voge_DS900X.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Voge_DS900X.jpg",
+   "artist": "MotorideSA",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "VOGE\nmoto:SR3": null,
+ "VOGE\nmoto:SR4": {
+  "id": "commons:Voge SR4 Max 2026.jpg",
+  "label": "Voge SR4",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Voge_SR4_Max_2026.jpg/500px-Voge_SR4_Max_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Voge_SR4_Max_2026.jpg",
+   "artist": "MotorideSA",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "WATTS\nmoto:W-Trail 12000W": null,
+ "WATTS\nmoto:W125": null,
+ "WATTS\nmoto:W160S": null,
+ "WATTS\nmoto:WS120": null,
+ "YAMAHA\nmoto:FZ25": null,
+ "YAMAHA\nmoto:TRACER 7": null,
+ "YAMAHA\nmoto:TT-R 230": null,
+ "YAMAHA\nmoto:XTZ 250": {
+  "id": "wikipedia:en:Yamaha XTZ 250",
+  "label": "Yamaha XTZ 250",
+  "wikipedia": "https://en.wikipedia.org/wiki/Yamaha_XTZ_250",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/XTZ250Tenere.jpg/500px-XTZ250Tenere.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:XTZ250Tenere.jpg",
+   "artist": "Ashwalk",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "YAMAHA\nmoto:YBR 150": null,
+ "YAMAHA\nmoto:YFZ 450": {
+  "id": "commons:Paris - Salon de la moto 2011 - Yamaha - YFZ 450 - 001.jpg",
+  "label": "Yamaha YFZ 450",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Paris_-_Salon_de_la_moto_2011_-_Yamaha_-_YFZ_450_-_001.jpg/500px-Paris_-_Salon_de_la_moto_2011_-_Yamaha_-_YFZ_450_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Paris_-_Salon_de_la_moto_2011_-_Yamaha_-_YFZ_450_-_001.jpg",
+   "artist": "Thesupermat",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "YAMAHA\nmoto:YZ 85": null,
+ "YAMAHA\nmoto:FLUO 125": null,
+ "YAMAHA\nmoto:ZR 125": null,
+ "YAMAHA\nmoto:NEOS CONNECTED": null,
+ "YAMAHA\nmoto:FZ15": null,
+ "YAMAHA\nmoto:XTZ 150": null,
+ "ZONTES\nmoto:E 350": null,
+ "ZONTES\nmoto:G 368": null,
+ "ZONTES\nmoto:GK 350": {
+  "id": "commons:Zontes GK350.jpg",
+  "label": "Zontes GK 350",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Zontes_GK350.jpg/500px-Zontes_GK350.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Zontes_GK350.jpg",
+   "artist": "XDVRACE",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "ZONTES\nmoto:R 350": null,
+ "ZONTES\nmoto:S 350": null,
+ "ZONTES\nmoto:T 350": null,
+ "ZONTES\nmoto:V 350": null,
+ "HAOJUE\nmoto:CHOPPER ROAD": null,
+ "HAOJUE\nmoto:DK 150": null,
+ "HAOJUE\nmoto:LINDY 125": null,
+ "Hisun\nmoto:Forge 400I": null,
+ "YAMAHA\nmoto:NEO AUTOMATIC": null,
+ "YAMAHA\nmoto:YBR 125i": null,
+ "YAMAHA\nmoto:YS 150": null,
+ "BMW\nmoto:F 750": null,
+ "BMW\nmoto:F 850": null,
+ "DAFRA\nmoto:APACHE RTR": null,
+ "HAOJUE\nmoto:NEX 115": null,
+ "HAOJUE\nmoto:VR 150": null,
+ "HARLEY-DAVIDSON\nmoto:FAT BOB": {
+  "id": "commons:Harley Davidson Fat Bob 114.jpg",
+  "label": "Harley-Davidson FAT BOB",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Harley_Davidson_Fat_Bob_114.jpg/500px-Harley_Davidson_Fat_Bob_114.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Harley_Davidson_Fat_Bob_114.jpg",
+   "artist": "Sciencia58",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "HARLEY-DAVIDSON\nmoto:ULTRA LIMITED": {
+  "id": "commons:Harley-Davidson Ultra Limited parked at Hogs for Hospice, Leamington, Ontario, 2025-08-02.jpg",
+  "label": "Harley-Davidson ULTRA LIMITED",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Harley-Davidson_Ultra_Limited_parked_at_Hogs_for_Hospice%2C_Leamington%2C_Ontario%2C_2025-08-02.jpg/500px-Harley-Davidson_Ultra_Limited_parked_at_Hogs_for_Hospice%2C_Leamington%2C_Ontario%2C_2025-08-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Harley-Davidson_Ultra_Limited_parked_at_Hogs_for_Hospice%2C_Leamington%2C_Ontario%2C_2025-08-02.jpg",
+   "artist": "Chris Woodrich",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "KAWASAKI\nmoto:KLX 450R": null,
+ "Royal Enfield\nmoto:Himalayan 411": null,
+ "Royal Enfield\nmoto:Scram 411": null,
+ "SHINERAY\nmoto:WORKER 125": null,
+ "SHINERAY\nmoto:WORKER 150": null,
+ "ZONTES\nmoto:R 310": null,
+ "ZONTES\nmoto:T 310": null,
+ "ZONTES\nmoto:V 310": null,
+ "PIAGGIO\nmoto:VESPA CLASSIC": null,
+ "PIAGGIO\nmoto:VESPA CLUB": null,
+ "PIAGGIO\nmoto:VESPA NOTTE": null,
+ "SHINERAY\nmoto:50-Q": null,
+ "VOLTZ\nmoto:EV1": null,
+ "VOLTZ\nmoto:EVS 3000W": null,
+ "APRILIA\nmoto:SXR 160": null,
+ "BULL\nmoto:KHRISMA 50": null,
+ "BULL\nmoto:Eko City": null,
+ "BULL\nmoto:Eko Hunter": null,
+ "BULL\nmoto:Eko Sport": null,
+ "DAFRA\nmoto:HORIZON 150": null,
+ "HUSQVARNA\nmoto:TE 300i": null,
+ "Royal Enfield\nmoto:Classic 500": {
+  "id": "commons:Royal Enfield Classic 500 Limited Edition Tribute Black.jpg",
+  "label": "Royal Enfield Classic 500",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Royal_Enfield_Classic_500_Limited_Edition_Tribute_Black.jpg/500px-Royal_Enfield_Classic_500_Limited_Edition_Tribute_Black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Royal_Enfield_Classic_500_Limited_Edition_Tribute_Black.jpg",
+   "artist": "Fressko",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "Royal Enfield\nmoto:Classic Battle": null,
+ "Royal Enfield\nmoto:Classic Tribute": null,
+ "SHINERAY\nmoto:SUPER SMART": null,
+ "SUPER SOCO\nmoto:CUX 2788W": null,
+ "SUPER SOCO\nmoto:TC 3000W": null,
+ "SUPER SOCO\nmoto:TC Max": {
+  "id": "commons:Super Soco TC Max - negre.jpg",
+  "label": "Super Soco TC Max",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Super_Soco_TC_Max_-_negre.jpg/500px-Super_Soco_TC_Max_-_negre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Super_Soco_TC_Max_-_negre.jpg",
+   "artist": "Herodotptlomeu",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "SUPER SOCO\nmoto:TSX 3000W": null,
+ "BRP\nmoto:Can-am Maverick": null,
+ "BULL\nmoto:BM-S 180": null,
+ "BULL\nmoto:BM-T180": null,
+ "BULL\nmoto:NOW 125": null,
+ "DUCATI\nmoto:XDIAVEL DARK": null,
+ "MOTORINO\nmoto:Velvet 150": null,
+ "SUPER SOCO\nmoto:Change Urban": null,
+ "SUZUKI\nmoto:DL 1000": {
+  "id": "commons:Suzuki DL 1000 V-Strom.JPG",
+  "label": "Suzuki DL 1000",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Suzuki_DL_1000_V-Strom.JPG/500px-Suzuki_DL_1000_V-Strom.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_DL_1000_V-Strom.JPG",
+   "artist": "Addvisor",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "VOLTZ\nmoto:EV01": null,
+ "APRILIA\nmoto:SR 150": null,
+ "APRILIA\nmoto:SR RACE": null,
+ "BEE\nmoto:BEE 200": null,
+ "BEE\nmoto:Monaco 150": null,
+ "BULL\nmoto:Ciclo City": null,
+ "DAFRA\nmoto:CITYCLASS 200i": null,
+ "DAFRA\nmoto:NEXT 300": null,
+ "HARLEY-DAVIDSON\nmoto:CVO LIMITED": null,
+ "HARLEY-DAVIDSON\nmoto:XL 1200NS": null,
+ "HARLEY-DAVIDSON\nmoto:XL 883N": {
+  "id": "commons:Paris - Salon de la moto 2011 - Harley-Davidson - XL 883N Iron 883 - 001.jpg",
+  "label": "Harley-Davidson XL 883N",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Paris_-_Salon_de_la_moto_2011_-_Harley-Davidson_-_XL_883N_Iron_883_-_001.jpg/500px-Paris_-_Salon_de_la_moto_2011_-_Harley-Davidson_-_XL_883N_Iron_883_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Paris_-_Salon_de_la_moto_2011_-_Harley-Davidson_-_XL_883N_Iron_883_-_001.jpg",
+   "artist": "Thesupermat",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "HONDA\nmoto:CRF 230": null,
+ "POLARIS\nmoto:General 1000": null,
+ "Royal Enfield\nmoto:Bullet 500": {
+  "id": "commons:Royal Enfield Bullet 500 G5.jpg",
+  "label": "Royal Enfield Bullet 500",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Royal_Enfield_Bullet_500_G5.jpg/500px-Royal_Enfield_Bullet_500_G5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Royal_Enfield_Bullet_500_G5.jpg",
+   "artist": "motorradphilosophen",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "Royal Enfield\nmoto:Classic Chrome": {
+  "id": "commons:Royal Enfield Classic Chrome 500 EFI.jpg",
+  "label": "Royal Enfield Classic Chrome",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Royal_Enfield_Classic_Chrome_500_EFI.jpg/500px-Royal_Enfield_Classic_Chrome_500_EFI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Royal_Enfield_Classic_Chrome_500_EFI.jpg",
+   "artist": "TTTNIS",
+   "license": "CC0"
+  }
+ },
+ "Royal Enfield\nmoto:Classic Desert": null,
+ "Royal Enfield\nmoto:Classic Gun": null,
+ "Royal Enfield\nmoto:Classic Squadron": null,
+ "Royal Enfield\nmoto:Classic Stealth": null,
+ "Royal Enfield\nmoto:Himalayan Sleet": null,
+ "BEE\nmoto:BEE 50": null,
+ "BRP\nmoto:can-am Spyder": {
+  "id": "commons:BRP Can-Am Spyder RT - side - black.jpg",
+  "label": "BRP can-am Spyder",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/BRP_Can-Am_Spyder_RT_-_side_-_black.jpg/500px-BRP_Can-Am_Spyder_RT_-_side_-_black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:BRP_Can-Am_Spyder_RT_-_side_-_black.jpg",
+   "artist": "Cantons-de-l'Est",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "BULL\nmoto:Café Racer": null,
+ "BULL\nmoto:GTR 250": null,
+ "DUCATI\nmoto:MULTISTRADA 1200": {
+  "id": "wikipedia:en:Ducati Multistrada 1200",
+  "label": "Ducati Multistrada 1200",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ducati_Multistrada_1200",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Ducati_multistrada_1200_ABS.jpg/500px-Ducati_multistrada_1200_ABS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ducati_multistrada_1200_ABS.jpg",
+   "artist": "Keith",
+   "license": "CC BY-SA 2.0"
+  }
+ },
+ "DUCATI\nmoto:SUPER SPORT": {
+  "id": "wikipedia:en:Ducati Supersport",
+  "label": "Ducati Supersport",
+  "wikipedia": "https://en.wikipedia.org/wiki/Ducati_Supersport",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Ducati_900_Superlight.jpg/500px-Ducati_900_Superlight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ducati_900_Superlight.jpg",
+   "artist": "Christopher Page from Indianapolis, USA",
+   "license": "CC BY 2.0"
+  }
+ },
+ "HAOJUE\nmoto:NEX 110": null,
+ "HARLEY-DAVIDSON\nmoto:XL 1200X": null,
+ "KAWASAKI\nmoto:Z 300": null,
+ "MAGRÃO TRICICLOS\nmoto:MT7": null,
+ "MOTORINO\nmoto:Velocette 150": null,
+ "Royal Enfield\nmoto:Classic Pegasus": null,
+ "SUZUKI\nmoto:BURGMAN 650": {
+  "id": "commons:Suzuki Burgman 650 Executive.jpg",
+  "label": "Suzuki BURGMAN 650",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Suzuki_Burgman_650_Executive.jpg/500px-Suzuki_Burgman_650_Executive.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_Burgman_650_Executive.jpg",
+   "artist": "Corvettec6r",
+   "license": "CC BY 4.0"
+  }
+ },
+ "WUYANG\nmoto:WY 48Q-2": null,
+ "DAFRA\nmoto:FIDDLE III": null,
+ "HARLEY-DAVIDSON\nmoto:SPORTSTER 1200": {
+  "id": "commons:Harley-Davidson Sportster 1200 (2004).jpg",
+  "label": "Harley-Davidson SPORTSTER 1200",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Harley-Davidson_Sportster_1200_%282004%29.jpg/500px-Harley-Davidson_Sportster_1200_%282004%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Harley-Davidson_Sportster_1200_(2004).jpg",
+   "artist": "Nomadic Lana",
+   "license": "CC BY 2.0"
+  }
+ },
+ "HARLEY-DAVIDSON\nmoto:XL 1200": {
+  "id": "commons:Harley Davidson XL 1200.JPG",
+  "label": "Harley-Davidson XL 1200",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Harley_Davidson_XL_1200.JPG/500px-Harley_Davidson_XL_1200.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Harley_Davidson_XL_1200.JPG",
+   "artist": "Ad Meskens",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "HONDA\nmoto:CBR 500R": {
+  "id": "commons:Honda cbr 500r 2017.jpg",
+  "label": "Honda CBR 500R",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Honda_cbr_500r_2017.jpg/500px-Honda_cbr_500r_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_cbr_500r_2017.jpg",
+   "artist": "A7N8X",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "HUSQVARNA\nmoto:VITPILEN 701": {
+  "id": "commons:Husqvarna Vitpilen 701.jpg",
+  "label": "Husqvarna VITPILEN 701",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Husqvarna_Vitpilen_701.jpg/500px-Husqvarna_Vitpilen_701.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Husqvarna_Vitpilen_701.jpg",
+   "artist": "KTM AG",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "INDIAN\nmoto:CHIEFTAIN DARK": null,
+ "MOTOCAR\nmoto:MCF-250": null,
+ "Royal Enfield\nmoto:Classic Redditch": null,
+ "SHINERAY\nmoto:BOLT 250": null,
+ "SHINERAY\nmoto:XY 150-5": null,
+ "SHINERAY\nmoto:XY 150-GY": null,
+ "SHINERAY\nmoto:XY 250-6B": null,
+ "TRIUMPH\nmoto:STREET CUP": null,
+ "WUYANG\nmoto:JET+ 50": null,
+ "DAFRA\nmoto:HORIZON 250": null,
+ "DAFRA\nmoto:NEXT 250": null,
+ "DAFRA\nmoto:RIVA 150": null,
+ "DAFRA\nmoto:SUPER 50": null,
+ "DAFRA\nmoto:ZIG 50": null,
+ "DUCATI\nmoto:XDIAVEL 1262": null,
+ "KAWASAKI\nmoto:ER-6N": {
+  "id": "commons:2023-08 Kawasaki ER-6n rear Spain.jpg",
+  "label": "Kawasaki ER-6N",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/2023-08_Kawasaki_ER-6n_rear_Spain.jpg/500px-2023-08_Kawasaki_ER-6n_rear_Spain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:2023-08_Kawasaki_ER-6n_rear_Spain.jpg",
+   "artist": "Wikisympathisant",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "KTM\nmoto:SUPERDUKE 1290": {
+  "id": "commons:KTM Superduke 1290 02.JPG",
+  "label": "KTM SUPERDUKE 1290",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/KTM_Superduke_1290_02.JPG/500px-KTM_Superduke_1290_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:KTM_Superduke_1290_02.JPG",
+   "artist": "Xabi Rome-Hérault",
+   "license": "CC BY 3.0"
+  }
+ },
+ "MOTOCAR\nmoto:MCA-250": null,
+ "Royal Enfield\nmoto:Continental 535": null,
+ "SUZUKI\nmoto:GS 120": null,
+ "SUZUKI\nmoto:GSR 150i": null,
+ "TRAXX\nmoto:JH 150": null,
+ "TRAXX\nmoto:JH 150-7": null,
+ "TRAXX\nmoto:JH 250": null,
+ "TRAXX\nmoto:JL 125-9": null,
+ "TRAXX\nmoto:SKY 50": null,
+ "WUYANG\nmoto:WY 200": null,
+ "YAMAHA\nmoto:YS 250": {
+  "id": "commons:Yamaha Ys 250 Fazer Cinza.jpg",
+  "label": "Yamaha YS 250",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Yamaha_Ys_250_Fazer_Cinza.jpg/500px-Yamaha_Ys_250_Fazer_Cinza.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_Ys_250_Fazer_Cinza.jpg",
+   "artist": "Gabrielvaca9",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "BEE\nmoto:BEE 125": {
+  "id": "commons:Bee 125.JPG",
+  "label": "BEE BEE 125",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Bee_125.JPG/500px-Bee_125.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bee_125.JPG",
+   "artist": "درفش کاویانی",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "DAFRA\nmoto:CITYCOM 300i": null,
+ "DAFRA\nmoto:RIVA Cargo": null,
+ "DAFRA\nmoto:ZIG 100+": null,
+ "DAYANG\nmoto:DY150-28": null,
+ "DAYANG\nmoto:THOR 230": null,
+ "DUCATI\nmoto:HYPERMOTARD 821": {
+  "id": "commons:Ducati Hypermotard 821 2025.jpg",
+  "label": "Ducati HYPERMOTARD 821",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Ducati_Hypermotard_821_2025.jpg/500px-Ducati_Hypermotard_821_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ducati_Hypermotard_821_2025.jpg",
+   "artist": "AVMOTO",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "DUCATI\nmoto:HYPERSTRADA 821": {
+  "id": "commons:Ducati Hyperstrada821.jpg",
+  "label": "Ducati HYPERSTRADA 821",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Ducati_Hyperstrada821.jpg/500px-Ducati_Hyperstrada821.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ducati_Hyperstrada821.jpg",
+   "artist": "Clarkjapan",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "DUCATI\nmoto:MONSTER 821": {
+  "id": "commons:Ducati Monster 821 (1).jpg",
+  "label": "Ducati MONSTER 821",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Ducati_Monster_821_%281%29.jpg/500px-Ducati_Monster_821_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ducati_Monster_821_(1).jpg",
+   "artist": "Cjp24",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "HARLEY-DAVIDSON\nmoto:NIGHT ROD": {
+  "id": "commons:Harley-Davidson Night Rod.JPG",
+  "label": "Harley-Davidson NIGHT ROD",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Harley-Davidson_Night_Rod.JPG/500px-Harley-Davidson_Night_Rod.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Harley-Davidson_Night_Rod.JPG",
+   "artist": "Gomera-b",
+   "license": "CC0"
+  }
+ },
+ "HARLEY-DAVIDSON\nmoto:V-ROD 1250": null,
+ "HONDA\nmoto:LEAD 110": {
+  "id": "wikipedia:pt:Honda Lead 110",
+  "label": "Honda Lead 110",
+  "description": "A Honda Lead 110 foi lançada pela Honda no Brasil em agosto de 2009. Possui injeção eletrônica de combustível e freio com sistema CBS, o que faz com que, ao se acionar o freio traseiro, o freio dianteiro também seja acionado. Outras características do scooter são o freio de estacionamento, que pode ser acionado junto ao manete do freio traseiro.",
+  "wikipedia": "https://pt.wikipedia.org/wiki/Honda_Lead_110",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Honda_Lead_110_Left.JPG/500px-Honda_Lead_110_Left.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_Lead_110_Left.JPG",
+   "artist": "Khaosaming",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "HONDA\nmoto:CG 150": {
+  "id": "commons:Moto Honda Flex Titan CG 150 Mix Fuel Injection 06 2009 Itu.jpg",
+  "label": "Honda CG 150",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Moto_Honda_Flex_Titan_CG_150_Mix_Fuel_Injection_06_2009_Itu.jpg/500px-Moto_Honda_Flex_Titan_CG_150_Mix_Fuel_Injection_06_2009_Itu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Moto_Honda_Flex_Titan_CG_150_Mix_Fuel_Injection_06_2009_Itu.jpg",
+   "artist": "Mariordo Mario Roberto Duran Ortiz",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "KTM\nmoto:ADVENTURE 1190": null,
+ "MOTOCAR\nmoto:MCA-200": null,
+ "MOTOCAR\nmoto:MCF-200": null,
+ "MOTOCAR\nmoto:MTX-150": null,
+ "MOTORINO\nmoto:Custom 150": null,
+ "MV AGUSTA\nmoto:BRUTALE 800": {
+  "id": "commons:MV Agusta Brutale 800 Dragster RR noBG.jpg",
+  "label": "MV Agusta BRUTALE 800",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/MV_Agusta_Brutale_800_Dragster_RR_noBG.jpg/500px-MV_Agusta_Brutale_800_Dragster_RR_noBG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:MV_Agusta_Brutale_800_Dragster_RR_noBG.jpg",
+   "artist": "Klaus Nahr / Freisteller von Auge=mit",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "SHINERAY\nmoto:XY 250-5": null,
+ "SUZUKI\nmoto:BANDIT 600S": null,
+ "SUZUKI\nmoto:BURGMAN 400": {
+  "id": "commons:Suzuki Burgman 400.JPG",
+  "label": "Suzuki BURGMAN 400",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Suzuki_Burgman_400.JPG/500px-Suzuki_Burgman_400.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_Burgman_400.JPG",
+   "artist": "Gunnar Richter Namenlos.net",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "SUZUKI\nmoto:EN 125": {
+  "id": "commons:Motociclista en Suzuki EN 125 2A.jpg",
+  "label": "Suzuki EN 125",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Motociclista_en_Suzuki_EN_125_2A.jpg/500px-Motociclista_en_Suzuki_EN_125_2A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Motociclista_en_Suzuki_EN_125_2A.jpg",
+   "artist": "Codi1980",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "SUZUKI\nmoto:GLADIUS 650": null,
+ "SUZUKI\nmoto:GSR 125": {
+  "id": "commons:Suzuki GSR125 629-GFE head 20240511.jpg",
+  "label": "Suzuki GSR 125",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Suzuki_GSR125_629-GFE_head_20240511.jpg/500px-Suzuki_GSR125_629-GFE_head_20240511.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_GSR125_629-GFE_head_20240511.jpg",
+   "artist": "Solomon203",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "SUZUKI\nmoto:GSR 125S": null,
+ "SUZUKI\nmoto:GSX 1250": {
+  "id": "commons:Suzuki GSX 1250 FA (2010).jpg",
+  "label": "Suzuki GSX 1250",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Suzuki_GSX_1250_FA_%282010%29.jpg/500px-Suzuki_GSX_1250_FA_%282010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_GSX_1250_FA_(2010).jpg",
+   "artist": "Olinone",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "SUZUKI\nmoto:GSX 1300": {
+  "id": "commons:Suzuki GSX 1300 Hayabusa DSC00103.JPG",
+  "label": "Suzuki GSX 1300",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Suzuki_GSX_1300_Hayabusa_DSC00103.JPG/500px-Suzuki_GSX_1300_Hayabusa_DSC00103.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_GSX_1300_Hayabusa_DSC00103.JPG",
+   "artist": "Museo8bits",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "SUZUKI\nmoto:INAZUMA 250": null,
+ "TRAXX\nmoto:JH 250-8": null,
+ "TRAXX\nmoto:JL 50": null,
+ "TRAXX\nmoto:WORK 125": null,
+ "TRIUMPH\nmoto:DAYTONA 675R": null,
+ "YAMAHA\nmoto:T115": null,
+ "YAMAHA\nmoto:XVS 950": {
+  "id": "commons:Yamaha XVS950A at the Tokyo Motor Show 2009.JPG",
+  "label": "Yamaha XVS 950",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Yamaha_XVS950A_at_the_Tokyo_Motor_Show_2009.JPG/500px-Yamaha_XVS950A_at_the_Tokyo_Motor_Show_2009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_XVS950A_at_the_Tokyo_Motor_Show_2009.JPG",
+   "artist": "PekePON",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "BMW\nmoto:C 600": null,
+ "BMW\nmoto:C 650": null,
+ "BMW\nmoto:R 1200": null,
+ "byCristo\nmoto:Triciclo Star": null,
+ "DAFRA\nmoto:APACHE 150": null,
+ "DAFRA\nmoto:KANSAS 150": {
+  "id": "commons:Dafra Kansas 150.jpg",
+  "label": "Dafra KANSAS 150",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Dafra_Kansas_150.jpg/500px-Dafra_Kansas_150.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Dafra_Kansas_150.jpg",
+   "artist": "Joelkaula",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "DAFRA\nmoto:ROADWIN 250R": null,
+ "DAFRA\nmoto:SMART 125": null,
+ "DAFRA\nmoto:SPEED 150": null,
+ "DAFRA\nmoto:SUPER 100": null,
+ "DAYANG\nmoto:DY125": {
+  "id": "commons:Dayang DY125-5 red.jpg",
+  "label": "Dayang DY125",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Dayang_DY125-5_red.jpg/500px-Dayang_DY125-5_red.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Dayang_DY125-5_red.jpg",
+   "artist": "Hector Garcia",
+   "license": "CC BY-SA 2.0"
+  }
+ },
+ "DAYANG\nmoto:DY150-58": null,
+ "DAYANG\nmoto:DY200": null,
+ "DAYANG\nmoto:DY250": null,
+ "DAYANG\nmoto:DY50": null,
+ "GAS GAS\nmoto:EC 250": {
+  "id": "commons:Gas Gas EC 250 F Racing 2015.JPG",
+  "label": "GAS GAS EC 250",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Gas_Gas_EC_250_F_Racing_2015.JPG/500px-Gas_Gas_EC_250_F_Racing_2015.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Gas_Gas_EC_250_F_Racing_2015.JPG",
+   "artist": "Peprovira",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "GAS GAS\nmoto:EC 300": {
+  "id": "commons:Gas Gas EC 300.jpg",
+  "label": "GAS GAS EC 300",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Gas_Gas_EC_300.jpg/500px-Gas_Gas_EC_300.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Gas_Gas_EC_300.jpg",
+   "artist": "MC250 at English Wikipedia",
+   "license": "Public domain"
+  }
+ },
+ "HONDA\nmoto:NC 700": {
+  "id": "wikipedia:en:Honda NC700",
+  "label": "Honda NC700",
+  "wikipedia": "https://en.wikipedia.org/wiki/Honda_NC700",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2012_Honda_NC700SA.jpg/500px-2012_Honda_NC700SA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:2012_Honda_NC700SA.jpg",
+   "artist": "Adriankitch",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "HONDA\nmoto:NX 400i": null,
+ "HONDA\nmoto:NXR 125": null,
+ "HONDA\nmoto:NXR 150": {
+  "id": "commons:Honda NXR 150 Bros 01.jpg",
+  "label": "Honda NXR 150",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Honda_NXR_150_Bros_01.jpg/500px-Honda_NXR_150_Bros_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_NXR_150_Bros_01.jpg",
+   "artist": "mahalie",
+   "license": "CC BY-SA 2.0"
+  }
+ },
+ "HONDA\nmoto:POP 100": null,
+ "KAWASAKI\nmoto:VULCAN 900": {
+  "id": "commons:Конаев, Kawasaki Vulcan 900.jpg",
+  "label": "Kawasaki VULCAN 900",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/%D0%9A%D0%BE%D0%BD%D0%B0%D0%B5%D0%B2%2C_Kawasaki_Vulcan_900.jpg/500px-%D0%9A%D0%BE%D0%BD%D0%B0%D0%B5%D0%B2%2C_Kawasaki_Vulcan_900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BD%D0%B0%D0%B5%D0%B2%2C_Kawasaki_Vulcan_900.jpg",
+   "artist": "Nikolai Bulykin",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "KTM\nmoto:EXC-F 300": null,
+ "MOTORINO\nmoto:Bellavita 150": null,
+ "MOTORINO\nmoto:Cappuccino 50": null,
+ "MOTORINO\nmoto:Star 200": null,
+ "MOTORINO\nmoto:Star Automatic": null,
+ "MOTORINO\nmoto:Vitesse 150": null,
+ "MOTORINO\nmoto:Volti 3000w": null,
+ "MV AGUSTA\nmoto:BRUTALE 1090RR": null,
+ "MV AGUSTA\nmoto:F4-1000": {
+  "id": "commons:MV Agusta F4 1000 S 1 1.jpg",
+  "label": "MV Agusta F4-1000",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/MV_Agusta_F4_1000_S_1_1.jpg/500px-MV_Agusta_F4_1000_S_1_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:MV_Agusta_F4_1000_S_1_1.jpg",
+   "artist": "Klaus Nahr from Germany",
+   "license": "CC BY-SA 2.0"
+  }
+ },
+ "SHINERAY\nmoto:SUN 150": null,
+ "SHINERAY\nmoto:XY 50Q-2": null,
+ "TRAXX\nmoto:JS 250": null,
+ "TRIUMPH\nmoto:DAYTONA 675i": null,
+ "TRIUMPH\nmoto:THRUXTON 900": {
+  "id": "commons:Triumph.thruxton.900.arp.750pix.jpg",
+  "label": "Triumph THRUXTON 900",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Triumph.thruxton.900.arp.750pix.jpg/500px-Triumph.thruxton.900.arp.750pix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Triumph.thruxton.900.arp.750pix.jpg",
+   "license": "Public domain"
+  }
+ },
+ "YAMAHA\nmoto:TT-R 125": {
+  "id": "wikipedia:en:Yamaha TTR125",
+  "label": "Yamaha TTR125",
+  "wikipedia": "https://en.wikipedia.org/wiki/Yamaha_TTR125",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/2007_Yamaha_TT-R125L_image_1.jpg/500px-2007_Yamaha_TT-R125L_image_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:2007_Yamaha_TT-R125L_image_1.jpg",
+   "artist": "2geriatrics2furious",
+   "license": "CC0"
+  }
+ },
+ "Benelli\nmoto:TRE 1130": {
+  "id": "wikipedia:en:Benelli Tre 1130 K",
+  "label": "Benelli Tre 1130 K",
+  "wikipedia": "https://en.wikipedia.org/wiki/Benelli_Tre_1130_K",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Benelli_Tre-K_1130_%282011%29.jpg/500px-Benelli_Tre-K_1130_%282011%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Benelli_Tre-K_1130_(2011).jpg",
+   "artist": "Matthb1395",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "Benelli\nmoto:TRE 899": null,
+ "DAYANG\nmoto:DY125-52": null,
+ "GAS GAS\nmoto:EC 450": null,
+ "HAOBAO\nmoto:HB 50Q": null,
+ "HAOBAO\nmoto:HB110-3": null,
+ "HAOBAO\nmoto:HB125-9": null,
+ "HAOBAO\nmoto:HB150": null,
+ "HARLEY-DAVIDSON\nmoto:DYNA SUPER": {
+  "id": "commons:Harley Davidson 1999 Dyna Super Glide FXD (13895755549).jpg",
+  "label": "Harley-Davidson DYNA SUPER",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Harley_Davidson_1999_Dyna_Super_Glide_FXD_%2813895755549%29.jpg/500px-Harley_Davidson_1999_Dyna_Super_Glide_FXD_%2813895755549%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Harley_Davidson_1999_Dyna_Super_Glide_FXD_(13895755549).jpg",
+   "artist": "Jacques from Cape Town, South Africa",
+   "license": "CC BY 2.0"
+  }
+ },
+ "HARLEY-DAVIDSON\nmoto:SWITCHBACK FLD": null,
+ "HARLEY-DAVIDSON\nmoto:XL 883": {
+  "id": "commons:Harley Davidson XL 883 Sporster 2013 (14122046290).jpg",
+  "label": "Harley-Davidson XL 883",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Harley_Davidson_XL_883_Sporster_2013_%2814122046290%29.jpg/500px-Harley_Davidson_XL_883_Sporster_2013_%2814122046290%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Harley_Davidson_XL_883_Sporster_2013_(14122046290).jpg",
+   "artist": "order_242 from Chile",
+   "license": "CC BY-SA 2.0"
+  }
+ },
+ "HARLEY-DAVIDSON\nmoto:XR 1200X": null,
+ "HONDA\nmoto:CTX 700N": null,
+ "HONDA\nmoto:VT 750": {
+  "id": "commons:Honda VT 750 Shadow DSCF0378.jpg",
+  "label": "Honda VT 750",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Honda_VT_750_Shadow_DSCF0378.jpg/500px-Honda_VT_750_Shadow_DSCF0378.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_VT_750_Shadow_DSCF0378.jpg",
+   "artist": "Addvisor",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "JONNY\nmoto:HYPE 50": null,
+ "JONNY\nmoto:Meet 50": null,
+ "JONNY\nmoto:QUICK 150": null,
+ "KAWASAKI\nmoto:ZX-14": {
+  "id": "wikipedia:en:Kawasaki Ninja ZX-14",
+  "label": "Kawasaki Ninja ZX-14",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kawasaki_Ninja_ZX-14",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Kawasaki_ZZR_1400_-_2018_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg/500px-Kawasaki_ZZR_1400_-_2018_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Kawasaki_ZZR_1400_-_2018_-_Mondial_de_l'Automobile_de_Paris_2018_-_001.jpg",
+   "artist": "Thesupermat",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "MOTORINO\nmoto:Bacio 125": null,
+ "PIAGGIO\nmoto:BEVERLY SPORT": {
+  "id": "commons:Paris - Salon de la moto 2011 - Piaggio - Beverly Sport Touring 350 - 004.jpg",
+  "label": "Piaggio BEVERLY SPORT",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Paris_-_Salon_de_la_moto_2011_-_Piaggio_-_Beverly_Sport_Touring_350_-_004.jpg/500px-Paris_-_Salon_de_la_moto_2011_-_Piaggio_-_Beverly_Sport_Touring_350_-_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Paris_-_Salon_de_la_moto_2011_-_Piaggio_-_Beverly_Sport_Touring_350_-_004.jpg",
+   "artist": "Thesupermat",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "REGAL RAPTOR\nmoto:SPYDER 320": null,
+ "SUNDOWN\nmoto:MAX 125": null,
+ "SUNDOWN\nmoto:WEB 97": null,
+ "SUZUKI\nmoto:BANDIT 1250S": null,
+ "DUCATI\nmoto:STREETFIGHTER 848": {
+  "id": "commons:Ducati Streetfighter 848.jpg",
+  "label": "Ducati STREETFIGHTER 848",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Ducati_Streetfighter_848.jpg/500px-Ducati_Streetfighter_848.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ducati_Streetfighter_848.jpg",
+   "artist": "A1AA1A",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "HARLEY-DAVIDSON\nmoto:BLACKLINE FXS": null,
+ "HARLEY-DAVIDSON\nmoto:V-ROD 10th": {
+  "id": "commons:Harley-Davidson V-Rod 10th Anniversary Edition (8452845195).jpg",
+  "label": "Harley-Davidson V-ROD 10th",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Harley-Davidson_V-Rod_10th_Anniversary_Edition_%288452845195%29.jpg/500px-Harley-Davidson_V-Rod_10th_Anniversary_Edition_%288452845195%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Harley-Davidson_V-Rod_10th_Anniversary_Edition_(8452845195).jpg",
+   "artist": "Davi Sanchez",
+   "license": "CC BY 2.0"
+  }
+ },
+ "HONDA\nmoto:CRF 110F": null,
+ "IROS\nmoto:MOVING 125": null,
+ "IROS\nmoto:ONE 125": null,
+ "JONNY\nmoto:JONNY 50": null,
+ "JONNY\nmoto:RACER 150": null,
+ "JONNY\nmoto:TEXAS 150": null,
+ "KASINSKI\nmoto:COMET 150": null,
+ "KASINSKI\nmoto:COMET 250": null,
+ "KASINSKI\nmoto:CRZ 150": null,
+ "KASINSKI\nmoto:GV 250": null,
+ "KASINSKI\nmoto:MIRAGE 150": null,
+ "KASINSKI\nmoto:MIRAGE 650": null,
+ "KASINSKI\nmoto:PRIMA 150": null,
+ "KASINSKI\nmoto:SOFT 50": null,
+ "KASINSKI\nmoto:WIN 110": null,
+ "KASINSKI\nmoto:PRIMA ELECTRA": null,
+ "KASINSKI\nmoto:WIN ELECTRA": null,
+ "KAWASAKI\nmoto:CONCOURS14": null,
+ "Lon-V\nmoto:DELUXE 152": null,
+ "Lon-V\nmoto:LY 150T-5": null,
+ "MOTORINO\nmoto:Star 150": null,
+ "MOTORINO\nmoto:Velvet 50": null,
+ "MV AGUSTA\nmoto:BRUTALE 1090R": null,
+ "MVK\nmoto:SPORT 150": null,
+ "MVK\nmoto:STREET 150": null,
+ "PIAGGIO\nmoto:VESPA GTV": {
+  "id": "commons:Piaggio Vespa GTV Sei Giorni.jpg",
+  "label": "Piaggio VESPA GTV",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Piaggio_Vespa_GTV_Sei_Giorni.jpg/500px-Piaggio_Vespa_GTV_Sei_Giorni.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Piaggio_Vespa_GTV_Sei_Giorni.jpg",
+   "artist": "Corvettec6r",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "Royal Enfield\nmoto:Classic Classic": null,
+ "SHINERAY\nmoto:XY 50Q": null,
+ "SUNDOWN\nmoto:FUTURE 125": null,
+ "TRAXX\nmoto:JH 125-35A": null,
+ "VENTO\nmoto:VTHUNDER 250": null,
+ "BUENO\nmoto:JBr 125e": null,
+ "DAFRA\nmoto:SPEED Cargo": null,
+ "DAFRA\nmoto:ZIG 100": null,
+ "DUCATI\nmoto:HYPERMOTARD 796": {
+  "id": "commons:Ducati Hypermotard 796 2010 (12578197823).jpg",
+  "label": "Ducati HYPERMOTARD 796",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Ducati_Hypermotard_796_2010_%2812578197823%29.jpg/500px-Ducati_Hypermotard_796_2010_%2812578197823%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ducati_Hypermotard_796_2010_(12578197823).jpg",
+   "artist": "order_242 from Chile",
+   "license": "CC BY-SA 2.0"
+  }
+ },
+ "DUCATI\nmoto:STREETFIGHTER 1098": null,
+ "IROS\nmoto:ACTION 100": null,
+ "IROS\nmoto:VINTAGE 150": null,
+ "JONNY\nmoto:HYPE 110": null,
+ "JONNY\nmoto:HYPE 125": null,
+ "JONNY\nmoto:Naked 150": null,
+ "JONNY\nmoto:TR 150": null,
+ "KTM\nmoto:ADVENTURE 990": null,
+ "KTM\nmoto:EXC 250": {
+  "id": "commons:KTM EXC 250 Athena 2015.JPG",
+  "label": "KTM EXC 250",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/KTM_EXC_250_Athena_2015.JPG/500px-KTM_EXC_250_Athena_2015.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:KTM_EXC_250_Athena_2015.JPG",
+   "artist": "Peprovira",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "KTM\nmoto:SX 50": null,
+ "Lon-V\nmoto:LY 125T": null,
+ "PIAGGIO\nmoto:BERVERLY TOURING": null,
+ "REGAL RAPTOR\nmoto:FENIX GOLD": null,
+ "SHINERAY\nmoto:XY 110V": null,
+ "SHINERAY\nmoto:XY 150": null,
+ "SHINERAY\nmoto:XY 200-5": null,
+ "SHINERAY\nmoto:XY 200-III": null,
+ "TRAXX\nmoto:DUNNA 600": null,
+ "TRAXX\nmoto:JH 125": null,
+ "TRAXX\nmoto:JL 135": null,
+ "BUENO\nmoto:JBr 150e": null,
+ "BUENO\nmoto:JBr 250e": null,
+ "DAYUN\nmoto:DY110-6": null,
+ "DAYUN\nmoto:DY125T-10": null,
+ "DAYUN\nmoto:DY150-7": null,
+ "DAYUN\nmoto:DY150-9": null,
+ "DAYUN\nmoto:DY150GY": null,
+ "DAYUN\nmoto:DY200ZH": null,
+ "GARINNI\nmoto:GR150ST": null,
+ "HAOBAO\nmoto:HB150-T": null,
+ "HARLEY-DAVIDSON\nmoto:V-ROD 1130": null,
+ "IROS\nmoto:Brave 150": null,
+ "IROS\nmoto:Brave 70": null,
+ "IROS\nmoto:MATRIX 150": null,
+ "JOHNNYPAG\nmoto:BARHOG 300": null,
+ "JOHNNYPAG\nmoto:SPYDER 300": null,
+ "JONNY\nmoto:ATLANTIC 150": null,
+ "JONNY\nmoto:ATLANTIC 250": null,
+ "JONNY\nmoto:Orbit 150": null,
+ "JONNY\nmoto:PEGASUS 150": null,
+ "KTM\nmoto:EXC 450": null,
+ "KTM\nmoto:SUPERDUKE 990": {
+  "id": "commons:KTM Superduke 990.JPG",
+  "label": "KTM SUPERDUKE 990",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/KTM_Superduke_990.JPG/500px-KTM_Superduke_990.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:KTM_Superduke_990.JPG",
+   "artist": "No machine-readable author provided. Kat1100 assumed (based on copyright claims).",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "LIFAN\nmoto:CARGO 200": null,
+ "MVK\nmoto:BIG FORCE": null,
+ "MVK\nmoto:BLACK STAR": null,
+ "MVK\nmoto:BRX 140": null,
+ "MVK\nmoto:FOX 110": null,
+ "MVK\nmoto:HALLEY FENIX": null,
+ "MVK\nmoto:JURASIC 300": null,
+ "MVK\nmoto:SIMBA 50": null,
+ "REGAL RAPTOR\nmoto:BLACK JACK": null,
+ "REGAL RAPTOR\nmoto:GHOST 270": null,
+ "SUNDOWN\nmoto:HUNTER 100": null,
+ "SUNDOWN\nmoto:STX 125": null,
+ "SUNDOWN\nmoto:STX MOTARD": null,
+ "SUNDOWN\nmoto:WEB EVO": null,
+ "TARGOS\nmoto:TRIMOTO 125": null,
+ "TRAXX\nmoto:JH 250E-5": null,
+ "TRAXX\nmoto:JL 110-3": null,
+ "VENTO\nmoto:REBELLIAN 250": null,
+ "WUYANG\nmoto:WY 125-ESD": null,
+ "WUYANG\nmoto:WY 150-EX": null,
+ "BIMOTA\nmoto:Tesi 3D": {
+  "id": "commons:Bimota Tesi 3D Carbon.jpg",
+  "label": "Bimota Tesi 3D",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Bimota_Tesi_3D_Carbon.jpg/500px-Bimota_Tesi_3D_Carbon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Bimota_Tesi_3D_Carbon.jpg",
+   "artist": "Valerio",
+   "license": "CC BY 2.0"
+  }
+ },
+ "DAFRA\nmoto:LASER 150": null,
+ "DAYANG\nmoto:DY110-20": null,
+ "DAYANG\nmoto:DY125-37": null,
+ "DAYUN\nmoto:DY150ZH": {
+  "id": "commons:Dayun DY150ZH in Dalah.jpg",
+  "label": "Dayun DY150ZH",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Dayun_DY150ZH_in_Dalah.jpg/500px-Dayun_DY150ZH_in_Dalah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Dayun_DY150ZH_in_Dalah.jpg",
+   "artist": "Ilya Plekhanov",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "GARINNI\nmoto:GR125ST": null,
+ "HARLEY-DAVIDSON\nmoto:HERITAGE CUSTOM": null,
+ "HARLEY-DAVIDSON\nmoto:XR 1200": {
+  "id": "commons:Flickr - ronsaunders47 - HARLEY-DAVIDSON XR1200 SPORTSTER. 2010..jpg",
+  "label": "Harley-Davidson XR 1200",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Flickr_-_ronsaunders47_-_HARLEY-DAVIDSON_XR1200_SPORTSTER._2010..jpg/500px-Flickr_-_ronsaunders47_-_HARLEY-DAVIDSON_XR1200_SPORTSTER._2010..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_ronsaunders47_-_HARLEY-DAVIDSON_XR1200_SPORTSTER._2010..jpg",
+   "artist": "Ronald Saunders from Warrington, UK",
+   "license": "CC BY-SA 2.0"
+  }
+ },
+ "IROS\nmoto:Brave 450": null,
+ "JOHNNYPAG\nmoto:PROSTREET 300": null,
+ "KAWASAKI\nmoto:KX 65": null,
+ "KTM\nmoto:EXC 125": null,
+ "KTM\nmoto:EXC 200": null,
+ "KTM\nmoto:SUPERMOTO 690": null,
+ "MRX\nmoto:230R": null,
+ "PIAGGIO\nmoto:BEVERLY 500": {
+  "id": "commons:Piaggio Beverly 500.jpg",
+  "label": "Piaggio BEVERLY 500",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Piaggio_Beverly_500.jpg/500px-Piaggio_Beverly_500.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Piaggio_Beverly_500.jpg",
+   "artist": "Corvettec6r",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "PIAGGIO\nmoto:VESPA LXV": null,
+ "SUZUKI\nmoto:AN 125": {
+  "id": "commons:Suzuki AN 125 (17414272522).jpg",
+  "label": "Suzuki AN 125",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Suzuki_AN_125_%2817414272522%29.jpg/500px-Suzuki_AN_125_%2817414272522%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_AN_125_(17414272522).jpg",
+   "artist": "order_242 from Chile",
+   "license": "CC BY-SA 2.0"
+  }
+ },
+ "TRIUMPH\nmoto:BONNEVILLE 750": {
+  "id": "commons:Triumph T140V Bonneville 750 (1973) - 29587403624.jpg",
+  "label": "Triumph BONNEVILLE 750",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Triumph_T140V_Bonneville_750_%281973%29_-_29587403624.jpg/500px-Triumph_T140V_Bonneville_750_%281973%29_-_29587403624.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Triumph_T140V_Bonneville_750_(1973)_-_29587403624.jpg",
+   "artist": "SG2012",
+   "license": "CC BY 2.0"
+  }
+ },
+ "YAMAHA\nmoto:YFM 700R": null,
+ "AMAZONAS\nmoto:AME-110": null,
+ "AMAZONAS\nmoto:AME-150": null,
+ "AMAZONAS\nmoto:AME-250": null,
+ "AMAZONAS\nmoto:AME-LX 125": null,
+ "BUELL\nmoto:1125CR": null,
+ "BUELL\nmoto:LIGHTNING CITY": null,
+ "DAFRA\nmoto:KANSAS 250": {
+  "id": "commons:Dafra Kansas 250.jpg",
+  "label": "Dafra KANSAS 250",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Dafra_Kansas_250.jpg/500px-Dafra_Kansas_250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Dafra_Kansas_250.jpg",
+   "artist": "Brunotonia",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "DAYANG\nmoto:DY150-12": null,
+ "FOX\nmoto:150T-3": null,
+ "FOX\nmoto:250T-10": null,
+ "FYM\nmoto:FY100-10A": null,
+ "FYM\nmoto:FY250": null,
+ "GARINNI\nmoto:GR125S": null,
+ "GARINNI\nmoto:GR125T3": null,
+ "GARINNI\nmoto:GR150T3": null,
+ "GARINNI\nmoto:GR250T3": null,
+ "GAS GAS\nmoto:EC 125": {
+  "id": "commons:Gas Gas EC 125, right view.jpg",
+  "label": "GAS GAS EC 125",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Gas_Gas_EC_125%2C_right_view.jpg/500px-Gas_Gas_EC_125%2C_right_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Gas_Gas_EC_125%2C_right_view.jpg",
+   "artist": "Cjp24",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "GAS GAS\nmoto:EC 200": {
+  "id": "commons:2003 Gas Gas EC 200.JPG",
+  "label": "GAS GAS EC 200",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/2003_Gas_Gas_EC_200.JPG/500px-2003_Gas_Gas_EC_200.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:2003_Gas_Gas_EC_200.JPG",
+   "artist": "MC250 at English Wikipedia",
+   "license": "Public domain"
+  }
+ },
+ "HARLEY-DAVIDSON\nmoto:XL 1200N": {
+  "id": "commons:Harley-Davidson Museum May 2024 26 (2007 XL 1200N Nightster--OHV V-Twin).jpg",
+  "label": "Harley-Davidson XL 1200N",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Harley-Davidson_Museum_May_2024_26_%282007_XL_1200N_Nightster--OHV_V-Twin%29.jpg/500px-Harley-Davidson_Museum_May_2024_26_%282007_XL_1200N_Nightster--OHV_V-Twin%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Harley-Davidson_Museum_May_2024_26_(2007_XL_1200N_Nightster--OHV_V-Twin).jpg",
+   "artist": "Michael Barera",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "IROS\nmoto:WARRIOR 250": null,
+ "IROS\nmoto:WARRIOR 400": null,
+ "IROS\nmoto:WARRIOR 700": null,
+ "JIAPENG VOLCANO\nmoto:JP 150": null,
+ "KASINSKI\nmoto:SETA 125": null,
+ "KASINSKI\nmoto:SETA 150": null,
+ "KASINSKI\nmoto:WAY 125": null,
+ "Lon-V\nmoto:LY 150T-6A": null,
+ "Lon-V\nmoto:LY 150T-7A": null,
+ "MV AGUSTA\nmoto:BRUTALE 1078RR": null,
+ "MV AGUSTA\nmoto:BRUTALE 989R": {
+  "id": "commons:MV Agusta Brutale 989R.jpg",
+  "label": "MV Agusta BRUTALE 989R",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/MV_Agusta_Brutale_989R.jpg/500px-MV_Agusta_Brutale_989R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:MV_Agusta_Brutale_989R.jpg",
+   "artist": "Snowdog",
+   "license": "Public domain"
+  }
+ },
+ "MVK\nmoto:FENIX GOLD": null,
+ "MVK\nmoto:MA BLACK": null,
+ "MVK\nmoto:SPYDER 270": null,
+ "PEGASSI\nmoto:BR III": null,
+ "PIAGGIO\nmoto:BEVERLY 250": {
+  "id": "commons:Piaggio Beverly 250.jpg",
+  "label": "Piaggio BEVERLY 250",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Piaggio_Beverly_250.jpg/500px-Piaggio_Beverly_250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Piaggio_Beverly_250.jpg",
+   "artist": "Raniel Diaz",
+   "license": "CC BY 2.0"
+  }
+ },
+ "SUNDOWN\nmoto:HUNTER 125": null,
+ "SUZUKI\nmoto:GSX 750": {
+  "id": "commons:Suzuki GSX 750 AE Schwarzi.jpg",
+  "label": "Suzuki GSX 750",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Suzuki_GSX_750_AE_Schwarzi.jpg/500px-Suzuki_GSX_750_AE_Schwarzi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_GSX_750_AE_Schwarzi.jpg",
+   "artist": "Florian Kütter",
+   "license": "CC BY 3.0"
+  }
+ },
+ "YAMAHA\nmoto:FAZER 600": {
+  "id": "commons:Yamaha Fazer 600 (50288389466).jpg",
+  "label": "Yamaha FAZER 600",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Yamaha_Fazer_600_%2850288389466%29.jpg/500px-Yamaha_Fazer_600_%2850288389466%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_Fazer_600_(50288389466).jpg",
+   "artist": "RL GNZLZ from Chile",
+   "license": "CC BY-SA 2.0"
+  }
+ },
+ "YAMAHA\nmoto:FZ6": {
+  "id": "wikipedia:en:Yamaha FZ6",
+  "label": "Yamaha FZ6",
+  "wikipedia": "https://en.wikipedia.org/wiki/Yamaha_FZ6",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Yamaha_FZ6.jpg/500px-Yamaha_FZ6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_FZ6.jpg",
+   "artist": "Giacomo Bartalesi from Firenze, Italia",
+   "license": "CC BY 2.0"
+  }
+ },
+ "BRAVA\nmoto:YB 150T-15": null,
+ "BUELL\nmoto:1125R": {
+  "id": "wikipedia:en:Buell 1125R",
+  "label": "Buell 1125R",
+  "wikipedia": "https://en.wikipedia.org/wiki/Buell_1125R",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Midnight_Black_2009_Buell_1125R.JPG/500px-Midnight_Black_2009_Buell_1125R.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Midnight_Black_2009_Buell_1125R.JPG",
+   "artist": "ATFIII",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "DAYANG\nmoto:DY100-31": null,
+ "DAYANG\nmoto:DY125-18": null,
+ "DAYANG\nmoto:DY125-36A": null,
+ "DAYANG\nmoto:DY125-5": {
+  "id": "commons:Dayang DY125-5 red.jpg",
+  "label": "Dayang DY125-5",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Dayang_DY125-5_red.jpg/500px-Dayang_DY125-5_red.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Dayang_DY125-5_red.jpg",
+   "artist": "Hector Garcia",
+   "license": "CC BY-SA 2.0"
+  }
+ },
+ "DAYUN\nmoto:DY125-8": null,
+ "DAYUN\nmoto:DY250-2": null,
+ "FYM\nmoto:FY125-19": null,
+ "FYM\nmoto:FY125-20": null,
+ "FYM\nmoto:FY125EY-2": null,
+ "FYM\nmoto:FY150-3": null,
+ "FYM\nmoto:FY150T-18": null,
+ "GARINNI\nmoto:GR125U": null,
+ "GARINNI\nmoto:GR125Z": null,
+ "GARINNI\nmoto:GR150P": null,
+ "GAS GAS\nmoto:TX BOY": null,
+ "GREEN\nmoto:SPORT 150": null,
+ "HARLEY-DAVIDSON\nmoto:NIGHT TRAIN": null,
+ "HONDA\nmoto:NX-4": {
+  "id": "commons:Honda NX4 Falcon.jpg",
+  "label": "Honda NX-4",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Honda_NX4_Falcon.jpg/500px-Honda_NX4_Falcon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_NX4_Falcon.jpg",
+   "artist": "Borowskki",
+   "license": "Public domain"
+  }
+ },
+ "HONDA\nmoto:XR 250": {
+  "id": "wikipedia:en:Honda XR250R and XR250L",
+  "label": "Honda XR250R and XR250L",
+  "wikipedia": "https://en.wikipedia.org/wiki/Honda_XR250R_and_XR250L",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/1994_Honda_XR250R.jpg/500px-1994_Honda_XR250R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:1994_Honda_XR250R.jpg",
+   "artist": "Jamesm113",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "HUSABERG\nmoto:FE 550": null,
+ "HUSQVARNA\nmoto:SM 610": null,
+ "HUSQVARNA\nmoto:SMR 510": null,
+ "HUSQVARNA\nmoto:TE 510": null,
+ "HUSQVARNA\nmoto:TE 610": null,
+ "KTM\nmoto:ADVENTURE 950": {
+  "id": "commons:KTM Adventure 950 (16225959544).jpg",
+  "label": "KTM ADVENTURE 950",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/KTM_Adventure_950_%2816225959544%29.jpg/500px-KTM_Adventure_950_%2816225959544%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:KTM_Adventure_950_(16225959544).jpg",
+   "artist": "order_242 from Chile",
+   "license": "CC BY-SA 2.0"
+  }
+ },
+ "KTM\nmoto:EXC 525": null,
+ "KTM\nmoto:SXC 625": null,
+ "Malaguti\nmoto:SPIDER MAXGT": null,
+ "MV AGUSTA\nmoto:BRUTALE 910S": null,
+ "MV AGUSTA\nmoto:F4-": {
+  "id": "wikipedia:en:MV Agusta F4 series",
+  "label": "MV Agusta F4 series",
+  "wikipedia": "https://en.wikipedia.org/wiki/MV_Agusta_F4_series",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/2006_MV_Agusta_F4_CC%2C_front_right_%28Greenwich_2025%29.jpg/500px-2006_MV_Agusta_F4_CC%2C_front_right_%28Greenwich_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:2006_MV_Agusta_F4_CC%2C_front_right_(Greenwich_2025).jpg",
+   "artist": "Mr.choppers",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "MVK\nmoto:DUAL 200": null,
+ "MVK\nmoto:XRT 110": null,
+ "PIAGGIO\nmoto:Liberty 200": null,
+ "SHINERAY\nmoto:XY 125-14": null,
+ "SUNDOWN\nmoto:STX 200": null,
+ "SUNDOWN\nmoto:VBLADE 250": null,
+ "SUZUKI\nmoto:BANDIT 1200S": {
+  "id": "commons:Suzuki Bandit 1200S 01.jpg",
+  "label": "Suzuki BANDIT 1200S",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Suzuki_Bandit_1200S_01.jpg/500px-Suzuki_Bandit_1200S_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_Bandit_1200S_01.jpg",
+   "artist": "Tim Parkinson",
+   "license": "CC BY 2.0"
+  }
+ },
+ "YAMAHA\nmoto:XVS 650": {
+  "id": "commons:Yamaha XVS 650 Drag Star in Norcia.jpg",
+  "label": "Yamaha XVS 650",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Yamaha_XVS_650_Drag_Star_in_Norcia.jpg/500px-Yamaha_XVS_650_Drag_Star_in_Norcia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_XVS_650_Drag_Star_in_Norcia.jpg",
+   "artist": "Livioandronico2013",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "FYM\nmoto:FY125Y-3": null,
+ "GARINNI\nmoto:GR08T4": null,
+ "GARINNI\nmoto:GR150U": null,
+ "GREEN\nmoto:EASY 110": null,
+ "GREEN\nmoto:RUNNER 125": null,
+ "GREEN\nmoto:SAFARI 150": null,
+ "HARLEY-DAVIDSON\nmoto:SPRINGER SCREAMING": null,
+ "HARLEY-DAVIDSON\nmoto:STREET ROD": {
+  "id": "commons:Harley-Davidson Street Rod (1).jpg",
+  "label": "Harley-Davidson STREET ROD",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Harley-Davidson_Street_Rod_%281%29.jpg/500px-Harley-Davidson_Street_Rod_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Harley-Davidson_Street_Rod_(1).jpg",
+   "artist": "Cjp24",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "HARLEY-DAVIDSON\nmoto:V-ROD SCREAMING": null,
+ "HONDA\nmoto:TRX 350": null,
+ "JIAPENG VOLCANO\nmoto:JP 110": null,
+ "KTM\nmoto:ADVENTURE 640": null,
+ "LANDUM\nmoto:MOTO TRUCK": null,
+ "Malaguti\nmoto:CIAK MASTER": null,
+ "MVK\nmoto:GO 100": null,
+ "MVK\nmoto:MA 125-GY": null,
+ "MVK\nmoto:MA FOXX": null,
+ "SUNDOWN\nmoto:HUNTER 90": null,
+ "TRAXX\nmoto:JL 110-11": null,
+ "YAMAHA\nmoto:YFM 250": null,
+ "YAMAHA\nmoto:YFM 350": null,
+ "YAMAHA\nmoto:YFM 80": null,
+ "DUCATI\nmoto:MULTISTRADA 620": {
+  "id": "commons:Ducati Multistrada 620 Dark.jpg",
+  "label": "Ducati MULTISTRADA 620",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Ducati_Multistrada_620_Dark.jpg/500px-Ducati_Multistrada_620_Dark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ducati_Multistrada_620_Dark.jpg",
+   "artist": "StealthFX",
+   "license": "Public domain"
+  }
+ },
+ "HONDA\nmoto:CR 125": {
+  "id": "commons:Honda CR 125.jpg",
+  "label": "Honda CR 125",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Honda_CR_125.jpg/500px-Honda_CR_125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_CR_125.jpg",
+   "artist": "Adriskala",
+   "license": "Public domain"
+  }
+ },
+ "KASINSKI\nmoto:PRIMA RALLY": null,
+ "KASINSKI\nmoto:SUPER CAB": null,
+ "KTM\nmoto:DUKE 640": null,
+ "MVK\nmoto:HALLEY 150": null,
+ "SUZUKI\nmoto:LT 50": null,
+ "YAMAHA\nmoto:YFM 660R": null,
+ "DUCATI\nmoto:MULTISTRADA 1000": {
+  "id": "commons:Ducati multistrada 1000.JPG",
+  "label": "Ducati MULTISTRADA 1000",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Ducati_multistrada_1000.JPG/500px-Ducati_multistrada_1000.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ducati_multistrada_1000.JPG",
+   "artist": "Wbaas123 at Dutch Wikipedia",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "GAS GAS\nmoto:EC BOY": null,
+ "KASINSKI\nmoto:ERO PLUS": null,
+ "KASINSKI\nmoto:GF 125": null,
+ "KASINSKI\nmoto:PRIMA 50": null,
+ "SUNDOWN\nmoto:FIFTY 50": null,
+ "YAMAHA\nmoto:CRYPTON 100": null,
+ "AGRALE\nmoto:TCHAU 50": null,
+ "GAS GAS\nmoto:MC 250": null,
+ "HONDA\nmoto:CR 250": {
+  "id": "commons:Honda CR 250 1970s.jpg",
+  "label": "Honda CR 250",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Honda_CR_250_1970s.jpg/500px-Honda_CR_250_1970s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_CR_250_1970s.jpg",
+   "artist": "Craig Howell from San Carlos, CA, USA",
+   "license": "CC BY 2.0"
+  }
+ },
+ "HUSQVARNA\nmoto:TE 450": null,
+ "HUSQVARNA\nmoto:TE 570": null,
+ "HUSQVARNA\nmoto:WR 250": null,
+ "ATALA\nmoto:CALIFFONE 50": null,
+ "ATALA\nmoto:SKEGIA 50": null,
+ "HONDA\nmoto:XLR 125": null,
+ "HONDA\nmoto:XR 200": null,
+ "HUSABERG\nmoto:FE 400": null,
+ "HUSABERG\nmoto:FE 501": null,
+ "KASINSKI\nmoto:FÚRIA 250": null,
+ "KASINSKI\nmoto:MAGIK 125": null,
+ "KAWASAKI\nmoto:KX 125": {
+  "id": "commons:1975 Kawasaki KX125 @ National Motor Museum, Birdwood 20250109-121512.jpg",
+  "label": "Kawasaki KX 125",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/1975_Kawasaki_KX125_%40_National_Motor_Museum%2C_Birdwood_20250109-121512.jpg/500px-1975_Kawasaki_KX125_%40_National_Motor_Museum%2C_Birdwood_20250109-121512.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:1975_Kawasaki_KX125_%40_National_Motor_Museum%2C_Birdwood_20250109-121512.jpg",
+   "artist": "RegionVisitor90",
+   "license": "CC0"
+  }
+ },
+ "KAWASAKI\nmoto:VULCAN 800": {
+  "id": "wikipedia:en:Kawasaki Vulcan 800 Drifter",
+  "label": "Kawasaki Vulcan 800 Drifter",
+  "wikipedia": "https://en.wikipedia.org/wiki/Kawasaki_Vulcan_800_Drifter",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/INdian_REfix.jpg/500px-INdian_REfix.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:INdian_REfix.jpg",
+   "artist": "Gregg",
+   "license": "CC BY 2.0"
+  }
+ },
+ "KYMCO\nmoto:ZING 150": null,
+ "MVK\nmoto:MA 100-3B": null,
+ "SUZUKI\nmoto:LT 80": null,
+ "ADLY\nmoto:ATV 100": null,
+ "APRILIA\nmoto:PEGASO 650": {
+  "id": "commons:Aprilia Pegaso 650 Factory.jpg",
+  "label": "Aprilia PEGASO 650",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Aprilia_Pegaso_650_Factory.jpg/500px-Aprilia_Pegaso_650_Factory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Aprilia_Pegaso_650_Factory.jpg",
+   "artist": "Daragath at de.wikipedia",
+   "license": "Public domain"
+  }
+ },
+ "BETA\nmoto:MX-50": null,
+ "CAGIVA\nmoto:CANYON 500": null,
+ "CALOI\nmoto:MOBILETE 50": null,
+ "DAELIM\nmoto:ALTINO 100": null,
+ "GAS GAS\nmoto:EC 400": null,
+ "GAS GAS\nmoto:EC 50": null,
+ "GAS GAS\nmoto:PAMPERA 250": null,
+ "GAS GAS\nmoto:TXT 200": null,
+ "GAS GAS\nmoto:TXT 280": null,
+ "HERO\nmoto:PUCH 50": null,
+ "HERO\nmoto:STREAM 50": null,
+ "HONDA\nmoto:CR 80": null,
+ "HUSQVARNA\nmoto:HUSQY BOY": null,
+ "HUSQVARNA\nmoto:TE 400": null,
+ "HUSQVARNA\nmoto:WR 360": null,
+ "KTM\nmoto:EXC 400": null,
+ "KTM\nmoto:EXC 520": null,
+ "KTM\nmoto:LC4": {
+  "id": "commons:KTM LC4 640 .jpg",
+  "label": "KTM LC4",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/KTM_LC4_640_.jpg/500px-KTM_LC4_640_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:KTM_LC4_640_.jpg",
+   "artist": "Landirenzo-7er",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "KYMCO\nmoto:DJW 50": null,
+ "KYMCO\nmoto:M´BOY 90": null,
+ "SUZUKI\nmoto:KATANA 125": null,
+ "SUZUKI\nmoto:RM 250": null,
+ "SUZUKI\nmoto:RMX 250": {
+  "id": "commons:Suzuki RMX250 up.jpg",
+  "label": "Suzuki RMX 250",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Suzuki_RMX250_up.jpg/500px-Suzuki_RMX250_up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_RMX250_up.jpg",
+   "artist": "Leonardo Pallotta",
+   "license": "CC BY 2.0"
+  }
+ },
+ "ADLY\nmoto:ATV 50": null,
+ "ADLY\nmoto:RT 50": null,
+ "AGRALE\nmoto:CITY 50": null,
+ "APRILIA\nmoto:RS 50": {
+  "id": "wikipedia:en:Aprilia RS50",
+  "label": "Aprilia RS50",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aprilia_RS50",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Aprilia_RS_50_GP-1_front.jpg/500px-Aprilia_RS_50_GP-1_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Aprilia_RS_50_GP-1_front.jpg",
+   "artist": "Corvettec6r",
+   "license": "CC BY 4.0"
+  }
+ },
+ "APRILIA\nmoto:SR RACING": null,
+ "APRILIA\nmoto:SR WWW": null,
+ "CAGIVA\nmoto:NAVIGATOR 1000": {
+  "id": "commons:Cagiva Navigator 1000 (12213723496).jpg",
+  "label": "Cagiva NAVIGATOR 1000",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Cagiva_Navigator_1000_%2812213723496%29.jpg/500px-Cagiva_Navigator_1000_%2812213723496%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Cagiva_Navigator_1000_(12213723496).jpg",
+   "artist": "order_242 from Chile",
+   "license": "CC BY-SA 2.0"
+  }
+ },
+ "DERBI\nmoto:ATLANTIS 49": null,
+ "DERBI\nmoto:GPR 50R": null,
+ "DERBI\nmoto:RED BULLET": null,
+ "DERBI\nmoto:REPLICAS 49": null,
+ "DUCATI\nmoto:SS 900": null,
+ "GAS GAS\nmoto:PAMPERA 125": null,
+ "GAS GAS\nmoto:TXT 321": null,
+ "GAS GAS\nmoto:TXT 50": null,
+ "HONDA\nmoto:NX 200": {
+  "id": "commons:Honda nx 200 Brazil.jpg",
+  "label": "Honda NX 200",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Honda_nx_200_Brazil.jpg/500px-Honda_nx_200_Brazil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_nx_200_Brazil.jpg",
+   "artist": "Borowskki",
+   "license": "Public domain"
+  }
+ },
+ "HUSQVARNA\nmoto:CR 125": null,
+ "HUSQVARNA\nmoto:CR 250": null,
+ "HUSQVARNA\nmoto:TC 570": null,
+ "KTM\nmoto:EXC 380": null,
+ "L'AQUILA\nmoto:ERGON 50": null,
+ "L'AQUILA\nmoto:NIX 50": null,
+ "L'AQUILA\nmoto:PALIO 50": null,
+ "SUZUKI\nmoto:RM 125": {
+  "id": "commons:Suzuki RM 125 photo Moma SM.jpg",
+  "label": "Suzuki RM 125",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Suzuki_RM_125_photo_Moma_SM.jpg/500px-Suzuki_RM_125_photo_Moma_SM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Suzuki_RM_125_photo_Moma_SM.jpg",
+   "artist": "Momcilo Stokanovic",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "TRIUMPH\nmoto:LEGEND 900": null,
+ "YAMAHA\nmoto:TDM 850": {
+  "id": "wikipedia:en:Yamaha TDM850",
+  "label": "Yamaha TDM850",
+  "wikipedia": "https://en.wikipedia.org/wiki/Yamaha_TDM850",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/TDM_850_Bj_91.jpg/500px-TDM_850_Bj_91.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:TDM_850_Bj_91.jpg",
+   "artist": "Metalbeast",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "YAMAHA\nmoto:WR 426": null,
+ "AGRALE\nmoto:DAKAR 50": null,
+ "AGRALE\nmoto:FORCE 50": null,
+ "APRILIA\nmoto:AREA-51": {
+  "id": "wikipedia:en:Aprilia Area 51",
+  "label": "Aprilia Area 51",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aprilia_Area_51",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Aprilia_Area51_scooter.jpg/500px-Aprilia_Area51_scooter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Aprilia_Area51_scooter.jpg",
+   "artist": "Matus Kacmar",
+   "license": "CC BY 2.0"
+  }
+ },
+ "APRILIA\nmoto:LEONARDO 150": {
+  "id": "commons:Aprilia Leonardo 150.jpg",
+  "label": "Aprilia LEONARDO 150",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Aprilia_Leonardo_150.jpg/500px-Aprilia_Leonardo_150.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Aprilia_Leonardo_150.jpg",
+   "artist": "Cfstar1991",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "APRILIA\nmoto:MOTO 650": null,
+ "APRILIA\nmoto:RS 250": {
+  "id": "wikipedia:en:Aprilia RS250",
+  "label": "Aprilia RS250",
+  "wikipedia": "https://en.wikipedia.org/wiki/Aprilia_RS250",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Aprilia_RS250_reggiani_campion_model_1995.JPG/500px-Aprilia_RS250_reggiani_campion_model_1995.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Aprilia_RS250_reggiani_campion_model_1995.JPG",
+   "artist": "Shohei ninomiya",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "APRILIA\nmoto:RX 50": {
+  "id": "commons:2017-09-14 (134) Aprilia RX 50 at Bahnhof Loosdorf, Austria.jpg",
+  "label": "Aprilia RX 50",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/2017-09-14_%28134%29_Aprilia_RX_50_at_Bahnhof_Loosdorf%2C_Austria.jpg/500px-2017-09-14_%28134%29_Aprilia_RX_50_at_Bahnhof_Loosdorf%2C_Austria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:2017-09-14_(134)_Aprilia_RX_50_at_Bahnhof_Loosdorf%2C_Austria.jpg",
+   "artist": "GT1976",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "APRILIA\nmoto:SONIC 50": {
+  "id": "commons:Aprilia Sonic 50 (cropped).jpg",
+  "label": "Aprilia SONIC 50",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Aprilia_Sonic_50_%28cropped%29.jpg/500px-Aprilia_Sonic_50_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Aprilia_Sonic_50_(cropped).jpg",
+   "artist": "Helena ( https://www.flickr.com/photos/heleenmeijer/ )",
+   "license": "CC BY 3.0"
+  }
+ },
+ "BIMOTA\nmoto:MANTRA 904": null,
+ "BIMOTA\nmoto:SBR8": null,
+ "CAGIVA\nmoto:ROADSTER 200": {
+  "id": "commons:ČZ - Cagiva Roadster 200 ccm 01.JPG",
+  "label": "Cagiva ROADSTER 200",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/%C4%8CZ_-_Cagiva_Roadster_200_ccm_01.JPG/500px-%C4%8CZ_-_Cagiva_Roadster_200_ccm_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:%C4%8CZ_-_Cagiva_Roadster_200_ccm_01.JPG",
+   "artist": "Addvisor",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "CAGIVA\nmoto:W-16": null,
+ "HARLEY-DAVIDSON\nmoto:FLHTCUI ULTRA": null,
+ "HARLEY-DAVIDSON\nmoto:HERITAGE SPRINGER": {
+  "id": "commons:Harley-Davidson Museum May 2024 21 (1997 FLSTS Heritage Springer--OHV V-Twin).jpg",
+  "label": "Harley-Davidson HERITAGE SPRINGER",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Harley-Davidson_Museum_May_2024_21_%281997_FLSTS_Heritage_Springer--OHV_V-Twin%29.jpg/500px-Harley-Davidson_Museum_May_2024_21_%281997_FLSTS_Heritage_Springer--OHV_V-Twin%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Harley-Davidson_Museum_May_2024_21_(1997_FLSTS_Heritage_Springer--OHV_V-Twin).jpg",
+   "artist": "Michael Barera",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "HARTFORD\nmoto:LEGION 125": null,
+ "HUSQVARNA\nmoto:TE 410": null,
+ "KTM\nmoto:SXC 520": null,
+ "L'AQUILA\nmoto:AKROS 90": null,
+ "PEUGEOT\nmoto:TREKKER 100": null,
+ "PEUGEOT\nmoto:VIVACITY 50": {
+  "id": "commons:Peugeot Vivacity 50 1.jpg",
+  "label": "Peugeot VIVACITY 50",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Peugeot_Vivacity_50_1.jpg/500px-Peugeot_Vivacity_50_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Peugeot_Vivacity_50_1.jpg",
+   "artist": "Banan van Dyk",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "PIAGGIO\nmoto:ZIP 50": {
+  "id": "commons:Piaggio Zip 50 in Pisticci.jpg",
+  "label": "Piaggio ZIP 50",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Piaggio_Zip_50_in_Pisticci.jpg/500px-Piaggio_Zip_50_in_Pisticci.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Piaggio_Zip_50_in_Pisticci.jpg",
+   "artist": "Corvettec6r",
+   "license": "CC BY 4.0"
+  }
+ },
+ "SIAMOTO\nmoto:SCROSS 50": null,
+ "SUZUKI\nmoto:GSX-R 1100": {
+  "id": "wikipedia:en:Suzuki GSX-R1100",
+  "label": "Suzuki GSX-R1100",
+  "wikipedia": "https://en.wikipedia.org/wiki/Suzuki_GSX-R1100",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/91GSXR1100A.jpg/500px-91GSXR1100A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:91GSXR1100A.jpg",
+   "artist": "uploader was User:Tmkreutzer at en.wikipedia",
+   "license": "Public domain"
+  }
+ },
+ "SUZUKI\nmoto:RM 80": null,
+ "TRAXX\nmoto:CJ 50-F": null,
+ "TRAXX\nmoto:JH 50": null,
+ "TRAXX\nmoto:JH 70": null,
+ "AGRALE\nmoto:CITY 90": null,
+ "AGRALE\nmoto:FORCE 90": null,
+ "BRANDY\nmoto:FOSTI 125": null,
+ "DAELIM\nmoto:MESSAGE 50": null,
+ "DAELIM\nmoto:VS 125": {
+  "id": "commons:Daelim vs 125.jpg",
+  "label": "Daelim VS 125",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Daelim_vs_125.jpg/500px-Daelim_vs_125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Daelim_vs_125.jpg",
+   "artist": "Luekk",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "DAELIM\nmoto:VT 125": null,
+ "EMME\nmoto:MIRAGE 50": null,
+ "EMME\nmoto:ONE 50": null,
+ "EMME\nmoto:ONE RACING": null,
+ "HARLEY-DAVIDSON\nmoto:DYNA WIDE": {
+  "id": "commons:2010s Harley-Davidson Dyna Wide Glide.jpg",
+  "label": "Harley-Davidson DYNA WIDE",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/2010s_Harley-Davidson_Dyna_Wide_Glide.jpg/500px-2010s_Harley-Davidson_Dyna_Wide_Glide.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:2010s_Harley-Davidson_Dyna_Wide_Glide.jpg",
+   "artist": "Oleg Yunakov",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "HARLEY-DAVIDSON\nmoto:FLHTCU ULTRA": null,
+ "HONDA\nmoto:NX 350": {
+  "id": "commons:Honda NX 350 Sahara.jpg",
+  "label": "Honda NX 350",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Honda_NX_350_Sahara.jpg/500px-Honda_NX_350_Sahara.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_NX_350_Sahara.jpg",
+   "artist": "Borowskki",
+   "license": "Public domain"
+  }
+ },
+ "KAWASAKI\nmoto:VOYAGER 1200": null,
+ "L'AQUILA\nmoto:AKROS 50": null,
+ "PEUGEOT\nmoto:SPEEDAKE 50": null,
+ "PEUGEOT\nmoto:ZENITH 50": null,
+ "PIAGGIO\nmoto:RUNNER 50": null,
+ "AGRALE\nmoto:ELEFANTRE 30.0": {
+  "id": "commons:Agrale Elefantré 30.0.jpg",
+  "label": "Agrale ELEFANTRE 30.0",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Agrale_Elefantr%C3%A9_30.0.jpg/500px-Agrale_Elefantr%C3%A9_30.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Agrale_Elefantr%C3%A9_30.0.jpg",
+   "artist": "Conradoz",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "AGRALE\nmoto:SST 13.5": null,
+ "BAJAJ\nmoto:CHAMPION 45": null,
+ "BAJAJ\nmoto:CLASSIC 150": null,
+ "CALOI\nmoto:MONDO 75": null,
+ "HARLEY-DAVIDSON\nmoto:DYNA CONVERTIBLE": null,
+ "HARLEY-DAVIDSON\nmoto:DYNA LOW": null,
+ "HARLEY-DAVIDSON\nmoto:EG ROAD": null,
+ "HERO\nmoto:ANKUR 50": null,
+ "HERO\nmoto:PUCH 65": null,
+ "HONDA\nmoto:SUPER HAWK": {
+  "id": "wikipedia:en:Honda Super Hawk",
+  "label": "Honda Super Hawk",
+  "wikipedia": "https://en.wikipedia.org/wiki/Honda_Super_Hawk",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Honda_Superhawk_305cc_CB77_1965._Light_years_ahead_of_anything_else._Those_were_the_great_days_of_early_Japanese_bikes%2Ceven_if_I_preferred_the_earlier_Super_Dream_-_Flickr_-_mick_-_Lumix.jpg/500px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_Superhawk_305cc_CB77_1965._Light_years_ahead_of_anything_else._Those_were_the_great_days_of_early_Japanese_bikes%2Ceven_if_I_preferred_the_earlier_Super_Dream_-_Flickr_-_mick_-_Lumix.jpg",
+   "artist": "Mick from Northamptonshire, England",
+   "license": "CC BY 2.0"
+  }
+ },
+ "HONDA\nmoto:XR 650": null,
+ "KTM\nmoto:SC 620": null,
+ "ORCA\nmoto:AX 100": null,
+ "ORCA\nmoto:AX 100-A": null,
+ "ORCA\nmoto:JC 125": null,
+ "ORCA\nmoto:JC 125-2": null,
+ "ORCA\nmoto:JC 125-8": null,
+ "ORCA\nmoto:QM 50": null,
+ "PEUGEOT\nmoto:BUXY 50": {
+  "id": "commons:Peugeot Buxy 50.jpg",
+  "label": "Peugeot BUXY 50",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Peugeot_Buxy_50.jpg/500px-Peugeot_Buxy_50.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Peugeot_Buxy_50.jpg",
+   "artist": "Darkflag752",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "PEUGEOT\nmoto:SQUAB 50": null,
+ "SANYANG\nmoto:ENJOY 50": null,
+ "SANYANG\nmoto:HUSKY 150": null,
+ "SANYANG\nmoto:PASSING 110": null,
+ "SUNDOWN\nmoto:AKROS 50": null,
+ "SUNDOWN\nmoto:AKROS 90": null,
+ "SUNDOWN\nmoto:ERGON 50": null,
+ "SUNDOWN\nmoto:PALIO 50": null,
+ "SUNDOWN\nmoto:PGO SPEED": null,
+ "SUNDOWN\nmoto:SUPER FIFTY": null,
+ "YAMAHA\nmoto:AXIS 90": null,
+ "YAMAHA\nmoto:YZF 1000": {
+  "id": "commons:Yamaha YZF1000R Thunderace 02.jpg",
+  "label": "Yamaha YZF 1000",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Yamaha_YZF1000R_Thunderace_02.jpg/500px-Yamaha_YZF1000R_Thunderace_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_YZF1000R_Thunderace_02.jpg",
+   "artist": "batdings",
+   "license": "CC BY 2.0"
+  }
+ },
+ "AGRALE\nmoto:SXT 27.5": null,
+ "HONDA\nmoto:AMERICA CLASSIC": null,
+ "KAWASAKI\nmoto:AVAJET 100": null,
+ "YAMAHA\nmoto:YZF 600": {
+  "id": "commons:Yamaha YZF 600.jpg",
+  "label": "Yamaha YZF 600",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Yamaha_YZF_600.jpg/500px-Yamaha_YZF_600.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_YZF_600.jpg",
+   "artist": "Александр Марцевич",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "AGRALE\nmoto:JUNIOR 50": null,
+ "AGRALE\nmoto:SUPER CITY": null,
+ "BMW\nmoto:K 1100": null,
+ "BRANDY\nmoto:ELEGANT 50": null,
+ "BRANDY\nmoto:PISTA 70": null,
+ "BRANDY\nmoto:ZANELLA NEW": null,
+ "DAELIM\nmoto:VC 125": null,
+ "DAELIM\nmoto:VF 125": null,
+ "DAELIM\nmoto:VX 125": null,
+ "HONDA\nmoto:CH 125-R": null,
+ "HONDA\nmoto:XL 125": {
+  "id": "commons:Honda XL 125 Varadero.JPG",
+  "label": "Honda XL 125",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Honda_XL_125_Varadero.JPG/500px-Honda_XL_125_Varadero.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_XL_125_Varadero.JPG",
+   "artist": "Addvisor",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "HUSQVARNA\nmoto:WRE 125": null,
+ "KASINSKI\nmoto:CRUISE 125": null,
+ "KASINSKI\nmoto:TN 125": null,
+ "KAWASAKI\nmoto:KLX 250": {
+  "id": "commons:JGSDF reconnaissance bicycle (Kawasaki KLX250) 20120408-01.JPG",
+  "label": "Kawasaki KLX 250",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/JGSDF_reconnaissance_bicycle_%28Kawasaki_KLX250%29_20120408-01.JPG/500px-JGSDF_reconnaissance_bicycle_%28Kawasaki_KLX250%29_20120408-01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:JGSDF_reconnaissance_bicycle_(Kawasaki_KLX250)_20120408-01.JPG",
+   "artist": "Los688",
+   "license": "CC0"
+  }
+ },
+ "KAWASAKI\nmoto:KLX 650": null,
+ "TRIUMPH\nmoto:DAYTONA 1200": {
+  "id": "commons:Triumph Daytona 1200.jpg",
+  "label": "Triumph DAYTONA 1200",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Triumph_Daytona_1200.jpg/500px-Triumph_Daytona_1200.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Triumph_Daytona_1200.jpg",
+   "artist": "https://www.flickr.com/photos/skinheadsportbiker1/",
+   "license": "CC BY 2.0"
+  }
+ },
+ "TRIUMPH\nmoto:DAYTONA 900": null,
+ "TRIUMPH\nmoto:DAYTONA SUPER": {
+  "id": "commons:Beaulieu Motor Museum, Triumph Daytona Super III (1994) motorbike - geograph.org.uk - 8064827.jpg",
+  "label": "Triumph DAYTONA SUPER",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Beaulieu_Motor_Museum%2C_Triumph_Daytona_Super_III_%281994%29_motorbike_-_geograph.org.uk_-_8064827.jpg/500px-Beaulieu_Motor_Museum%2C_Triumph_Daytona_Super_III_%281994%29_motorbike_-_geograph.org.uk_-_8064827.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Beaulieu_Motor_Museum%2C_Triumph_Daytona_Super_III_(1994)_motorbike_-_geograph.org.uk_-_8064827.jpg",
+   "artist": "Michael Garlick",
+   "license": "CC BY-SA 2.0"
+  }
+ },
+ "YAMAHA\nmoto:WR 200": null,
+ "BRANDY\nmoto:TURBO PLUS": null,
+ "SUZUKI\nmoto:VX 800": {
+  "id": "wikipedia:en:Suzuki VX 800",
+  "label": "Suzuki VX 800",
+  "wikipedia": "https://en.wikipedia.org/wiki/Suzuki_VX_800",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/VX800-01.jpg/500px-VX800-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:VX800-01.jpg",
+   "artist": "Shotgun",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "TRIUMPH\nmoto:TIGER 750": {
+  "id": "commons:Rare Harris Triumph Tiger 750.jpg",
+  "label": "Triumph TIGER 750",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Rare_Harris_Triumph_Tiger_750.jpg/500px-Rare_Harris_Triumph_Tiger_750.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Rare_Harris_Triumph_Tiger_750.jpg",
+   "artist": "meriden.triumph",
+   "license": "CC BY 2.0"
+  }
+ },
+ "YAMAHA\nmoto:FZR 1000": {
+  "id": "commons:Yamaha FZR1000 Exup.jpg",
+  "label": "Yamaha FZR 1000",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Yamaha_FZR1000_Exup.jpg/500px-Yamaha_FZR1000_Exup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamaha_FZR1000_Exup.jpg",
+   "artist": "Dagmar Hollmann",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "AGRALE\nmoto:DAKAR 30.0": null,
+ "AGRALE\nmoto:ELEFANTRE 16.5": null,
+ "HONDA\nmoto:CB 450": {
+  "id": "commons:Honda CB 450 with 'Ducati' decal.jpg",
+  "label": "Honda CB 450",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Honda_CB_450_with_%27Ducati%27_decal.jpg/500px-Honda_CB_450_with_%27Ducati%27_decal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_CB_450_with_'Ducati'_decal.jpg",
+   "artist": "Tinou Bao",
+   "license": "CC BY 2.0"
+  }
+ },
+ "HONDA\nmoto:DOMINATOR 650": null,
+ "HONDA\nmoto:XLX 250": null,
+ "HONDA\nmoto:CBX 150": null,
+ "HONDA\nmoto:NX 150": null,
+ "LAVRALE\nmoto:QUATTOR 30.0": null,
+ "YAMAHA\nmoto:RDZ 125": null,
+ "YAMAHA\nmoto:TDR 180": null,
+ "YAMAHA\nmoto:XT 600": {
+  "id": "wikipedia:en:Yamaha XT 600",
+  "label": "Yamaha XT 600",
+  "wikipedia": "https://en.wikipedia.org/wiki/Yamaha_XT_600",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Ratby34L.jpg/500px-Ratby34L.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Ratby34L.jpg",
+   "artist": "Saharate",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "YAMAHA\nmoto:RDZ 135": null,
+ "AGRALE\nmoto:ELEFANT 27.5": null,
+ "HONDA\nmoto:XLX 350": {
+  "id": "commons:Honda XLX 350.jpg",
+  "label": "Honda XLX 350",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Honda_XLX_350.jpg/500px-Honda_XLX_350.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Honda_XLX_350.jpg",
+   "artist": "Onjacktallcuca",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "AGRALE\nmoto:ELEFANT 16.5": null,
+ "PIAGGIO\nmoto:VESPA 946": null,
+ "BYD\neT3": {
+  "id": "wikipedia:en:BYD M3",
+  "label": "BYD M3",
+  "wikipedia": "https://en.wikipedia.org/wiki/BYD_M3",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/BYD_M3_DM_01_--_Auto_China_--_2014-04-23.jpg/500px-BYD_M3_DM_01_--_Auto_China_--_2014-04-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:BYD_M3_DM_01_--_Auto_China_--_2014-04-23.jpg",
+   "artist": "Navigator84",
+   "license": "CC BY-SA 3.0"
+  }
+ },
  "MG\n550": {
   "id": "wikipedia:en:Roewe 550",
   "label": "Roewe 550",
@@ -6757,5 +9209,45 @@
    "artist": "Navigator84",
    "license": "CC BY-SA 4.0"
   }
- }
+ },
+ "HUSQVARNA\nmoto:701 ENDURO": {
+  "id": "commons:Husqvarna 701 Enduro.jpg",
+  "label": "Husqvarna 701 ENDURO",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Husqvarna_701_Enduro.jpg/500px-Husqvarna_701_Enduro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Husqvarna_701_Enduro.jpg",
+   "artist": "KTM AG",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "HUSQVARNA\nmoto:701 SUPERMOTO": {
+  "id": "commons:Husqvarna 701 Supermoto in Fisciano.jpg",
+  "label": "Husqvarna 701 SUPERMOTO",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Husqvarna_701_Supermoto_in_Fisciano.jpg/500px-Husqvarna_701_Supermoto_in_Fisciano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Husqvarna_701_Supermoto_in_Fisciano.jpg",
+   "artist": "Corvettec6r",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "KTM\nmoto:890 SMT": null,
+ "KTM\nmoto:990 DUKE": null,
+ "SBM\nmoto:150": null,
+ "SBM\nmoto:250": null,
+ "SBM\nmoto:400": null,
+ "SBM\nmoto:600": null,
+ "DUCATI\nmoto:1199 Superleggera": {
+  "id": "commons:2014 Ducati 1199 Superleggera.jpg",
+  "label": "Ducati 1199 Superleggera",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/2014_Ducati_1199_Superleggera.jpg/500px-2014_Ducati_1199_Superleggera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:2014_Ducati_1199_Superleggera.jpg",
+   "artist": "Calreyn88",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "KAHENA\nmoto:125": null,
+ "KAHENA\nmoto:125 TOP": null,
+ "KAHENA\nmoto:250 DUAL": null,
+ "KAHENA\nmoto:250": null
 }

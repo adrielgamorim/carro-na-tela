@@ -15,7 +15,7 @@ import { parseArgs } from "node:util";
 import { selectLatestSnapshots } from "../catalog/catalog-index.ts";
 import type { CrawlSnapshot } from "../catalog/catalog-index.ts";
 import { getModelFamily } from "../../src/services/fipeParsing.ts";
-import { fallbackKey, findFallback } from "./fallback.ts";
+import { fallbackKey, findFallback, findMotorcycleFallback, motorcycleFallbackKey, motorcycleLine } from "./fallback.ts";
 import { parseGenerations } from "./generations.ts";
 import type { Generation, ModelGeneration } from "./generations.ts";
 import { mergeSpecs, parseInfobox } from "./infobox.ts";
@@ -255,7 +255,7 @@ let matched = 0;
 // Lines with no picture from Wikidata (no model, or a model without an
 // image), for the Wikipedia/Commons fallback. A manual "none" means no
 // picture on purpose, so those are left out.
-const unmatchedLines = new Map<string, { brand: string; family: string }>();
+const unmatchedLines = new Map<string, { brand: string; family: string; line?: string }>();
 for (const version of versions.values()) {
   const model = match(version);
   if (model) {
@@ -265,6 +265,9 @@ for (const version of versions.values()) {
   if (model?.image || (!model && findWikidataOverride(overrides, version)?.none)) continue;
   const family = getModelFamily(version.model);
   unmatchedLines.set(fallbackKey(version.brand, family), { brand: version.brand, family });
+  // Motorcycles also by model: "CG" is the 125, the 150 and the 160.
+  const line = version.motorcycle ? motorcycleLine(version.model) : null;
+  if (line) unmatchedLines.set(motorcycleFallbackKey(version.brand, line), { brand: version.brand, family, line });
 }
 console.log(`${matched} de ${versions.size} versões FIPE casadas com ${used.size} modelos`);
 
@@ -363,12 +366,14 @@ const politeGetJson = async <T,>(url: string): Promise<T> => {
 };
 const saveFallback = () => writeFileRetrying(fallbackFile, `${JSON.stringify(fallback, null, 1)}\n`);
 let searched = 0;
-for (const [key, { brand, family }] of toSearch) {
+for (const [key, { brand, family, line }] of toSearch) {
   try {
-    fallback[key] = await findFallback(politeGetJson, brand, family, titles);
+    fallback[key] = line
+      ? await findMotorcycleFallback(politeGetJson, brand, line, titles)
+      : await findFallback(politeGetJson, brand, family, titles);
   } catch (error) {
     // Not saved: tried again on the next run.
-    console.warn(`Aviso: reserva de ${brand} ${family}: ${(error as Error).message}`);
+    console.warn(`Aviso: reserva de ${brand} ${line ?? family}: ${(error as Error).message}`);
   }
   searched += 1;
   // Saved as it goes: an interrupted run keeps what it found.
