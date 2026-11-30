@@ -2080,16 +2080,6 @@
    "license": "CC BY-SA 4.0"
   }
  },
- "HONDA\nPOP": {
-  "id": "commons:Honda BeAT POP CBS.jpg",
-  "label": "HONDA POP",
-  "image": {
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Honda_BeAT_POP_CBS.jpg/500px-Honda_BeAT_POP_CBS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Honda_BeAT_POP_CBS.jpg",
-   "artist": "Firzafp",
-   "license": "CC BY-SA 3.0"
-  }
- },
  "HONDA\nTRX": {
   "id": "wikipedia:en:Honda TRX 700XX",
   "label": "Honda TRX 700XX",
@@ -2786,18 +2776,6 @@
  },
  "Royal Enfield\nScram": null,
  "SHINERAY\nWORKER": null,
- "BULL\nKRC": null,
- "BULL\nSpirit": {
-  "id": "wikipedia:en:Sitting Bull at the Spirit Lake Massacre",
-  "label": "Sitting Bull at the Spirit Lake Massacre",
-  "wikipedia": "https://en.wikipedia.org/wiki/Sitting_Bull_at_the_Spirit_Lake_Massacre",
-  "image": {
-   "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/81/Sitting_Bull_at_the_Spirit_Lake_Massacre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "page": "https://commons.wikimedia.org/wiki/File:Sitting_Bull_at_the_Spirit_Lake_Massacre.jpg",
-   "artist": "Unknown authorUnknown author",
-   "license": "Public domain"
-  }
- },
  "HARLEY-DAVIDSON\nNIGHTSTER": {
   "id": "commons:Harley-Davidson Museum May 2024 30 (2024 Nightster).jpg",
   "label": "HARLEY-DAVIDSON NIGHTSTER",
@@ -2833,8 +2811,6 @@
    "license": "CC BY 4.0"
   }
  },
- "BULL\nKHRISMA": null,
- "BULL\nEko": null,
  "DAFRA\nHORIZON": null,
  "SHINERAY\nSUPER": null,
  "SUPER SOCO\nCUX": null,
@@ -2870,18 +2846,6 @@
    "license": "CC BY-SA 4.0"
   }
  },
- "BULL\nBM-S": null,
- "BULL\nBM-T180": null,
- "BULL\nNOW": {
-  "id": "commons:The Cock ^ Bull now windowless - geograph.org.uk - 4010970.jpg",
-  "label": "BULL NOW",
-  "image": {
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/The_Cock_%5E_Bull_now_windowless_-_geograph.org.uk_-_4010970.jpg/500px-The_Cock_%5E_Bull_now_windowless_-_geograph.org.uk_-_4010970.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:The_Cock_%5E_Bull_now_windowless_-_geograph.org.uk_-_4010970.jpg",
-   "artist": "Ian Calderwood",
-   "license": "CC BY-SA 2.0"
-  }
- },
  "MOTORINO\nVelvet": null,
  "SUPER SOCO\nChange": null,
  "VOLTZ\nEV01": null,
@@ -2898,7 +2862,6 @@
  },
  "BEE\nBEE": null,
  "BEE\nMonaco": null,
- "BULL\nCiclo": null,
  "DAFRA\nCITYCLASS": null,
  "DAFRA\nNEXT": null,
  "HARLEY-DAVIDSON\nXL": {
@@ -2924,27 +2887,6 @@
  },
  "SHINERAY\nRETRO": null,
  "WUYANG\nMIND": null,
- "BULL\nCafé": {
-  "id": "commons:Black Bull Cafe.jpg",
-  "label": "BULL Café",
-  "image": {
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Black_Bull_Cafe.jpg/500px-Black_Bull_Cafe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Black_Bull_Cafe.jpg",
-   "artist": "Victuallers",
-   "license": "CC BY-SA 4.0"
-  }
- },
- "BULL\nGTR": {
-  "id": "commons:Lotus Exige 2009 GTR-GT3 Red Bull Racing Drivers FOSSP 7April2013 (14400601227).jpg",
-  "label": "BULL GTR",
-  "image": {
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Lotus_Exige_2009_GTR-GT3_Red_Bull_Racing_Drivers_FOSSP_7April2013_%2814400601227%29.jpg/500px-Lotus_Exige_2009_GTR-GT3_Red_Bull_Racing_Drivers_FOSSP_7April2013_%2814400601227%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Lotus_Exige_2009_GTR-GT3_Red_Bull_Racing_Drivers_FOSSP_7April2013_(14400601227).jpg",
-   "artist": "Valder137",
-   "license": "CC BY 2.0"
-  }
- },
- "BULL\nMAXX": null,
  "DUCATI\nMULTISTRADA": {
   "id": "wikipedia:en:Ducati Multistrada",
   "label": "Ducati Multistrada",
@@ -3483,16 +3425,6 @@
  "KAHENA\n125": null,
  "KAHENA\n250": null,
  "KAWASAKI\nD-TRACKER": null,
- "KTM\n1190": {
-  "id": "commons:KTM 1190 Adventure R.jpg",
-  "label": "KTM 1190",
-  "image": {
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/KTM_1190_Adventure_R.jpg/500px-KTM_1190_Adventure_R.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:KTM_1190_Adventure_R.jpg",
-   "artist": "Armin Vogel",
-   "license": "CC BY 2.0"
-  }
- },
  "LIFAN\nCARGO": {
   "id": "commons:Lifan LF Cargo 1.3 2011 (12530109535).jpg",
   "label": "LIFAN CARGO",
@@ -3724,16 +3656,6 @@
  "GARINNI\nGR125Z": null,
  "GARINNI\nGR150P/": null,
  "GAS GAS\nTX": null,
- "GREEN\nSPORT": {
-  "id": "commons:2011 Lada Kalina Sport 111960 light green side.jpg",
-  "label": "GREEN SPORT",
-  "image": {
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2011_Lada_Kalina_Sport_111960_light_green_side.jpg/500px-2011_Lada_Kalina_Sport_111960_light_green_side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:2011_Lada_Kalina_Sport_111960_light_green_side.jpg",
-   "artist": "Throwawayacc222",
-   "license": "CC0"
-  }
- },
  "HONDA\nNX-4": {
   "id": "wikipedia:en:Honda NX250",
   "label": "Honda NX250",
@@ -3797,36 +3719,6 @@
  "FYM\nFY125Y-3": null,
  "GARINNI\nGR08T4": null,
  "GARINNI\nGR150U": null,
- "GREEN\nEASY": {
-  "id": "commons:Omaha Beach vom Widerstandsnest 62 - Sektoren Easy Red und Fox Green.jpg",
-  "label": "GREEN EASY",
-  "image": {
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Omaha_Beach_vom_Widerstandsnest_62_-_Sektoren_Easy_Red_und_Fox_Green.jpg/500px-Omaha_Beach_vom_Widerstandsnest_62_-_Sektoren_Easy_Red_und_Fox_Green.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Omaha_Beach_vom_Widerstandsnest_62_-_Sektoren_Easy_Red_und_Fox_Green.jpg",
-   "artist": "Rolf Kranz",
-   "license": "CC BY-SA 4.0"
-  }
- },
- "GREEN\nRUNNER": {
-  "id": "commons:1971 Plymouth Road Runner 340, green, Golden Super Cruise 2026-07-04.jpg",
-  "label": "GREEN RUNNER",
-  "image": {
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/1971_Plymouth_Road_Runner_340%2C_green%2C_Golden_Super_Cruise_2026-07-04.jpg/500px-1971_Plymouth_Road_Runner_340%2C_green%2C_Golden_Super_Cruise_2026-07-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:1971_Plymouth_Road_Runner_340%2C_green%2C_Golden_Super_Cruise_2026-07-04.jpg",
-   "artist": "Xnatedawgx",
-   "license": "CC BY-SA 4.0"
-  }
- },
- "GREEN\nSAFARI": {
-  "id": "commons:Siemens M75 safari green.jpg",
-  "label": "GREEN SAFARI",
-  "image": {
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Siemens_M75_safari_green.jpg/500px-Siemens_M75_safari_green.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Siemens_M75_safari_green.jpg",
-   "artist": "The original uploader was Kallemax at English Wikipedia.",
-   "license": "Public domain"
-  }
- },
  "HARLEY-DAVIDSON\nSPRINGER": {
   "id": "commons:Harley-Davidson Softail Springer Screamin' Eagle 2008.jpg",
   "label": "HARLEY-DAVIDSON SPRINGER",
@@ -4344,16 +4236,6 @@
  "KAWASAKI\nMAXI": null,
  "KAWASAKI\nVOYAGER": null,
  "PEUGEOT\nSPEEDAKE": null,
- "PEUGEOT\nZENITH": {
-  "id": "commons:Peugeot Partner Zenith - Intérieur 01.jpg",
-  "label": "PEUGEOT ZENITH",
-  "image": {
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Peugeot_Partner_Zenith_-_Int%C3%A9rieur_01.jpg/500px-Peugeot_Partner_Zenith_-_Int%C3%A9rieur_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Peugeot_Partner_Zenith_-_Int%C3%A9rieur_01.jpg",
-   "artist": "Kev22",
-   "license": "CC BY-SA 4.0"
-  }
- },
  "PIAGGIO\nRUNNER": {
   "id": "commons:2006 Piaggio X9 & Gilera Runner VXR.jpg",
   "label": "PIAGGIO RUNNER",
@@ -4476,16 +4358,6 @@
  "DAELIM\nVC": null,
  "DAELIM\nVF": null,
  "DAELIM\nVX": null,
- "HONDA\nCH": {
-  "id": "commons:Honda Jazz CH.JPG",
-  "label": "HONDA CH",
-  "image": {
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Honda_Jazz_CH.JPG/500px-Honda_Jazz_CH.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Honda_Jazz_CH.JPG",
-   "artist": "Charles01",
-   "license": "Public domain"
-  }
- },
  "HONDA\nXL": {
   "id": "wikipedia:en:Honda XL250",
   "label": "Honda XL250",
@@ -6916,7 +6788,6 @@
    "license": "CC BY-SA 4.0"
   }
  },
- "HONDA\nmoto:CG 160": null,
  "HONDA\nmoto:CRF 250": {
   "id": "commons:2010 Honda CRF250R at the 2009 Seattle International Motorcycle Show 2.jpg",
   "label": "Honda CRF 250",
@@ -7484,10 +7355,6 @@
  "VOLTZ\nmoto:EV1": null,
  "VOLTZ\nmoto:EVS 3000W": null,
  "APRILIA\nmoto:SXR 160": null,
- "BULL\nmoto:KHRISMA 50": null,
- "BULL\nmoto:Eko City": null,
- "BULL\nmoto:Eko Hunter": null,
- "BULL\nmoto:Eko Sport": null,
  "DAFRA\nmoto:HORIZON 150": null,
  "HUSQVARNA\nmoto:TE 300i": null,
  "Royal Enfield\nmoto:Classic 500": {
@@ -7517,9 +7384,6 @@
  },
  "SUPER SOCO\nmoto:TSX 3000W": null,
  "BRP\nmoto:Can-am Maverick": null,
- "BULL\nmoto:BM-S 180": null,
- "BULL\nmoto:BM-T180": null,
- "BULL\nmoto:NOW 125": null,
  "DUCATI\nmoto:XDIAVEL DARK": null,
  "MOTORINO\nmoto:Velvet 150": null,
  "SUPER SOCO\nmoto:Change Urban": null,
@@ -7538,7 +7402,6 @@
  "APRILIA\nmoto:SR RACE": null,
  "BEE\nmoto:BEE 200": null,
  "BEE\nmoto:Monaco 150": null,
- "BULL\nmoto:Ciclo City": null,
  "DAFRA\nmoto:CITYCLASS 200i": null,
  "DAFRA\nmoto:NEXT 300": null,
  "HARLEY-DAVIDSON\nmoto:CVO LIMITED": null,
@@ -7591,8 +7454,6 @@
    "license": "CC BY-SA 4.0"
   }
  },
- "BULL\nmoto:Café Racer": null,
- "BULL\nmoto:GTR 250": null,
  "DUCATI\nmoto:MULTISTRADA 1200": {
   "id": "wikipedia:en:Ducati Multistrada 1200",
   "label": "Ducati Multistrada 1200",
@@ -8485,7 +8346,6 @@
  "GARINNI\nmoto:GR125Z": null,
  "GARINNI\nmoto:GR150P": null,
  "GAS GAS\nmoto:TX BOY": null,
- "GREEN\nmoto:SPORT 150": null,
  "HARLEY-DAVIDSON\nmoto:NIGHT TRAIN": null,
  "HONDA\nmoto:NX-4": {
   "id": "commons:Honda NX4 Falcon.jpg",
@@ -8567,9 +8427,6 @@
  "FYM\nmoto:FY125Y-3": null,
  "GARINNI\nmoto:GR08T4": null,
  "GARINNI\nmoto:GR150U": null,
- "GREEN\nmoto:EASY 110": null,
- "GREEN\nmoto:RUNNER 125": null,
- "GREEN\nmoto:SAFARI 150": null,
  "HARLEY-DAVIDSON\nmoto:SPRINGER SCREAMING": null,
  "HARLEY-DAVIDSON\nmoto:STREET ROD": {
   "id": "commons:Harley-Davidson Street Rod (1).jpg",
@@ -9188,28 +9045,6 @@
  },
  "AGRALE\nmoto:ELEFANT 16.5": null,
  "PIAGGIO\nmoto:VESPA 946": null,
- "BYD\neT3": {
-  "id": "wikipedia:en:BYD M3",
-  "label": "BYD M3",
-  "wikipedia": "https://en.wikipedia.org/wiki/BYD_M3",
-  "image": {
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/BYD_M3_DM_01_--_Auto_China_--_2014-04-23.jpg/500px-BYD_M3_DM_01_--_Auto_China_--_2014-04-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:BYD_M3_DM_01_--_Auto_China_--_2014-04-23.jpg",
-   "artist": "Navigator84",
-   "license": "CC BY-SA 3.0"
-  }
- },
- "MG\n550": {
-  "id": "wikipedia:en:Roewe 550",
-  "label": "Roewe 550",
-  "wikipedia": "https://en.wikipedia.org/wiki/Roewe_550",
-  "image": {
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Roewe_550_facelift_01_China_2014-05-01.jpg/500px-Roewe_550_facelift_01_China_2014-05-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Roewe_550_facelift_01_China_2014-05-01.jpg",
-   "artist": "Navigator84",
-   "license": "CC BY-SA 4.0"
-  }
- },
  "HUSQVARNA\nmoto:701 ENDURO": {
   "id": "commons:Husqvarna 701 Enduro.jpg",
   "label": "Husqvarna 701 ENDURO",
@@ -9249,5 +9084,70 @@
  "KAHENA\nmoto:125": null,
  "KAHENA\nmoto:125 TOP": null,
  "KAHENA\nmoto:250 DUAL": null,
- "KAHENA\nmoto:250": null
+ "KAHENA\nmoto:250": null,
+ "BYD\neT3": {
+  "id": "wikipedia:en:BYD M3",
+  "label": "BYD M3",
+  "wikipedia": "https://en.wikipedia.org/wiki/BYD_M3",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/BYD_M3_DM_01_--_Auto_China_--_2014-04-23.jpg/500px-BYD_M3_DM_01_--_Auto_China_--_2014-04-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:BYD_M3_DM_01_--_Auto_China_--_2014-04-23.jpg",
+   "artist": "Navigator84",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "MG\n550": {
+  "id": "wikipedia:en:Roewe 550",
+  "label": "Roewe 550",
+  "wikipedia": "https://en.wikipedia.org/wiki/Roewe_550",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Roewe_550_facelift_01_China_2014-05-01.jpg/500px-Roewe_550_facelift_01_China_2014-05-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Roewe_550_facelift_01_China_2014-05-01.jpg",
+   "artist": "Navigator84",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "HONDA\nmoto:CG 160": {
+  "id": "commons:Belo Horizonte (December 2024) 622.jpg",
+  "label": "Honda CG 160",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Belo_Horizonte_%28December_2024%29_622.jpg/500px-Belo_Horizonte_%28December_2024%29_622.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Belo_Horizonte_(December_2024)_622.jpg",
+   "artist": "Sturm",
+   "license": "CC BY-SA 4.0"
+  }
+ },
+ "HONDA\nPOP": null,
+ "BULL\nKRC": null,
+ "BULL\nSpirit": null,
+ "BULL\nKHRISMA": null,
+ "BULL\nmoto:KHRISMA 50": null,
+ "BULL\nEko": null,
+ "BULL\nmoto:Eko City": null,
+ "BULL\nmoto:Eko Hunter": null,
+ "BULL\nmoto:Eko Sport": null,
+ "BULL\nBM-S": null,
+ "BULL\nmoto:BM-S 180": null,
+ "BULL\nBM-T180": null,
+ "BULL\nmoto:BM-T180": null,
+ "BULL\nNOW": null,
+ "BULL\nmoto:NOW 125": null,
+ "BULL\nCiclo": null,
+ "BULL\nmoto:Ciclo City": null,
+ "BULL\nCafé": null,
+ "BULL\nmoto:Café Racer": null,
+ "BULL\nGTR": null,
+ "BULL\nmoto:GTR 250": null,
+ "BULL\nMAXX": null,
+ "KTM\n1190": null,
+ "GREEN\nSPORT": null,
+ "GREEN\nmoto:SPORT 150": null,
+ "GREEN\nEASY": null,
+ "GREEN\nmoto:EASY 110": null,
+ "GREEN\nRUNNER": null,
+ "GREEN\nmoto:RUNNER 125": null,
+ "GREEN\nSAFARI": null,
+ "GREEN\nmoto:SAFARI 150": null,
+ "PEUGEOT\nZENITH": null,
+ "HONDA\nCH": null
 }

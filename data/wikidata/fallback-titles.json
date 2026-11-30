@@ -246,6 +246,36 @@
       "family": "moto:VESPA 946",
       "source": "none",
       "reason": "A busca acha uma Vespa Elettrica com 946 no nome do arquivo, não a 946."
+    },
+    {
+      "brand": "HONDA",
+      "family": "moto:CG 160",
+      "source": "commons:Belo Horizonte (December 2024) 622.jpg",
+      "reason": "Foto de rua com uma CG 160 Titan vermelha na frente; nenhum arquivo leva \"CG 160\" no nome."
+    },
+    {
+      "brand": "HONDA",
+      "family": "POP",
+      "source": "none",
+      "reason": "A busca acha a Honda BeAT POP, scooter indonésio, não a Pop 110i."
+    },
+    {
+      "brand": "HONDA",
+      "family": "CH",
+      "source": "none",
+      "reason": "A busca acha a Honda Jazz (CH 50), não a CH 125 Spacy."
+    },
+    {
+      "brand": "KTM",
+      "family": "1190",
+      "source": "none",
+      "reason": "A busca acha a 1190 Adventure, que ia parar nas 1190 RC8."
+    },
+    {
+      "brand": "PEUGEOT",
+      "family": "ZENITH",
+      "source": "none",
+      "reason": "A busca acha o interior de um Peugeot Partner Zenith (carro), não o scooter."
     }
   ]
 }

@@ -222,8 +222,12 @@ Tudo o que é casado pelo nome tem ajuste manual em `data/<fonte>/overrides.json
   mas não outro modelo ("NXR 150" não é "NX 150", "CB500X" não é "CB 500"); um número sozinho só
   vale logo depois da marca ("KTM 890"). Fica em `fallback.json` com a família `moto:<modelo>`, e
   `fallback-titles.json` aceita a mesma família para corrigir à mão. A foto da família continua na
-  frente quando serve (ela traz a galeria). Rendeu ~90 versões (de 1.244 para 1.335 das 2.049 motos); modelos só do Brasil e recentes (CG 160, XRE 190, Factor, Crosser, Fluo,
-  Shineray XY, Dafra Speed) não têm foto livre nem no Commons nem no Openverse.
+  frente quando serve (ela traz a galeria). Um arquivo do Commons da família só serve se os números
+  do nome dele estiverem no da versão (sem contar anos, contadores e ids de foto): "Honda NXR 750
+  Dakar" não é a "NXR 160 BROS", "XL 1200" não é a "XL 883". Isso tirou ~100 fotos erradas (ficaram
+  1.238 das 2.049 motos com foto). A CG 160 usa uma foto de rua de Belo Horizonte escolhida à mão;
+  outras recentes e só do Brasil (XRE 190, Bros 160, Pop 110i, Factor, Crosser, Fluo, Shineray SHI
+  170 e XY, Dafra Speed) não têm foto livre nem no Commons nem no Openverse.
 - **Foto por geração:** artigos com uma infobox por geração (pt:Volkswagen Gol tem do G1 ao G6, cada
   uma com foto e anos de produção) dão a cada ano-modelo a foto da sua geração: a de período mais
   curto que cobre o ano, e um ano depois do fim só quando nenhuma cobre o ano em si (Brasil primeiro

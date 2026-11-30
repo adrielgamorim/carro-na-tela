@@ -160,6 +160,24 @@ describe("fallbackFitsMotorcycle", () => {
     expect(fallbackFitsMotorcycle("Yamaha Fazer 250", "FZ25 250 FAZER FLEX", "YAMAHA", 250)).toBe(true);
     expect(fallbackFitsMotorcycle("BMW R 1250 GS", "G 310 GS", "BMW", 250)).toBe(false);
   });
+
+  it("checks the numbers of a Commons file, whose label is just the line", async () => {
+    const { fallbackFitsMotorcycle } = await import("./fallback.ts");
+    expect(fallbackFitsMotorcycle("HONDA NXR", "NXR 160 BROS FLEX", "HONDA", 160, "Honda NXR 750 Dakar.jpg")).toBe(false);
+    expect(fallbackFitsMotorcycle("Harley-Davidson XL", "XL 883 R", "HARLEY-DAVIDSON", 883, "Harley Davidson XL 1200.jpg")).toBe(false);
+    expect(fallbackFitsMotorcycle("Harley-Davidson XL", "XL 1200 CUSTOM", "HARLEY-DAVIDSON", 1200, "Harley Davidson XL 1200.jpg")).toBe(true);
+  });
+});
+
+describe("commonsNumbersFit", () => {
+  it("skips years, counters and photo ids", async () => {
+    const { commonsNumbersFit } = await import("./fallback.ts");
+    expect(commonsNumbersFit("Husqvarna TE 250 2015.jpg", "TE 250 Heritage")).toBe(true);
+    expect(commonsNumbersFit("Husqvarna 610 SM 2000 IMG 0801.jpg", "SM 610")).toBe(true);
+    expect(commonsNumbersFit("Cagiva Navigator 1000 (12213723496).jpg", "NAVIGATOR 1000")).toBe(true);
+    expect(commonsNumbersFit("Husqvarna TE 250 2015.jpg", "TE 300")).toBe(false);
+    expect(commonsNumbersFit("Moscow, Bajaj Dominar 400 green, Aug 2026 06.jpg", "DOMINAR 160")).toBe(false);
+  });
 });
 
 describe("lineLabel", () => {

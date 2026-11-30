@@ -28,7 +28,8 @@ const genericWords = new Set(["GRAND", "NEW", "NOVO", "NOVA", "THE", "SUV", "VAN
 
 // Brands whose names are common words: a search finds villages ("Wake"),
 // people ("Rely") or paintings ("Baby Buggy") instead of cars.
-const wordBrands = new Set(["ARROW", "BABY", "BRM", "FEVER", "FYBER", "JPX", "RELY", "TAC", "WAKE", "WALK"]);
+// Motorcycle brands too: "Green" found Omaha Beach's "Easy Red und Fox Green", "Bull" a pub.
+const wordBrands = new Set(["ARROW", "BABY", "BRM", "BULL", "FEVER", "FYBER", "GREEN", "JPX", "RELY", "TAC", "WAKE", "WALK"]);
 // Brands with Wikipedia articles of their own, but whose name is a word in
 // file names: "RAM 2500" found a museum amulet of a ram, item 2500.
 const commonsWordBrands = new Set(["RAM"]);
@@ -349,13 +350,19 @@ export async function findFallback(
  * brand, is in the version's name ("Royal Enfield Bullet" for "Bullet 500",
  * "Honda CB500X" for "CB 500X") or says its displacement; not "Honda CBX 750F"
  * for a "CB 500X" nor "Honda Super Cub" for a "SUPER HAWK 1000".
+ *
+ * A Commons file is labeled by the line alone ("HONDA NXR"), so its name
+ * decides too: a model number in it must be the version's ("Honda NXR 750
+ * Dakar" is no "NXR 160 BROS", "Harley Davidson XL 1200" no "XL 883").
  */
 export function fallbackFitsMotorcycle(
   fallbackLabel: string,
   versionName: string,
   brand: string,
   displacementCc: number | undefined,
+  commonsFile?: string,
 ): boolean {
+  if (commonsFile !== undefined && !commonsNumbersFit(commonsFile, versionName)) return false;
   const plain = (text: string) =>
     text
       .normalize("NFD")
@@ -367,6 +374,19 @@ export function fallbackFitsMotorcycle(
   if (brandKey) line = line.slice(brandKey.length);
   if (line && plain(versionName).includes(line)) return true;
   return displacementCc !== undefined && new RegExp(`(?<!\\d)${displacementCc}(?!\\d)`).test(fallbackLabel);
+}
+
+/**
+ * Whether the numbers of a Commons file name are all in the version's name.
+ * Years ("2015", "1996"), counters ("01", "0801") and photo ids (5+ digits)
+ * tell nothing about the model and are skipped.
+ */
+export function commonsNumbersFit(file: string, versionName: string): boolean {
+  const own = new Set(versionName.match(/\d+/g) ?? []);
+  return (file.replace(/\.[a-z]+$/i, "").match(/\d+/g) ?? [])
+    .filter((number) => number.length >= 2 && number.length <= 4 && !number.startsWith("0"))
+    .filter((number) => !(number.length === 4 && Number(number) >= 1950 && Number(number) <= 2099))
+    .every((number) => own.has(number));
 }
 
 export function fallbackFitsModel(fallbackLabel: string, modelLabel: string, brand: string): boolean {

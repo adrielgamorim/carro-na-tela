@@ -332,7 +332,13 @@ export function buildCatalogIndex(
       const familyFallback =
         lineFallback &&
         motorcycle &&
-        !fallbackFitsMotorcycle(lineFallback.label, version.n, brandName(version), version.a?.displacementCc)
+        !fallbackFitsMotorcycle(
+          lineFallback.label,
+          version.n,
+          brandName(version),
+          version.a?.displacementCc,
+          lineFallback.id.startsWith("commons:") ? lineFallback.id.slice("commons:".length) : undefined,
+        )
           ? undefined
           : lineFallback;
       // When the family's picture does not fit, a motorcycle's own model
