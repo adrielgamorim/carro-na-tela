@@ -1,0 +1,18 @@
+// App Android TV do Carro na tela: uma WebView com o site publicado.
+// Gerado pelo GitHub Actions (.github/workflows/android-tv.yml); ver README.
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+rootProject.name = "carro-na-tela-tv"
+include(":app")

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="android:Theme.Material.NoActionBar.Fullscreen">
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:colorAccent">@color/acid</item>
+    </style>
+    <color name="background">#101614</color>
+    <color name="acid">#C8EE72</color>
+</resources>

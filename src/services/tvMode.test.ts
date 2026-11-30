@@ -20,6 +20,8 @@ describe("isSmartTvAgent", () => {
     expect(isSmartTvAgent(fireTv)).toBe(true);
     expect(isSmartTvAgent("Mozilla/5.0 (Linux; Tizen 2.3; SmartHub; SMART-TV; Philips; Saphi) AppleWebKit/538.1")).toBe(true);
     expect(isSmartTvAgent("Mozilla/5.0 (Linux armv7l) AppleWebKit/537.36 Chrome/94.0 Safari/537.36 TitanOS/2.0")).toBe(true);
+    expect(isSmartTvAgent("Mozilla/5.0 (Linux; Android 12; Philips Google TV TA1) AppleWebKit/537.36 Chrome/138.0 Safari/537.36 OMI/4.26.1.97.release")).toBe(true);
+    expect(isSmartTvAgent("Mozilla/5.0 (Linux; Android 14; Pixel 8; wv) AppleWebKit/537.36 Chrome/138.0 Mobile Safari/537.36 CarroNaTelaTV/1.0")).toBe(true);
     expect(isSmartTvAgent(desktop)).toBe(false);
     expect(isSmartTvAgent(phone)).toBe(false);
   });

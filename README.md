@@ -73,7 +73,22 @@ gerado por scripts Node, e a consulta ao vivo passa por um proxy fino da API FIP
   Voltar fecha a galeria ou o comparador ou volta à página anterior. O foco ganha contorno grosso,
   e a linha do filtro inteira acende. `?tv=1` liga e `?tv=0` desliga o modo (a escolha fica
   guardada no navegador), para TVs que se passam por computador e para testar no PC
-  (`src/services/tvMode.ts`, `remoteNavigation.ts`).
+  (`src/services/tvMode.ts`, `remoteNavigation.ts`). `/tv-teste` mostra o que o navegador da TV
+  faz: user agent, teclas do controle, mouse e quais servidores de fotos carregam.
+- App Android TV (`android-tv/`): alguns navegadores de TV (o da Philips Google TV, por exemplo)
+  transformam as setas num ponteiro de mouse e não as repassam ao site. O app abre o site numa
+  WebView, que repassa as teclas, então a navegação do modo TV funciona; o Voltar do controle
+  fecha a galeria ou o comparador antes de voltar a página. Ele carrega o site publicado, então
+  cada deploy chega à TV sem reinstalar. Para instalar, sem a Play Store: na TV, instale o app
+  **Downloader** (esse vem da Play Store), permita que ele instale apps (fontes desconhecidas) e
+  digite `carro-na-tela.agimenescomercial.workers.dev/tv.apk`. O app aparece na tela inicial.
+  - O `.apk` é gerado pelo GitHub Actions (`.github/workflows/android-tv.yml`) a cada push em
+    `android-tv/` (ou à mão, em Actions → App Android TV) e publicado como a Release mais recente;
+    `/tv.apk` redireciona para ela (`public/_redirects`).
+  - A assinatura usa sempre a mesma chave, para uma versão nova instalar por cima: segredos
+    `TV_KEYSTORE_BASE64` (o `.jks` em base64), `TV_KEYSTORE_PASSWORD`, `TV_KEY_ALIAS` e
+    `TV_KEY_PASSWORD`. Guarde o `.jks` e as senhas fora do repositório: sem eles, uma versão
+    nova só instala depois de desinstalar a antiga.
 
 ## Como rodar
 

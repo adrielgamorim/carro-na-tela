@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Carro na tela</string>
+    <string name="offline">Sem conexão. Confira a internet da TV e aperte OK para tentar de novo.</string>
+</resources>

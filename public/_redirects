@@ -1,0 +1,3 @@
+# Short address of the Android TV app, easy to type in the TV's Downloader:
+# the latest .apk built by .github/workflows/android-tv.yml.
+/tv.apk https://github.com/adrielgamorim/carro-na-tela/releases/latest/download/carro-na-tela-tv.apk 302

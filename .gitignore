@@ -58,3 +58,10 @@ data/imprensa/fotos/*
 # Playwright
 test-results/
 playwright-report/
+
+# App Android TV: build e a chave de assinatura (que vai só para os segredos do GitHub).
+android-tv/.gradle/
+android-tv/build/
+android-tv/app/build/
+android-tv/local.properties
+*.jks

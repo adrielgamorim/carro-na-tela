@@ -144,18 +144,23 @@ function focus(element: Focusable) {
 const backKeys = new Set(["GoBack", "BrowserBack", "Back"]);
 const backKeyCodes = new Set([10009, 461]);
 
-function goBack() {
+/** Closes the open gallery or comparison; false when none is open. */
+function closeModal(): boolean {
   const modal = openModal();
   if (modal instanceof HTMLDialogElement) {
     modal.close();
-    return;
+    return true;
   }
   if (modal) {
     // The comparison dialog closes on Escape.
     window.dispatchEvent(new KeyboardEvent("keydown", { key: "Escape", bubbles: true }));
-    return;
+    return true;
   }
-  window.history.back();
+  return false;
+}
+
+function goBack() {
+  if (!closeModal()) window.history.back();
 }
 
 function typing(element: Element | null): boolean {
@@ -192,4 +197,7 @@ export function installRemoteNavigation(): void {
   if (installed) return;
   installed = true;
   window.addEventListener("keydown", handleRemoteKey);
+  // The Android TV app (android-tv/) keeps the Back key and asks the page
+  // first: true when a dialog closed, else the app goes back in history.
+  (window as Window & { carroNaTelaBack?: () => boolean }).carroNaTelaBack = closeModal;
 }
