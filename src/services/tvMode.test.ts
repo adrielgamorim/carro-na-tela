@@ -48,3 +48,13 @@ describe("wantsTvMode", () => {
     expect(wantsTvMode("", tizen, blocked)).toBe(true);
   });
 });
+
+describe("tvZoom", () => {
+  it("shrinks narrow TV layouts to 1280 CSS px and leaves wide ones", async () => {
+    const { tvZoom } = await import("./tvMode");
+    expect(tvZoom(960)).toBe(0.75);
+    expect(tvZoom(1280)).toBe(1);
+    expect(tvZoom(1920)).toBe(1);
+    expect(tvZoom(0)).toBe(1);
+  });
+});

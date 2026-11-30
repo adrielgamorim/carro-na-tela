@@ -65,8 +65,12 @@ export function ModelGallery({ entry }: { entry: CatalogEntry }) {
             decoding="async"
             // Small originals have no 960 px thumbnail.
             onError={(event) => {
+              // Once: after that, a failure is the network (src/services/photoFallback.ts).
+              const image = event.currentTarget;
+              if (image.dataset.smaller === slide.thumb) return;
+              image.dataset.smaller = slide.thumb;
               const smaller = largerThumb(slide.thumb, 500);
-              if (event.currentTarget.src !== smaller) event.currentTarget.src = smaller;
+              if (image.src !== smaller) image.src = smaller;
             }}
           />
           <span className="model-gallery-expand" aria-hidden="true">
@@ -138,7 +142,10 @@ export function ModelGallery({ entry }: { entry: CatalogEntry }) {
               alt={alt}
               // Originals narrower than 1280 px have no such thumbnail.
               onError={(event) => {
-                if (event.currentTarget.src !== slide.thumb) event.currentTarget.src = slide.thumb;
+                const image = event.currentTarget;
+                if (image.dataset.smaller === slide.thumb) return;
+                image.dataset.smaller = slide.thumb;
+                if (image.src !== slide.thumb) image.src = slide.thumb;
               }}
             />
             <p>

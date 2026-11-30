@@ -1,5 +1,6 @@
 import type { Connect, Plugin } from "vite";
 import { createFipeProxy, createMemoryCache } from "./fipe-proxy.ts";
+import { proxyPhoto } from "./photo-proxy.ts";
 
 interface FipeProxyPluginOptions {
   /** Keys in the order they are tried (proxyTokensFromEnv). */
@@ -32,12 +33,26 @@ export function fipeProxyPlugin({
     }
   };
 
+  // Commons photos through the site (server/photo-proxy.ts), as the Worker does.
+  const photos: Connect.NextHandleFunction = async (req, res, next) => {
+    try {
+      const response = await proxyPhoto(new Request(`http://localhost${req.originalUrl ?? req.url}`, { method: req.method }));
+      res.statusCode = response.status;
+      response.headers.forEach((value, name) => res.setHeader(name, value));
+      res.end(Buffer.from(await response.arrayBuffer()));
+    } catch (error) {
+      next(error);
+    }
+  };
+
   return {
     name: "fipe-proxy",
     configureServer(server) {
+      server.middlewares.use("/api/foto", photos);
       server.middlewares.use(mount, middleware);
     },
     configurePreviewServer(server) {
+      server.middlewares.use("/api/foto", photos);
       server.middlewares.use(mount, middleware);
     },
   };

@@ -9,6 +9,7 @@
 
 import { createFipeProxy, proxyTokensFromEnv } from "../server/fipe-proxy.ts";
 import type { ProxyCache } from "../server/fipe-proxy.ts";
+import { proxyPhoto } from "../server/photo-proxy.ts";
 
 interface Env {
   /** FIPE_PROXY_TOKEN, FIPE_TOKEN, FIPE_TOKEN1…: secrets with the FIPE keys. */
@@ -33,6 +34,8 @@ let handle: ReturnType<typeof createFipeProxy> | undefined;
 export default {
   async fetch(request: Request, env: Env, context: ExecutionContext): Promise<Response> {
     const url = new URL(request.url);
+    // Commons photos for devices that cannot load them directly (server/photo-proxy.ts).
+    if (url.pathname === "/api/foto") return proxyPhoto(request);
     if (!proxyPrefix.test(url.pathname)) return env.ASSETS.fetch(request);
     const path = `${url.pathname.replace(proxyPrefix, "") || "/"}${url.search}`;
     handle ??= createFipeProxy({

@@ -3,9 +3,12 @@ import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.tsx'
 import { startTvMode } from './services/tvMode.ts'
+import { installPhotoFallback } from './services/photoFallback.ts'
 
 // Smart TVs: remote navigation and larger focus (services/tvMode.ts).
 void startTvMode()
+// Commons photos through the site when the device cannot load them (services/photoFallback.ts).
+installPhotoFallback()
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

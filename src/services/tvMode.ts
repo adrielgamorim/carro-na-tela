@@ -43,10 +43,28 @@ function safeStorage(): Storage | null {
   }
 }
 
-/** Marks <html data-tv> and turns on the remote's navigation. */
+// Width the page is laid out at, at least. A TV's WebView reports its 1920
+// pixels at double density (960 CSS px), and the site came out twice as big
+// as in the TV's browser (1280).
+const tvLayoutWidth = 1280;
+
+/** The CSS zoom that lays a `viewportWidth` screen out at least `tvLayoutWidth` wide. */
+export function tvZoom(viewportWidth: number): number {
+  if (viewportWidth <= 0 || viewportWidth >= tvLayoutWidth) return 1;
+  return Math.round((viewportWidth / tvLayoutWidth) * 1000) / 1000;
+}
+
+function fitToScreen() {
+  const zoom = tvZoom(window.innerWidth);
+  document.documentElement.style.setProperty("zoom", zoom === 1 ? "" : String(zoom));
+}
+
+/** Marks <html data-tv>, fits the page to the screen and turns on the remote's navigation. */
 export async function startTvMode(): Promise<void> {
   if (!wantsTvMode(window.location.search, navigator.userAgent, safeStorage())) return;
   document.documentElement.dataset.tv = "";
+  fitToScreen();
+  window.addEventListener("resize", fitToScreen);
   const { installRemoteNavigation } = await import("./remoteNavigation.ts");
   installRemoteNavigation();
 }
