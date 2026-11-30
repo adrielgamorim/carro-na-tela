@@ -155,12 +155,36 @@ function move(direction: Direction): boolean {
     focus(first);
     return true;
   }
-  const others = all.filter((element) => element !== current);
+  const others = all.filter((element) => element !== current && reachable(element, current));
   const index = pickNext(current.getBoundingClientRect(), others.map((element) => element.getBoundingClientRect()), direction);
   const next = others[index];
   if (!next) return false;
   focus(next);
   return true;
+}
+
+/** The scrolling box (a filter list) that hides `element`, or null when it shows. */
+function hiddenIn(element: Element): Element | null {
+  const box = element.getBoundingClientRect();
+  for (let parent = element.parentElement; parent && parent !== document.body; parent = parent.parentElement) {
+    const { overflowX, overflowY } = getComputedStyle(parent);
+    if (!/(auto|scroll|hidden)/.test(overflowX + overflowY)) continue;
+    const area = parent.getBoundingClientRect();
+    const outside = box.bottom <= area.top || box.top >= area.bottom || box.right <= area.left || box.left >= area.right;
+    if (outside) return parent;
+  }
+  return null;
+}
+
+/**
+ * Whether the focus may go from `current` to `element`. A list that scrolls
+ * keeps its hidden items just past its edge, on top of whatever is there:
+ * "down" from the line list found a brand hidden under it. Hidden items are
+ * reached only from inside their own list, which then scrolls to them.
+ */
+function reachable(element: Focusable, current: Focusable): boolean {
+  const scroller = hiddenIn(element);
+  return !scroller || scroller.contains(current);
 }
 
 function focus(element: Focusable) {
