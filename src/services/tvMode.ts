@@ -3,7 +3,7 @@
 // for the next visits, for TVs whose browser passes for a desktop one).
 
 const tvAgents =
-  /SMART-?TV|SmartTV|Tizen|Web0S|webOS|NetCast|HbbTV|BRAVIA|VIDAA|Hisense|PhilipsTV|Roku|CrKey|GoogleTV|Android TV|AFT[A-Z]|AppleTV|Opera TV|NETTV|Viera|AQUOS/i;
+  /SMART-?TV|SmartTV|Tizen|Web0S|webOS|NetCast|HbbTV|BRAVIA|VIDAA|Hisense|Philips|Saphi|Titan ?OS|Roku|CrKey|GoogleTV|Google TV|Android TV|AFT[A-Z]|AppleTV|Opera TV|NETTV|Viera|AQUOS/i;
 
 /** Whether the user agent is a smart TV's (Samsung Tizen, LG webOS, Android/Google/Fire TV…). */
 export function isSmartTvAgent(userAgent: string): boolean {

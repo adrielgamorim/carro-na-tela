@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Teste da TV | Carro na tela</title>
+<!--
+  Diagnostics for smart TV browsers (old engines too: plain ES5, no modules).
+  Shows the user agent, whether the remote's keys reach the page and which
+  photo hosts load, for a photo of the screen to tell what fails.
+-->
+<style>
+  body { margin: 0; padding: 24px 32px; background: #101614; color: #eef3ee; font: 20px/1.4 sans-serif; }
+  h1 { margin: 0 0 12px; font-size: 30px; }
+  h2 { margin: 20px 0 6px; font-size: 22px; color: #c8ee72; }
+  code, .mono { font-family: monospace; font-size: 18px; word-break: break-all; }
+  table { border-collapse: collapse; }
+  td { padding: 2px 14px 2px 0; vertical-align: top; }
+  .ok { color: #8fe08f; } .bad { color: #ff8a7a; }
+  .imgs { display: flex; flex-wrap: wrap; gap: 16px; }
+  .imgs div { width: 260px; }
+  .imgs img { display: block; width: 260px; height: 146px; object-fit: cover; background: #26302c; }
+  a, button { display: inline-block; margin: 8px 12px 0 0; padding: 12px 20px; color: #101614; background: #c8ee72; border: 0; border-radius: 8px; font: inherit; font-weight: bold; text-decoration: none; }
+  a:focus, button:focus { outline: 5px solid #fff; outline-offset: 3px; }
+  #keys { min-height: 90px; }
+</style>
+</head>
+<body>
+<h1>Teste da TV</h1>
+<p>Tire uma foto desta tela e mande. Depois aperte as setas, OK e Voltar do controle e tire outra.</p>
+
+<h2>Navegador</h2>
+<p class="mono" id="ua"></p>
+<table id="info"></table>
+
+<h2>Teclas do controle (as últimas)</h2>
+<p class="mono" id="keys">Nenhuma tecla ainda. Aperte as setas do controle.</p>
+<p class="mono" id="mouse">Mouse: nenhum movimento.</p>
+
+<h2>Fotos</h2>
+<div class="imgs">
+  <div><img id="img1" alt="" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Belo_Horizonte_%28December_2024%29_622.jpg/500px-Belo_Horizonte_%28December_2024%29_622.jpg"><span id="img1s">carregando…</span> (thumb.wikimedia.org)</div>
+  <div><img id="img2" alt="" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Belo_Horizonte_%28December_2024%29_622.jpg/500px-Belo_Horizonte_%28December_2024%29_622.jpg"><span id="img2s">carregando…</span> (upload.wikimedia.org)</div>
+  <div><img id="img3" alt="" src="brands/logos/honda.png" style="object-fit: contain"><span id="img3s">carregando…</span> (este site)</div>
+</div>
+
+<h2>Abrir o site</h2>
+<a href="./?tv=1" id="first">Abrir com o modo TV</a>
+<a href="./?tv=0">Abrir sem o modo TV</a>
+
+<script>
+(function () {
+  function $(id) { return document.getElementById(id); }
+  $("ua").textContent = navigator.userAgent;
+
+  function supports(test) {
+    try { return !!test(); } catch (e) { return false; }
+  }
+  var rows = [
+    ["Tela", window.innerWidth + " × " + window.innerHeight + " (zoom " + (window.devicePixelRatio || 1) + ")"],
+    ["Modo TV guardado", supports(function () { return localStorage; }) ? String(localStorage.getItem("carro-na-tela:tv")) : "sem localStorage"],
+    ["Módulos JS", "noModule" in document.createElement("script")],
+    ["fetch", typeof fetch === "function"],
+    ["IntersectionObserver", typeof IntersectionObserver === "function"],
+    ["Array.at", typeof [].at === "function"],
+    ["CSS aspect-ratio", supports(function () { return CSS.supports("aspect-ratio", "16 / 9"); })],
+    ["CSS :has()", supports(function () { return CSS.supports("selector(:has(a))"); })],
+    ["CSS light-dark()", supports(function () { return CSS.supports("color", "light-dark(#000, #fff)"); })],
+    ["Service worker", "serviceWorker" in navigator]
+  ];
+  var table = $("info");
+  for (var i = 0; i < rows.length; i++) {
+    var value = rows[i][1];
+    var row = table.insertRow();
+    row.insertCell().textContent = rows[i][0];
+    var cell = row.insertCell();
+    cell.textContent = value === true ? "sim" : value === false ? "não" : value;
+    if (typeof value === "boolean") cell.className = value ? "ok" : "bad";
+  }
+
+  var keys = [];
+  window.addEventListener("keydown", function (event) {
+    keys.unshift((event.key || "?") + " (" + event.keyCode + ")");
+    keys = keys.slice(0, 12);
+    $("keys").textContent = keys.join("  ·  ");
+  });
+  var moves = 0;
+  window.addEventListener("mousemove", function (event) {
+    moves++;
+    $("mouse").textContent = "Mouse: " + moves + " movimentos, último em " + event.clientX + ", " + event.clientY;
+  });
+
+  function watch(id) {
+    var img = $(id), label = $(id + "s");
+    function done() {
+      var ok = img.naturalWidth > 0;
+      label.textContent = ok ? "carregou" : "falhou";
+      label.className = ok ? "ok" : "bad";
+    }
+    if (img.complete) done();
+    img.onload = done;
+    img.onerror = done;
+  }
+  watch("img1"); watch("img2"); watch("img3");
+  $("first").focus();
+})();
+</script>
+</body>
+</html>

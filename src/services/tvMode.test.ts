@@ -18,6 +18,8 @@ describe("isSmartTvAgent", () => {
     expect(isSmartTvAgent(tizen)).toBe(true);
     expect(isSmartTvAgent(webos)).toBe(true);
     expect(isSmartTvAgent(fireTv)).toBe(true);
+    expect(isSmartTvAgent("Mozilla/5.0 (Linux; Tizen 2.3; SmartHub; SMART-TV; Philips; Saphi) AppleWebKit/538.1")).toBe(true);
+    expect(isSmartTvAgent("Mozilla/5.0 (Linux armv7l) AppleWebKit/537.36 Chrome/94.0 Safari/537.36 TitanOS/2.0")).toBe(true);
     expect(isSmartTvAgent(desktop)).toBe(false);
     expect(isSmartTvAgent(phone)).toBe(false);
   });

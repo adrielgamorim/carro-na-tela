@@ -89,7 +89,7 @@ function visible(element: Focusable): boolean {
 /** The open modal (native dialog or aria-modal), whose controls are the only ones reachable. */
 function openModal(): HTMLElement | null {
   const modals = [...document.querySelectorAll<HTMLElement>("dialog[open], [aria-modal='true']")];
-  return modals.at(-1) ?? null;
+  return modals[modals.length - 1] ?? null;
 }
 
 function candidates(): Focusable[] {
