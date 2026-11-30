@@ -59,10 +59,17 @@ function fitToScreen() {
   document.documentElement.style.setProperty("zoom", zoom === 1 ? "" : String(zoom));
 }
 
+/** Whether the page runs in the Android TV app (set by startTvMode, before the first render). */
+export function isTvApp(): boolean {
+  return "tvApp" in document.documentElement.dataset;
+}
+
 /** Marks <html data-tv>, fits the page to the screen and turns on the remote's navigation. */
 export async function startTvMode(): Promise<void> {
   if (!wantsTvMode(window.location.search, navigator.userAgent, safeStorage())) return;
   document.documentElement.dataset.tv = "";
+  // The Android TV app (android-tv/) says so in its user agent.
+  if (/CarroNaTelaTV/.test(navigator.userAgent)) document.documentElement.dataset.tvApp = "";
   fitToScreen();
   window.addEventListener("resize", fitToScreen);
   const { installRemoteNavigation } = await import("./remoteNavigation.ts");

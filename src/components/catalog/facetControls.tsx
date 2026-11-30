@@ -1,4 +1,5 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
+import type { RefObject } from "react";
 import { Search } from "lucide-react";
 import type { FacetOption } from "../../catalog/filters";
 import type { Labeler } from "./facetValues";
@@ -31,8 +32,28 @@ export function CheckList({
   onToggle,
   hideEmpty = false,
   searchLabel,
-}: FacetProps & { hideEmpty?: boolean; searchLabel: string }) {
+  collapse = false,
+  more = "opções",
+}: FacetProps & {
+  hideEmpty?: boolean;
+  searchLabel: string;
+  /** Once something is checked, show only the checked options and a button to open the rest. */
+  collapse?: boolean;
+  /** What the rest are called, for that button ("marcas"). */
+  more?: string;
+}) {
   const [search, setSearch] = useState("");
+  // The selection the list was opened for: a new choice folds it again.
+  const [openedFor, setOpenedFor] = useState<string | null>(null);
+  const list = useRef<HTMLUListElement>(null);
+  // The button pressed goes away: the focus (the TV remote cursor) goes to the checked option.
+  const fold = (opened: string | null) => {
+    setOpenedFor(opened);
+    requestAnimationFrame(() => list.current?.querySelector<HTMLInputElement>("input:checked")?.focus());
+  };
+  const selection = selected.join("|");
+  const foldable = collapse && selected.length > 0;
+  const folded = foldable && openedFor !== selection;
   const available = hideEmpty
     ? options.filter(
         (option) => option.count > 0 || selected.includes(option.value),
@@ -40,7 +61,9 @@ export function CheckList({
     : options;
   const term = normalize(search.trim());
   // Selected options stay visible so they can be unchecked while searching.
-  const visible = term
+  const visible = folded
+    ? options.filter((option) => selected.includes(option.value))
+    : term
     ? available.filter(
         (option) =>
           selected.includes(option.value) ||
@@ -54,7 +77,13 @@ export function CheckList({
 
   return (
     <>
-      {available.length > searchableFrom && (
+      {/* Same slots folded or not, so the list (and its focused checkbox) stays the same element. */}
+      {foldable && !folded && (
+        <button type="button" className="facet-more" onClick={() => fold(null)}>
+          Recolher {more}
+        </button>
+      )}
+      {!folded && available.length > searchableFrom && (
         <label className="facet-search">
           <Search size={13} aria-hidden="true" />
           <input
@@ -70,19 +99,31 @@ export function CheckList({
         <p className="facet-empty">Nada encontrado para “{search.trim()}”.</p>
       ) : (
         <CheckListItems
+          listRef={list}
           options={visible}
           selected={selected}
           label={label}
           onToggle={onToggle}
         />
       )}
+      {folded && (
+        <button type="button" className="facet-more" onClick={() => fold(selection)}>
+          Mostrar todas as {more} ({options.length})
+        </button>
+      )}
     </>
   );
 }
 
-function CheckListItems({ options: visible, selected, label, onToggle }: FacetProps) {
+function CheckListItems({
+  options: visible,
+  selected,
+  label,
+  onToggle,
+  listRef,
+}: FacetProps & { listRef?: RefObject<HTMLUListElement | null> }) {
   return (
-    <ul className="facet-checklist">
+    <ul className="facet-checklist" ref={listRef}>
       {visible.map((option) => {
         const checked = selected.includes(option.value);
         return (

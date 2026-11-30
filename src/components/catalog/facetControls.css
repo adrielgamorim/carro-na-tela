@@ -82,3 +82,26 @@
       max-height: none;
     }
 }
+
+/* Opens or folds a list that shows only its checked options (CheckList collapse). */
+.facet-more {
+  justify-self: start;
+  min-height: 30px;
+  padding: 0 10px;
+  color: var(--forest);
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.facet-more:hover {
+  border-color: var(--forest);
+}
+
+:root[data-tv] .facet-more {
+  min-height: 40px;
+}

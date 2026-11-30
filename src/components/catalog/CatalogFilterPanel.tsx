@@ -18,6 +18,7 @@ import {
 } from "../../catalog/labels";
 import { motorcycleClasses } from "../../catalog/filters";
 import { CheckList, ChipGroup } from "./facetControls";
+import { isTvApp } from "../../services/tvMode";
 import { activeChips } from "../../catalog/activeChips";
 import { asIs, fromRecord, parseNumber, toggleValue } from "./facetValues";
 import type { Labeler } from "./facetValues";
@@ -69,6 +70,8 @@ export function CatalogFilterPanel({
       years.push(year);
     }
   }
+
+  const tvApp = isTvApp();
 
   function listFacet(facet: ListFacet, label: Labeler) {
     return {
@@ -159,7 +162,8 @@ export function CatalogFilterPanel({
           <summary>Essenciais</summary>
           <div className="facet-field">
             <span className="facet-label">Marca</span>
-            <CheckList {...listFacet("brands", asIs)} searchLabel="Buscar marca" />
+            {/* In the TV app a chosen brand folds the list, so the other filters show (isTvApp). */}
+            <CheckList {...listFacet("brands", asIs)} searchLabel="Buscar marca" collapse={tvApp} more="marcas" />
           </div>
           <div className="facet-field">
             <span className="facet-label">Linha / modelo</span>
