@@ -97,14 +97,42 @@ function candidates(): Focusable[] {
   return [...scope.querySelectorAll<Focusable>(focusable)].filter(visible);
 }
 
-/** Text fields keep left/right for the cursor; up/down leave them. */
+const textTypes = ["text", "search", "email", "url", "tel", "password", "number"];
+
+/** A field the TV keyboard opens for. */
+function isTextField(element: Element | null): element is HTMLInputElement | HTMLTextAreaElement {
+  return element instanceof HTMLTextAreaElement || (element instanceof HTMLInputElement && textTypes.includes(element.type));
+}
+
+/**
+ * Passing over a text field must not pop up the TV keyboard: the arrows land
+ * on it read-only (no keyboard for those), and OK unlocks it to type.
+ */
+function lock(field: HTMLInputElement | HTMLTextAreaElement) {
+  if (field.readOnly) return;
+  field.readOnly = true;
+  field.dataset.tvLocked = "";
+  field.addEventListener("blur", () => unlock(field), { once: true });
+}
+
+function unlock(field: HTMLInputElement | HTMLTextAreaElement) {
+  if (!("tvLocked" in field.dataset)) return;
+  delete field.dataset.tvLocked;
+  field.readOnly = false;
+}
+
+function locked(element: Element | null): element is HTMLInputElement | HTMLTextAreaElement {
+  return isTextField(element) && "tvLocked" in element.dataset;
+}
+
+/** Text fields being typed in keep left/right for the cursor; up/down leave them. */
 function keepsArrow(element: Element | null, direction: Direction): boolean {
+  if (locked(element)) return false;
   if (element instanceof HTMLTextAreaElement) return true;
   if (element instanceof HTMLSelectElement) return false;
   if (!(element instanceof HTMLInputElement)) return false;
   if (element.type === "range") return direction === "left" || direction === "right";
-  const text = ["text", "search", "email", "url", "tel", "password", "number"].includes(element.type);
-  if (!text || direction === "up" || direction === "down") return false;
+  if (!textTypes.includes(element.type) || direction === "up" || direction === "down") return false;
   // At the start (left) or end (right) of the text, the arrow moves on.
   const at = element.selectionStart ?? 0;
   return direction === "left" ? at > 0 : at < element.value.length;
@@ -136,6 +164,7 @@ function move(direction: Direction): boolean {
 }
 
 function focus(element: Focusable) {
+  if (isTextField(element)) lock(element);
   element.focus({ preventScroll: true });
   element.scrollIntoView({ block: "nearest", inline: "nearest" });
 }
@@ -177,6 +206,14 @@ export function handleRemoteKey(event: KeyboardEvent): void {
   if (direction) {
     if (keepsArrow(active, direction)) return;
     if (move(direction)) event.preventDefault();
+    return;
+  }
+  if (event.key === "Enter" && locked(active)) {
+    // OK on a field: type in it. Focusing it again brings up the keyboard.
+    event.preventDefault();
+    unlock(active);
+    active.blur();
+    active.focus({ preventScroll: true });
     return;
   }
   if (event.key === "Enter" && active instanceof HTMLInputElement && (active.type === "checkbox" || active.type === "radio")) {
