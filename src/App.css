@@ -603,3 +603,53 @@ a:focus-visible {
 .link-button:hover {
   color: var(--coral);
 }
+
+/*
+ * TV mode (<html data-tv>, services/tvMode.ts): the focus is the remote's
+ * cursor, so it must be seen from the couch. Instant scrolling keeps up with
+ * a held arrow key.
+ */
+:root[data-tv] {
+  scroll-behavior: auto;
+}
+
+:root[data-tv] :is(a, button, input, select, summary, [tabindex]):focus-visible {
+  outline: 4px solid var(--acid);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 8px rgb(0 0 0 / 0.45);
+}
+
+/* A checkbox is tiny: the whole row lights up instead. */
+:root[data-tv] :is(.facet-check, .facet-toggle) {
+  min-height: 40px;
+  padding: 0 6px;
+  border-radius: 6px;
+}
+
+:root[data-tv] :is(.facet-check, .facet-toggle) input:focus-visible {
+  outline: 0;
+  box-shadow: none;
+}
+
+:root[data-tv] :is(.facet-check, .facet-toggle):has(input:focus-visible) {
+  color: var(--on-accent);
+  background: var(--acid);
+}
+
+:root[data-tv] :is(.facet-check, .facet-toggle):has(input:focus-visible) small {
+  color: inherit;
+}
+
+:root[data-tv] .facet-checklist {
+  max-height: 360px;
+}
+
+:root[data-tv] .facet-chip {
+  min-height: 40px;
+}
+
+/* The card holding the focus stands out from the grid. */
+:root[data-tv] .catalog-card:has(:focus-visible) {
+  outline: 3px solid var(--acid);
+  outline-offset: 2px;
+}

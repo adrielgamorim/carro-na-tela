@@ -2,6 +2,10 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.tsx'
+import { startTvMode } from './services/tvMode.ts'
+
+// Smart TVs: remote navigation and larger focus (services/tvMode.ts).
+void startTvMode()
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>

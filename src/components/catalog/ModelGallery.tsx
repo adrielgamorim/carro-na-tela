@@ -121,6 +121,8 @@ export function ModelGallery({ entry }: { entry: CatalogEntry }) {
         aria-label={`Fotos de ${label}`}
         onClose={() => setEnlarged(false)}
         onKeyDown={(event) => {
+          // Handled: a TV remote's arrows (services/remoteNavigation.ts) leave them alone.
+          if (event.key === "ArrowLeft" || event.key === "ArrowRight") event.preventDefault();
           if (event.key === "ArrowLeft") go(-1);
           if (event.key === "ArrowRight") go(1);
         }}

@@ -67,6 +67,13 @@ gerado por scripts Node, e a consulta ao vivo passa por um proxy fino da API FIP
   e compara até 4 de uma vez. Ficam no navegador (`localStorage`), sem conta.
 - Cada dado traz a fonte e a confiança: "exata" quando é desta versão, "aproximada" quando foi
   casado pelo nome e pode descrever uma versão vizinha.
+- Modo TV: no navegador de uma smart TV (Samsung Tizen, LG webOS, Android/Google TV, Fire TV e
+  outras, pelo user agent) o site é navegado pelo controle. As setas levam o foco ao controle mais
+  próximo naquela direção (filtros, cards, botões), OK marca as caixas de filtro e abre links, e
+  Voltar fecha a galeria ou o comparador ou volta à página anterior. O foco ganha contorno grosso,
+  e a linha do filtro inteira acende. `?tv=1` liga e `?tv=0` desliga o modo (a escolha fica
+  guardada no navegador), para TVs que se passam por computador e para testar no PC
+  (`src/services/tvMode.ts`, `remoteNavigation.ts`).
 
 ## Como rodar
 
