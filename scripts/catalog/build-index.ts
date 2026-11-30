@@ -20,6 +20,7 @@ import { writeFileRetrying } from "../write-file.ts";
 import { join } from "node:path";
 import { parseArgs } from "node:util";
 import { buildCatalogIndex } from "./catalog-index.ts";
+import { withServedPhotoUrls } from "./photo-urls.ts";
 import { splitCatalogIndex } from "../../src/catalog/indexShards.ts";
 import type { CrawlSnapshot, InmetroOverride } from "./catalog-index.ts";
 import type { PbevRow } from "../../src/catalog/inmetro.ts";
@@ -130,7 +131,8 @@ const crashTests = await readFile("data/seguranca/latinncap.json", "utf8")
 const insurance = await readFile("data/seguro/autoseg.json", "utf8")
   .then((text) => JSON.parse(text) as AutosegFile)
   .catch(() => undefined);
-const index = buildCatalogIndex(snapshots, {
+// Photo URLs as served (photo-urls.ts): upload.wikimedia.org, which every browser loads.
+const index = withServedPhotoUrls(buildCatalogIndex(snapshots, {
   pbev,
   overrides,
   onWarning: (message) => console.warn(`Aviso: ${message}`),
@@ -142,7 +144,7 @@ const index = buildCatalogIndex(snapshots, {
   equipment,
   crashTests,
   insurance,
-});
+}));
 
 // Photo galleries (npm run fetch:galeria): one file per model, loaded by the
 // version page; the index only says how many photos a model has.
@@ -173,9 +175,9 @@ for (const model of index.models ?? []) {
   if (!photos.length && !fromPress.length) continue;
   flickrPhotos += photos.length - own.length;
   pressPhotos += fromPress.length;
-  const file: GalleryFile = {
+  const file: GalleryFile = withServedPhotoUrls({
     photos: [...fromPress, ...photos.map(({ file, page, ...photo }) => ({ ...photo, page: page ?? commonsFile(file) }))],
-  };
+  });
   await writeFileRetrying(join(values.out, galleryPath(model.id)), JSON.stringify(file));
   model.gallery = file.photos.length;
   galleryPhotos += file.photos.length;
