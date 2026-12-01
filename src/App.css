@@ -653,3 +653,11 @@ a:focus-visible {
   outline: 3px solid var(--acid);
   outline-offset: 2px;
 }
+
+/* The remote's shortcut back to the top of the filters (goHome in remoteNavigation.ts). */
+:root[data-tv] .catalog-filters-heading::after {
+  content: "◀ topo";
+  color: var(--muted);
+  font-size: 11px;
+  white-space: nowrap;
+}

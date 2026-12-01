@@ -138,6 +138,55 @@ function keepsArrow(element: Element | null, direction: Direction): boolean {
   return direction === "left" ? at > 0 : at < element.value.length;
 }
 
+/** Index of the box whose center is nearest `from`'s, or -1. */
+export function pickNearest(from: Box, boxes: Box[]): number {
+  const center = (box: Box) => [(box.left + box.right) / 2, (box.top + box.bottom) / 2] as const;
+  const [x, y] = center(from);
+  let best = -1;
+  let bestDistance = Infinity;
+  for (const [index, box] of boxes.entries()) {
+    const [bx, by] = center(box);
+    const distance = Math.hypot(bx - x, by - y);
+    if (distance < bestDistance) {
+      bestDistance = distance;
+      best = index;
+    }
+  }
+  return best;
+}
+
+// Where the focus was: when its control goes away (a cleared filter, the
+// "Limpar" button), the focus moves to the nearest one, not to the top.
+let lastFocused: Element | null = null;
+let lastBox: Box | null = null;
+// Its region (the filter panel): the nearest control there comes first.
+let lastRegion: Element | null = null;
+
+function remember(element: Element | null) {
+  if (!element || element === document.body) return;
+  lastFocused = element;
+  lastBox = element.getBoundingClientRect();
+  lastRegion = element.closest("[data-remote-home]");
+}
+
+/** Focuses the control nearest where the lost focus was. */
+function recover(): boolean {
+  if (!lastBox) return false;
+  const shown = candidates().filter((element) => !hiddenIn(element));
+  const region = lastRegion?.isConnected ? lastRegion : null;
+  const inRegion = region ? shown.filter((element) => region.contains(element)) : [];
+  const all = inRegion.length ? inRegion : shown;
+  const next = all[pickNearest(lastBox, all.map((element) => element.getBoundingClientRect()))];
+  if (!next) return false;
+  focus(next);
+  return true;
+}
+
+function focusLost(): boolean {
+  const active = document.activeElement;
+  return (!active || active === document.body) && lastFocused !== null && !lastFocused.isConnected;
+}
+
 function move(direction: Direction): boolean {
   const active = document.activeElement;
   const current =
@@ -146,6 +195,7 @@ function move(direction: Direction): boolean {
       : null;
   const all = candidates();
   if (!current || !all.includes(current)) {
+    if (focusLost() && recover()) return true;
     // Nothing focused yet: the first control on screen.
     const first = all.find((element) => {
       const box = element.getBoundingClientRect();
@@ -223,13 +273,28 @@ function typing(element: Element | null): boolean {
   );
 }
 
+/**
+ * Left with nothing to the left, inside a region marked data-remote-home (the
+ * filter panel): back to its top, instead of going up item by item.
+ */
+function goHome(from: Element | null): boolean {
+  const region = from?.closest("[data-remote-home]");
+  if (!region) return false;
+  for (const element of region.querySelectorAll("*")) if (element.scrollTop > 0) element.scrollTop = 0;
+  const first = candidates().find((element) => region.contains(element) && !hiddenIn(element));
+  if (!first || first === from) return false;
+  focus(first);
+  return true;
+}
+
 export function handleRemoteKey(event: KeyboardEvent): void {
   if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey) return;
   const active = document.activeElement;
+  remember(active);
   const direction = arrows[event.key];
   if (direction) {
     if (keepsArrow(active, direction)) return;
-    if (move(direction)) event.preventDefault();
+    if (move(direction) || (direction === "left" && goHome(active))) event.preventDefault();
     return;
   }
   if (event.key === "Enter" && locked(active)) {
@@ -258,6 +323,18 @@ export function installRemoteNavigation(): void {
   if (installed) return;
   installed = true;
   window.addEventListener("keydown", handleRemoteKey);
+  window.addEventListener("focusin", (event) => remember(event.target instanceof Element ? event.target : null));
+  // A focused control that goes away leaves the focus on the page: move it
+  // to the nearest control right away, so the cursor stays in sight.
+  let pending = false;
+  new MutationObserver(() => {
+    if (pending || !focusLost()) return;
+    pending = true;
+    requestAnimationFrame(() => {
+      pending = false;
+      if (focusLost()) recover();
+    });
+  }).observe(document.body, { childList: true, subtree: true });
   // The Android TV app (android-tv/) keeps the Back key and asks the page
   // first: true when a dialog closed, else the app goes back in history.
   (window as Window & { carroNaTelaBack?: () => boolean }).carroNaTelaBack = closeModal;

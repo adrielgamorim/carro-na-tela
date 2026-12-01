@@ -109,6 +109,8 @@ export function CatalogFilterPanel({
       id={id}
       className={`catalog-filters${open ? " catalog-filters-open" : ""}`}
       aria-label="Filtros do catálogo"
+      // TV remote: left at the panel edge comes back to its top (services/remoteNavigation.ts).
+      data-remote-home=""
     >
       <div className="catalog-filters-heading">
         <h2>

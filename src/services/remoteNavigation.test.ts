@@ -39,3 +39,12 @@ describe("pickNext", () => {
     expect(pickNext(rows[2]!, rows.slice(0, 2), "up")).toBe(1);
   });
 });
+
+describe("pickNearest", () => {
+  it("finds the control nearest where the focus was", async () => {
+    const { pickNearest } = await import("./remoteNavigation");
+    const gone = box(0, 100, 100, 30);
+    expect(pickNearest(gone, [box(0, 0, 100, 30), box(0, 140, 100, 30), box(400, 100)])).toBe(1);
+    expect(pickNearest(gone, [])).toBe(-1);
+  });
+});
