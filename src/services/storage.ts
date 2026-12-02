@@ -2,6 +2,10 @@ import type { FipeVehicle } from "../types/vehicle";
 
 const sessionKey = "carro-na-tela:session:v1";
 const maxComparison = 4;
+// Consulted vehicles kept between visits: the most recent ones, plus any in
+// the comparison. Each consultation and comparison adds one, so without a cap
+// the list would only grow.
+export const maxStoredConsulted = 50;
 
 export interface StoredSession {
   consulted: FipeVehicle[];
@@ -66,6 +70,15 @@ export function loadSession(
   }
 }
 
+/** The consulted vehicles to store: newest first, capped, compared ones kept. */
+export function storedConsulted({ consulted, comparison }: StoredSession): FipeVehicle[] {
+  const kept = consulted.slice(0, maxStoredConsulted);
+  const compared = consulted.filter(
+    (vehicle) => comparison.some((item) => item.id === vehicle.id) && !kept.includes(vehicle),
+  );
+  return [...kept, ...compared];
+}
+
 export function saveSession(
   session: StoredSession,
   storage: KeyValueStorage | undefined = defaultStorage(),
@@ -74,7 +87,7 @@ export function saveSession(
     storage?.setItem(
       sessionKey,
       JSON.stringify({
-        consulted: session.consulted,
+        consulted: storedConsulted(session),
         comparisonIds: session.comparison.map((vehicle) => vehicle.id),
       }),
     );

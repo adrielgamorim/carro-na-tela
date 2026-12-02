@@ -112,7 +112,7 @@ jobs:
             echo "Sem CLOUDFLARE_API_TOKEN: o site não foi publicado."
             exit 0
           fi
-          npx --yes wrangler@4.155.0 deploy
+          npx wrangler deploy
 
       - name: Log da execução
         if: always()

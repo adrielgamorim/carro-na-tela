@@ -38,6 +38,20 @@ function redirect(image: HTMLImageElement) {
   if (src.startsWith(commons)) image.setAttribute("src", proxiedPhoto(src));
 }
 
+/**
+ * Whether a failed photo is likely the network, not a missing file. Commons
+ * makes thumbnails of up to 500 px for practically every photo (cards, the
+ * gallery's fallback size and its strip), while a larger one (the gallery's
+ * 960 px) does not exist for small originals, and the gallery falls back to
+ * 500 px by itself. On a TV, where the network is the known problem, any
+ * photo is retried.
+ */
+export function worthRetrying(src: string, onTv: boolean): boolean {
+  if (viaSite || onTv) return true;
+  const width = Number(/\/(\d+)px-[^/]*$/.exec(src)?.[1]);
+  return width > 0 && width <= 500;
+}
+
 export function installPhotoFallback(): void {
   viaSite = readSession();
   document.addEventListener(
@@ -46,7 +60,9 @@ export function installPhotoFallback(): void {
       const image = event.target;
       if (!(image instanceof HTMLImageElement)) return;
       const src = image.getAttribute("src") ?? "";
-      if (src.startsWith(commons)) image.setAttribute("src", proxiedPhoto(src));
+      if (src.startsWith(commons) && worthRetrying(src, "tv" in document.documentElement.dataset)) {
+        image.setAttribute("src", proxiedPhoto(src));
+      }
     },
     true,
   );

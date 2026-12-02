@@ -361,7 +361,8 @@ não mudam, então ficam 30 dias no cache; a lista de referências, 6 horas.
 - **Dev e `npm run preview`:** o proxy roda dentro do servidor do Vite (`server/vite-plugin.ts`),
   com cache em memória. Ele tenta `FIPE_PROXY_TOKEN`, `FIPE_TOKEN` e as numeradas da maior para a
   menor (o crawler usa da menor para a maior), passando para a próxima em 429 ou chave recusada e
-  terminando no acesso anônimo. Uma chave só para o proxy evita dividir a cota com o crawler.
+  terminando no acesso anônimo. Uma chave só para o proxy evita dividir a cota com o crawler. A
+  primeira chave volta depois do reset da cota (o `x-ratelimit-reset` da resposta, ou 24 h).
 - **Produção:** um Cloudflare Worker só (`worker/index.ts`, configuração em `wrangler.toml`) serve o
   build (`dist/`) como arquivos estáticos e o proxy em `/api/fipe`, no mesmo domínio: o build usa o
   `/api/fipe` padrão, sem `VITE_FIPE_API_URL` nem CORS. Só `/api/*` executa o código; o resto sai
@@ -369,13 +370,18 @@ não mudam, então ficam 30 dias no cache; a lista de referências, 6 horas.
   `?view=consulta`) caem no `index.html`. O cache das respostas da FIPE só vale num domínio próprio
   (em `*.workers.dev` cada consulta vai à FIPE).
 - Para testar o build como na Cloudflare, sem conta: `npm run build && npx wrangler dev` (lê as
-  chaves do `.env`).
+  chaves do `.env`). O wrangler vem do projeto (`devDependencies`, versão fixa), o mesmo da daily.
+- **Cabeçalhos** (`public/_headers`): os assets com hash ficam em cache por um ano (`immutable`), e
+  todas as páginas levam CSP, `nosniff`, `Referrer-Policy` e `Permissions-Policy`. A CSP libera o
+  script de tema do `index.html` pelo hash e as fotos só de `upload.wikimedia.org` e
+  `live.staticflickr.com`; `server/headers.test.ts` confere os hashes e os servidores de fotos do
+  catálogo. A `/tv-teste` tem a sua.
 
 - A lógica fica em `server/fipe-proxy.ts` (rotas, cache, CORS, erros), a mesma nos dois ambientes.
 
 ## Arquitetura
 
-**Stack:** React 19 (só `lucide-react` de dependência), TypeScript 6 (strict por padrão), Vite 8,
+**Stack:** React 19 (só `lucide-react` e as fontes `@fontsource` de dependência), TypeScript 6 (strict por padrão), Vite 8,
 Vitest 5 com jsdom e Testing Library, ESLint 10. Os scripts rodam com o TypeScript nativo do Node
 24, por isso imports relativos alcançados por eles usam a extensão `.ts`.
 
@@ -386,8 +392,12 @@ Vitest 5 com jsdom e Testing Library, ESLint 10. Os scripts rodam com o TypeScri
   o código nem o índice do Catálogo (chunk próprio via `React.lazy`, buscado ao passar o mouse no
   link), e a tabela comparativa também é um chunk à parte.
 - No build de produção, um service worker (`public/sw.js`) guarda a página, os assets e os JSONs do
-  catálogo: com internet vale sempre a versão nova; sem internet, abre a última baixada. O proxy da
-  FIPE não passa por ele.
+  catálogo: com internet vale sempre a versão nova; sem internet (ou com a rede travada por 6 s),
+  abre a última baixada. Um JSON só é gravado de novo quando o ETag muda, e os assets de builds
+  anteriores aos dois últimos são apagados (`asset-list.json`), para uma aba aberta antes do deploy
+  ainda achar os seus. Os proxies não passam por ele.
+- As fontes (IBM Plex Sans e Barlow Condensed, só latim) vêm do próprio site (`@fontsource`): nada
+  é pedido ao Google, e funcionam offline.
 - Cada fonte externa é um *provider* com resultado `{ source, confidence, data }`. O
   `enrichment.ts` consulta todos em paralelo, e uma fonte que falha não derruba as outras.
 - Funções puras para parsing, casamento e filtros, testadas sem rede; os efeitos ficam nos hooks e

@@ -69,3 +69,21 @@ describe("session storage", () => {
     });
   });
 });
+
+describe("stored consulted vehicles", () => {
+  it("keeps the 50 most recent, plus the compared ones beyond them", async () => {
+    const { maxStoredConsulted, storedConsulted } = await import("./storage");
+    const many = Array.from({ length: 60 }, (_, index) => ({ ...civic, id: `cars:1:${index}:2020` }));
+    const oldCompared = many[59]!;
+    const stored = storedConsulted({ consulted: many, comparison: [many[0]!, oldCompared] });
+    expect(stored).toHaveLength(maxStoredConsulted + 1);
+    expect(stored.slice(0, maxStoredConsulted)).toEqual(many.slice(0, maxStoredConsulted));
+    expect(stored.at(-1)).toBe(oldCompared);
+
+    const storage = memoryStorage();
+    saveSession({ consulted: many, comparison: [oldCompared] }, storage);
+    const loaded = loadSession(storage);
+    expect(loaded.consulted).toHaveLength(maxStoredConsulted + 1);
+    expect(loaded.comparison.map((vehicle) => vehicle.id)).toEqual([oldCompared.id]);
+  });
+});

@@ -18,38 +18,12 @@ de prioridade.
       (clone lento, limites do GitHub). Saídas: gerar `public/catalog` no build (CI e daily) a
       partir de `data/` e tirar do git, ou publicar o gerado fora do git (R2, release); depois,
       enxugar o histórico.
-- [ ] **Service worker sem limpeza** (`public/sw.js`): grava o `index.json` (6,3 MB) de novo a cada
-      visita e nunca apaga os JS/CSS de builds antigos, que se acumulam a cada deploy com código
-      novo; só trocar o `cacheName` limpa. Apagar o que não é do build atual (lista no `install`),
-      não regravar quando o ETag não mudou e pôr tempo-limite no `networkFirst`, que hoje espera
-      uma rede travada até o fim.
 
 **Média**
 
-- [ ] **Cabeçalhos HTTP:** os arquivos com hash em `/assets/` saem com
-      `Cache-Control: public, max-age=0, must-revalidate`, então o navegador revalida tudo a cada
-      visita. Um `public/_headers` com `max-age=31536000, immutable` para `/assets/*` resolve. O site
-      também não manda CSP, `X-Content-Type-Options` nem `Referrer-Policy`.
-- [ ] **Rodízio de chaves do proxy não volta** (`server/fipe-proxy.ts`): `current` só avança.
-      Depois que as chaves se esgotam, o Worker fica no acesso anônimo até a instância reiniciar,
-      mesmo com a cota de volta. Voltar à primeira chave depois do reset (24 h, ou o
-      `x-ratelimit-reset` da resposta).
 - [ ] **`/api/fipe` e `/api/foto` abertos sem limite:** qualquer um pode gastar a cota da FIPE e as
       requisições do Worker (100 mil/dia no plano grátis). Regra de rate limit da Cloudflare quando
       houver domínio próprio (no `workers.dev` não há WAF).
-- [ ] **Fallback de fotos chamado à toa** (`src/services/photoFallback.ts`): qualquer foto que
-      falha vai a `/api/foto`, inclusive os tamanhos que não existem (a galeria tenta 960 px antes de
-      500 px nos originais pequenos). Isso gasta requisições do Worker em todo navegador. Ligar o
-      fallback só depois que uma foto de card falhar, ou só no modo TV.
-- [ ] **Consultados sem limite no `localStorage`** (`src/App.tsx`, `addConsulted` e
-      `toggleCatalogComparison`): cada consulta e cada comparação ficam na sessão para sempre.
-      Limitar (por exemplo, às 50 mais recentes, mantendo as que estão no comparador).
-- [ ] **Wrangler fora do `package.json`:** o deploy local (`npx wrangler deploy`) usa a versão que o
-      npx achar, e a daily fixa a 4.155.0. Pôr em `devDependencies`. Também declarar o Node 24
-      (`engines` ou `.nvmrc`): os scripts rodam com `node arquivo.ts`.
-- [ ] **Fontes do Google:** cada visita manda o IP ao Google (LGPD), e o service worker não guarda
-      as fontes (offline, o site cai na fonte do sistema). Hospedar Barlow Condensed e IBM Plex Sans
-      no próprio site.
 
 **Baixa**
 
@@ -165,6 +139,16 @@ O que se sabe de cada um, para rever se algo mudar. Não são tarefas.
 
 ## Concluído
 
+- [x] Itens da revisão de 02/12/2026 (feitos em 02/12): o service worker apaga os assets de builds
+      anteriores aos dois últimos (`asset-list.json`; uma aba aberta antes do deploy ainda acha os seus),
+      não guarda como `.js` a página que o servidor devolve para um arquivo que não existe, guarda só a
+      página do app como app, só regrava um JSON quando o ETag muda e cai na cópia guardada se a
+      rede travar por 6 s; `public/_headers` com assets `immutable` e CSP, `nosniff`,
+      `Referrer-Policy` e `Permissions-Policy` (testado no `wrangler dev`); a primeira chave do proxy
+      volta depois do reset da cota (em segundos ou como data, no máximo 24 h); o fallback de fotos só age nas miniaturas de até 500 px (as que o Commons sempre tem) ou no modo TV; os
+      consultados guardados ficam nos 50 mais recentes (mais os do comparador); wrangler 4.170.0 fixo
+      nas `devDependencies` (com `ws` corrigido por `overrides`, `npm audit` zerado) e Node 24 em
+      `engines`; fontes do próprio site (`@fontsource`), sem chamar o Google.
 - [x] Publicação da daily (revisão de 02/12/2026, `scripts/catalog/publish-daily.sh`): o checkout
       não guarda mais a deploy key, que só existe em disco durante o `git push`; e um `main` que
       andou durante a execução não faz mais o push falhar: o commit vai para cima dele sem os arquivos

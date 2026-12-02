@@ -178,3 +178,63 @@ describe("proxy keys", () => {
     expect(fetch).toHaveBeenCalledTimes(2);
   });
 });
+
+describe("key rotation over time", () => {
+  it("goes back to the first key once its quota resets", async () => {
+    const sent: (string | null)[] = [];
+    let clock = 0;
+    let firstUsedUp = true;
+    const fetch = vi.fn(async (_url: string, init?: RequestInit) => {
+      const token = new Headers(init?.headers).get("X-Subscription-Token");
+      sent.push(token);
+      if (token === "a" && firstUsedUp) return new Response("{}", { status: 429, headers: { "x-ratelimit-reset": "3600" } });
+      return new Response("[]", { status: 200 });
+    });
+    const handle = createFipeProxy({ tokens: ["a", "b"], fetch: fetch as typeof globalThis.fetch, now: () => clock });
+
+    await handle(new Request("http://x/"), "/references");
+    expect(sent).toEqual(["a", "b"]);
+    // Before the reset, "b" is used directly.
+    clock = 3_599_000;
+    await handle(new Request("http://x/"), "/cars/brands");
+    expect(sent.at(-1)).toBe("b");
+    // After it, "a" again.
+    firstUsedUp = false;
+    clock = 3_600_000;
+    await handle(new Request("http://x/"), "/motorcycles/brands");
+    expect(sent.at(-1)).toBe("a");
+  });
+
+  it("waits a day when the answer does not say when the quota resets", async () => {
+    const sent: (string | null)[] = [];
+    let clock = 0;
+    const fetch = vi.fn(async (_url: string, init?: RequestInit) => {
+      const token = new Headers(init?.headers).get("X-Subscription-Token");
+      sent.push(token);
+      return new Response(token === "a" && clock === 0 ? "{}" : "[]", { status: token === "a" && clock === 0 ? 429 : 200 });
+    });
+    const handle = createFipeProxy({ tokens: ["a"], fetch: fetch as typeof globalThis.fetch, now: () => clock });
+    await handle(new Request("http://x/"), "/references");
+    clock = 24 * 60 * 60 * 1000 - 1;
+    await handle(new Request("http://x/"), "/cars/brands");
+    expect(sent.at(-1)).toBeNull();
+    clock += 1;
+    await handle(new Request("http://x/"), "/trucks/brands");
+    expect(sent.at(-1)).toBe("a");
+  });
+});
+
+describe("quotaBackAt", () => {
+  it("reads seconds from now, or a Unix time, within a day", async () => {
+    const { quotaBackAt } = await import("./fipe-proxy.ts");
+    const now = 1_796_000_000_000;
+    expect(quotaBackAt("3600", now)).toBe(now + 3_600_000);
+    expect(quotaBackAt("86400", now)).toBe(now + 86_400_000);
+    expect(quotaBackAt(String(now / 1000 + 600), now)).toBe(now + 600_000);
+    expect(quotaBackAt(null, now)).toBe(now + 86_400_000);
+    expect(quotaBackAt("abc", now)).toBe(now + 86_400_000);
+    // Never more than a day, never in the past.
+    expect(quotaBackAt("9999999", now)).toBe(now + 86_400_000);
+    expect(quotaBackAt(String(now / 1000 - 600), now)).toBe(now);
+  });
+});

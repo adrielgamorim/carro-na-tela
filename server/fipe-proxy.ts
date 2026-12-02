@@ -27,6 +27,8 @@ export interface FipeProxyOptions {
   /** Lets the runtime finish cache writes after the response (Worker ctx.waitUntil). */
   waitUntil?: (promise: Promise<unknown>) => void;
   timeoutMs?: number;
+  /** Clock, for tests. */
+  now?: () => number;
 }
 
 const vehicle = "(?:cars|motorcycles|trucks)";
@@ -98,12 +100,27 @@ function json(status: number, body: unknown, headers: Record<string, string> = {
   });
 }
 
+/**
+ * When a used-up key's quota is back: `x-ratelimit-reset` in seconds from now
+ * (the FIPE sends 86400), or a Unix time in seconds as some APIs do; within a
+ * day either way, which is also the wait when the header is missing.
+ */
+export function quotaBackAt(reset: string | null, nowMs: number): number {
+  const value = Number(reset);
+  const latest = nowMs + day * 1000;
+  if (!(value > 0)) return latest;
+  // Above 10^9 it can only be a date (2001 on), not a wait in seconds.
+  const at = value > 1e9 ? value * 1000 : nowMs + value * 1000;
+  return Math.min(Math.max(at, nowMs), latest);
+}
+
 export function createFipeProxy(options: FipeProxyOptions = {}) {
   const {
     allowedOrigins = [],
     cache,
     timeoutMs = 15_000,
     waitUntil,
+    now = Date.now,
   } = options;
   const fetchImpl = options.fetch ?? fetch;
   // undefined = anonymous, always the last resort.
@@ -111,8 +128,10 @@ export function createFipeProxy(options: FipeProxyOptions = {}) {
     ...(options.tokens ?? (options.token ? [options.token] : [])),
     undefined,
   ];
-  // Shared by every request: once a key is used up, the next ones skip it.
+  // Shared by every request: once a key is used up, the next ones skip it,
+  // until its quota comes back (24 h, or the x-ratelimit-reset it answered).
   let current = 0;
+  let retryFirstAt: number | undefined;
 
   /** `path` is relative to the proxy mount, e.g. "/cars/brands?reference=338". */
   return async function handle(
@@ -159,6 +178,11 @@ export function createFipeProxy(options: FipeProxyOptions = {}) {
       });
     }
 
+    if (current > 0 && retryFirstAt !== undefined && now() >= retryFirstAt) {
+      current = 0;
+      retryFirstAt = undefined;
+    }
+
     let upstream: Response;
     for (;;) {
       const key = current;
@@ -175,7 +199,11 @@ export function createFipeProxy(options: FipeProxyOptions = {}) {
       const keyUsedUp = upstream.status === 429 || upstream.status === 401 || upstream.status === 403;
       if (!keyUsedUp || key >= keys.length - 1) break;
       // Another request may have moved on already.
-      if (current === key) current = key + 1;
+      if (current === key) {
+        current = key + 1;
+        // The first key to give out is the first to come back.
+        if (retryFirstAt === undefined) retryFirstAt = quotaBackAt(upstream.headers.get("x-ratelimit-reset"), now());
+      }
     }
 
     if (!upstream.ok) {
