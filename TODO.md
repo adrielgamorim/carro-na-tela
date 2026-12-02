@@ -1,13 +1,76 @@
 # TODO — Carro na tela
 
-O projeto está completo: não há trabalho de desenvolvimento em aberto. Este arquivo guarda a
+Este arquivo guarda o que está [a fazer](#a-fazer) (os achados da revisão de 02/12/2026), a
 rotina de [manutenção](#manutenção), os [limites conhecidos](#limites-conhecidos) (o que não tem
 fonte aberta, para rever se algo mudar), as ideias para o [futuro](#futuro) e o que já foi
 [concluído](#concluído). Antes de integrar uma fonte nova, confira os termos de uso dela.
 
 ## A fazer
 
-- [x] Acrescentar botão de voltar ao topo quando o usuário rolar a página para baixo.
+Revisão de 02/12/2026 (testes, tipos e lint passavam; `npm audit` sem vulnerabilidades). Em ordem
+de prioridade.
+
+**Alta**
+
+- [ ] **Repositório crescendo rápido:** 810 MB compactados em 5 semanas (57 commits da daily desde
+      26/10/2026). Cada execução recommita o índice (6,3 MB), as fatias de `public/catalog/marcas`,
+      as galerias e o histórico, duas vezes por dia. Nesse ritmo passa de 1 GB em poucas semanas
+      (clone lento, limites do GitHub). Saídas: gerar `public/catalog` no build (CI e daily) a
+      partir de `data/` e tirar do git, ou publicar o gerado fora do git (R2, release); depois,
+      enxugar o histórico.
+- [ ] **Service worker sem limpeza** (`public/sw.js`): grava o `index.json` (6,3 MB) de novo a cada
+      visita e nunca apaga os JS/CSS de builds antigos, que se acumulam a cada deploy com código
+      novo; só trocar o `cacheName` limpa. Apagar o que não é do build atual (lista no `install`),
+      não regravar quando o ETag não mudou e pôr tempo-limite no `networkFirst`, que hoje espera
+      uma rede travada até o fim.
+
+**Média**
+
+- [ ] **Cabeçalhos HTTP:** os arquivos com hash em `/assets/` saem com
+      `Cache-Control: public, max-age=0, must-revalidate`, então o navegador revalida tudo a cada
+      visita. Um `public/_headers` com `max-age=31536000, immutable` para `/assets/*` resolve. O site
+      também não manda CSP, `X-Content-Type-Options` nem `Referrer-Policy`.
+- [ ] **Rodízio de chaves do proxy não volta** (`server/fipe-proxy.ts`): `current` só avança.
+      Depois que as chaves se esgotam, o Worker fica no acesso anônimo até a instância reiniciar,
+      mesmo com a cota de volta. Voltar à primeira chave depois do reset (24 h, ou o
+      `x-ratelimit-reset` da resposta).
+- [ ] **`/api/fipe` e `/api/foto` abertos sem limite:** qualquer um pode gastar a cota da FIPE e as
+      requisições do Worker (100 mil/dia no plano grátis). Regra de rate limit da Cloudflare quando
+      houver domínio próprio (no `workers.dev` não há WAF).
+- [ ] **Fallback de fotos chamado à toa** (`src/services/photoFallback.ts`): qualquer foto que
+      falha vai a `/api/foto`, inclusive os tamanhos que não existem (a galeria tenta 960 px antes de
+      500 px nos originais pequenos). Isso gasta requisições do Worker em todo navegador. Ligar o
+      fallback só depois que uma foto de card falhar, ou só no modo TV.
+- [ ] **Consultados sem limite no `localStorage`** (`src/App.tsx`, `addConsulted` e
+      `toggleCatalogComparison`): cada consulta e cada comparação ficam na sessão para sempre.
+      Limitar (por exemplo, às 50 mais recentes, mantendo as que estão no comparador).
+- [ ] **Wrangler fora do `package.json`:** o deploy local (`npx wrangler deploy`) usa a versão que o
+      npx achar, e a daily fixa a 4.155.0. Pôr em `devDependencies`. Também declarar o Node 24
+      (`engines` ou `.nvmrc`): os scripts rodam com `node arquivo.ts`.
+- [ ] **Fontes do Google:** cada visita manda o IP ao Google (LGPD), e o service worker não guarda
+      as fontes (offline, o site cai na fonte do sistema). Hospedar Barlow Condensed e IBM Plex Sans
+      no próprio site.
+
+**Baixa**
+
+- [ ] **Navegação do controle pode pesar em TV fraca** (`src/services/remoteNavigation.ts`):
+      `hiddenIn` chama `getComputedStyle` nos ancestrais de cada candidato a cada tecla (centenas de
+      elementos com ~15 níveis). Calcular os contêineres com rolagem uma vez por tecla.
+- [ ] **App Android TV:** rodar de novo o mesmo workflow falha, porque a tag
+      `tv-v1.<run_number>` já existe (usar `run_attempt` ou apagar a release antes). Sem
+      `onRenderProcessGone`, um travamento do motor da WebView fecha o app em vez de recarregar.
+- [ ] **Manifesto PWA só com ícone SVG:** o Android pede PNG de 192 e 512 px para oferecer a
+      instalação.
+- [ ] **Favoritos:** `isFavoriteRecord` não confere `price` nem `reference`; um registro com preço em
+      texto daria uma variação errada.
+- [ ] **Catálogo quebrado parece ausente:** no Worker, um caminho inexistente devolve o
+      `index.html` (SPA), e o app trata "não é JSON" como "catálogo ainda não gerado". Um
+      `index.json` truncado mostra "sem catálogo" em vez de um erro com "Tentar novamente".
+- [ ] **Dependências:** atualizações menores pendentes (Vite 8.4, Vitest 5.1, React 19.3.1,
+      typescript-eslint 8.74…). As maiores (pdfjs-dist 4 → 6, TypeScript 7) só com os scripts das
+      fichas testados.
+- [ ] **`/tv-teste` publicada:** a página de diagnóstico da TV segue no ar (com `noindex`).
+      Manter para os próximos testes ou tirar.
 
 ## Manutenção
 
@@ -102,6 +165,12 @@ O que se sabe de cada um, para rever se algo mudar. Não são tarefas.
 
 ## Concluído
 
+- [x] Publicação da daily (revisão de 02/12/2026, `scripts/catalog/publish-daily.sh`): o checkout
+      não guarda mais a deploy key, que só existe em disco durante o `git push`; e um `main` que
+      andou durante a execução não faz mais o push falhar: o commit vai para cima dele sem os arquivos
+      gerados (uma galeria apagada no `main` não para mais o rebase), o catálogo é regerado com o
+      código e os dados juntos, e o push tenta até três vezes.
+- [x] Botão de voltar ao topo quando a página é rolada para baixo.
 - [x] Foto cortada da Toyota (`Toyota/00007-Toyota-corolla-cross-5-2-…jpg`): o original no site
       (toyotacomunica.com.br, uploads/2021/03/corolla-cross-5-2.jpg) já vem cortado do mesmo jeito, e
       a foto fica fora de `fotos.json`; não há outra cópia para baixar.

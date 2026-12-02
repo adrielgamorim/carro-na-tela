@@ -29,11 +29,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 330
     steps:
-      # The deploy key (scripts/setup-github-daily.sh) is the ruleset's exception
-      # that lets this job push the data to main.
+      # No credentials here: the deploy key (scripts/setup-github-daily.sh), the
+      # ruleset's exception that lets this job push to main, is set up only in
+      # the publish step, after npm ci and the crawl ran third-party code.
       - uses: actions/checkout@v7
         with:
-          ssh-key: ${{ secrets.DAILY_DEPLOY_KEY }}
+          persist-credentials: false
       - uses: actions/setup-node@v7
         with:
           node-version: 24
@@ -87,24 +88,17 @@ jobs:
           path: .cache
           key: daily-${{ github.run_id }}
 
-      - name: Conferir o build com os dados novos
-        run: npm run build
-
+      # Commits the data, replays it on top of main if main moved during the run
+      # (regenerating the catalog from the merged code and data), checks the
+      # build and pushes; the deploy key exists only for the push itself
+      # (scripts/catalog/publish-daily.sh).
       - name: Publicar os dados no main
         id: publish
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data public/catalog
-          if git diff --cached --quiet; then
-            echo "Nada mudou."
-            exit 0
-          fi
-          git commit -m "Atualização diária $(date -u +%Y-%m-%d)"
-          git push
-          echo "changed=true" >> "$GITHUB_OUTPUT"
+        env:
+          DEPLOY_KEY: ${{ secrets.DAILY_DEPLOY_KEY }}
+        run: bash scripts/catalog/publish-daily.sh
 
-      # The site (Cloudflare Worker, wrangler.toml) with the build checked above.
+      # The site (Cloudflare Worker, wrangler.toml) with the build the publish step checked.
       # Its FIPE key (FIPE_PROXY_TOKEN) is the Worker's own secret, not these.
       # Skipped until the repository has the CLOUDFLARE_API_TOKEN secret (a
       # token from the "Edit Cloudflare Workers" template) and CLOUDFLARE_ACCOUNT_ID.

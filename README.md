@@ -341,7 +341,12 @@ com uma trava contra execuções simultâneas e log em `logs/daily-<data>.log`.
   chaves dos segredos `FIPE_TOKEN*`, guarda `.cache/` no cache do Actions para a varredura
   continuar de onde parou e commita `data/` e `public/catalog/` no `main`. Quando os dados mudam, publica o site na Cloudflare
   (`wrangler deploy`, com os segredos `CLOUDFLARE_API_TOKEN` e `CLOUDFLARE_ACCOUNT_ID`). Se uma fonte falhar,
-  as outras são publicadas e a execução fica marcada como falha. Uma vez,
+  as outras são publicadas e a execução fica marcada como falha. A publicação
+  (`scripts/catalog/publish-daily.sh`) grava a deploy key só durante o `git push` e a apaga em
+  seguida: nenhum código de dependência roda com ela. Se o `main` andou durante a execução, o
+  commit dos dados vai para cima dele sem os arquivos que o `build:catalog` gera (os da daily vencem
+  um conflito nos dados), o catálogo é gerado de novo com o código e os dados juntos, o build é
+  conferido e o push é tentado até três vezes. Uma vez,
   `scripts/setup-github-daily.sh` grava os segredos, publica a semente do cache (release
   `cache-semente`), cria a deploy key com que a Action publica e o ruleset do `main` que a aceita.
 - **No Windows:** `npm run schedule:daily` agenda à 01:00; `npm run unschedule:daily` remove. Não
@@ -407,6 +412,7 @@ Vitest 5 com jsdom e Testing Library, ESLint 10. Os scripts rodam com o TypeScri
 
 ## O que falta
 
-Nada de desenvolvimento: o [TODO.md](TODO.md) guarda a rotina de manutenção (a daily, as alíquotas
-de IPVA de cada ano, novas rodadas da Openverse e dos releases), os limites conhecidos (o que não
-tem fonte aberta) e as ideias para o futuro, como publicar o site num domínio próprio.
+O [TODO.md](TODO.md) guarda o que está a fazer (os achados da revisão de 02/12/2026, por
+prioridade), a rotina de manutenção (a daily, as alíquotas de IPVA de cada ano, novas rodadas da
+Openverse e dos releases), os limites conhecidos (o que não tem fonte aberta) e as ideias para o
+futuro, como publicar o site num domínio próprio.
