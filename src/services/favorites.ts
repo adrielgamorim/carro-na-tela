@@ -30,7 +30,15 @@ function isFavoriteRecord(value: unknown): value is Favorite {
 function load(): Favorite[] {
   try {
     const parsed: unknown = JSON.parse(localStorage.getItem(storageKey) ?? "[]");
-    return Array.isArray(parsed) ? parsed.filter(isFavoriteRecord) : [];
+    // A price or reference of another type (an older or edited record) is
+    // dropped, not trusted: "100.000" in text would give a wrong change.
+    return Array.isArray(parsed)
+      ? parsed.filter(isFavoriteRecord).map((item) => ({
+          ...item,
+          price: typeof item.price === "number" && Number.isFinite(item.price) ? item.price : null,
+          reference: typeof item.reference === "string" ? item.reference : null,
+        }))
+      : [];
   } catch {
     // Blocked or corrupted storage: start empty.
     return [];

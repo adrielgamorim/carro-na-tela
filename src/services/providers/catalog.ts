@@ -28,17 +28,27 @@ function loadIndexFile(path: string, timeoutMs: number, forget: () => void) {
       }
       return expandCatalogIndex(file);
     })
-    .catch((error: unknown) => {
-      // Vite's dev server answers unknown paths with index.html (not JSON).
-      if (
-        error instanceof HttpError &&
-        (error.status === 404 || error.kind === "parse")
-      ) {
+    .catch(async (error: unknown) => {
+      if (error instanceof HttpError && error.status === 404) return null;
+      // A file that is not there comes back as the app's page (Vite's dev
+      // server, and the Worker's single-page fallback): not generated yet. A
+      // JSON that does not parse (cut short) is an error, worth retrying.
+      if (error instanceof HttpError && error.kind === "parse" && (await servesPage(catalogUrl + path))) {
         return null;
       }
       forget();
       throw error;
     });
+}
+
+/** Whether the server answers `url` with an HTML page instead of the file. */
+async function servesPage(url: string): Promise<boolean> {
+  try {
+    const response = await fetch(url, { method: "HEAD", signal: AbortSignal.timeout(10_000) });
+    return (response.headers.get("Content-Type") ?? "").includes("text/html");
+  } catch {
+    return false;
+  }
 }
 
 /** Resolves to null when the index was not generated yet. */

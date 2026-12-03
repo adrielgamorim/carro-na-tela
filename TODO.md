@@ -22,22 +22,6 @@ de prioridade.
 
 **Baixa**
 
-- [ ] **Navegação do controle pode pesar em TV fraca** (`src/services/remoteNavigation.ts`):
-      `hiddenIn` chama `getComputedStyle` nos ancestrais de cada candidato a cada tecla (centenas de
-      elementos com ~15 níveis). Calcular os contêineres com rolagem uma vez por tecla.
-- [ ] **App Android TV:** rodar de novo o mesmo workflow falha, porque a tag
-      `tv-v1.<run_number>` já existe (usar `run_attempt` ou apagar a release antes). Sem
-      `onRenderProcessGone`, um travamento do motor da WebView fecha o app em vez de recarregar.
-- [ ] **Manifesto PWA só com ícone SVG:** o Android pede PNG de 192 e 512 px para oferecer a
-      instalação.
-- [ ] **Favoritos:** `isFavoriteRecord` não confere `price` nem `reference`; um registro com preço em
-      texto daria uma variação errada.
-- [ ] **Catálogo quebrado parece ausente:** no Worker, um caminho inexistente devolve o
-      `index.html` (SPA), e o app trata "não é JSON" como "catálogo ainda não gerado". Um
-      `index.json` truncado mostra "sem catálogo" em vez de um erro com "Tentar novamente".
-- [ ] **Dependências:** atualizações menores pendentes (Vite 8.4, Vitest 5.1, React 19.3.1,
-      typescript-eslint 8.74…). As maiores (pdfjs-dist 4 → 6, TypeScript 7) só com os scripts das
-      fichas testados.
 - [ ] **`/tv-teste` publicada:** a página de diagnóstico da TV segue no ar (com `noindex`).
       Manter para os próximos testes ou tirar.
 
@@ -134,6 +118,14 @@ O que se sabe de cada um, para rever se algo mudar. Não são tarefas.
 
 ## Concluído
 
+- [x] Itens de baixa prioridade da revisão (03/12/2026): navegação da TV mede cada contêiner com
+      rolagem uma vez por tecla (~11 ms por tecla no PC); app Android TV com nome e código por tentativa
+      do workflow (`1.<run>.<tentativa>`, run × 100 + tentativa) e que recria a tela se o motor da
+      WebView cair (um loop de quedas seguidas ainda reinicia sem fim); ícones PNG 192/512 no
+      manifesto; favoritos com preço ou referência de outro tipo ficam sem eles; catálogo que não é
+      JSON só conta como "não gerado" quando o servidor devolve a página do app, e o erro ganhou
+      "Tentar novamente"; dependências menores atualizadas (Vite, Vitest, React, typescript-eslint…).
+      Ficaram as maiores (pdfjs-dist 6, TypeScript 7, @types/node 26).
 - [x] Crescimento do repositório (02/12/2026): eram 132 MB no GitHub (os 810 MB eram só pacotes não
       compactados nesta máquina; `git gc` levou a 134 MB), crescendo ~3,5 MB por dia, ~40% disso com o
       catálogo gerado recommitado a cada daily. Agora `index.json`, `equipamentos.json`, `marcas/`,

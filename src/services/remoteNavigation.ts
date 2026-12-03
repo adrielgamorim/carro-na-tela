@@ -213,13 +213,27 @@ function move(direction: Direction): boolean {
   return true;
 }
 
+// The clipping box of each ancestor (null: it does not clip), measured once
+// per key press: hundreds of candidates share the same few ancestors, and
+// getComputedStyle on each of them for every candidate weighed on a slow TV.
+let clipBoxes = new Map<Element, DOMRect | null>();
+
+function clipBox(element: Element): DOMRect | null {
+  let box = clipBoxes.get(element);
+  if (box === undefined) {
+    const { overflowX, overflowY } = getComputedStyle(element);
+    box = /(auto|scroll|hidden)/.test(overflowX + overflowY) ? element.getBoundingClientRect() : null;
+    clipBoxes.set(element, box);
+  }
+  return box;
+}
+
 /** The scrolling box (a filter list) that hides `element`, or null when it shows. */
 function hiddenIn(element: Element): Element | null {
   const box = element.getBoundingClientRect();
   for (let parent = element.parentElement; parent && parent !== document.body; parent = parent.parentElement) {
-    const { overflowX, overflowY } = getComputedStyle(parent);
-    if (!/(auto|scroll|hidden)/.test(overflowX + overflowY)) continue;
-    const area = parent.getBoundingClientRect();
+    const area = clipBox(parent);
+    if (!area) continue;
     const outside = box.bottom <= area.top || box.top >= area.bottom || box.right <= area.left || box.left >= area.right;
     if (outside) return parent;
   }
@@ -281,6 +295,8 @@ function goHome(from: Element | null): boolean {
   const region = from?.closest("[data-remote-home]");
   if (!region) return false;
   for (const element of region.querySelectorAll("*")) if (element.scrollTop > 0) element.scrollTop = 0;
+  // Scrolled: the boxes measured for this key press moved.
+  clipBoxes = new Map();
   const first = candidates().find((element) => region.contains(element) && !hiddenIn(element));
   if (!first || first === from) return false;
   focus(first);
@@ -291,6 +307,7 @@ export function handleRemoteKey(event: KeyboardEvent): void {
   if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey) return;
   const active = document.activeElement;
   remember(active);
+  clipBoxes = new Map();
   const direction = arrows[event.key];
   if (direction) {
     if (keepsArrow(active, direction)) return;
@@ -332,6 +349,7 @@ export function installRemoteNavigation(): void {
     pending = true;
     requestAnimationFrame(() => {
       pending = false;
+      clipBoxes = new Map();
       if (focusLost()) recover();
     });
   }).observe(document.body, { childList: true, subtree: true });

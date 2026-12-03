@@ -29,9 +29,13 @@ jobs:
     timeout-minutes: 20
     env:
       GRADLE_VERSION: "8.11.1"
-      TV_VERSION_CODE: ${{ github.run_number }}
-      TV_VERSION_NAME: "1.${{ github.run_number }}"
+      # A re-run of the same run gets its own name and a higher code: the
+      # release tag must not exist yet, and Android installs only increasing codes.
+      TV_VERSION_NAME: "1.${{ github.run_number }}.${{ github.run_attempt }}"
     steps:
+      - name: Versão
+        run: echo "TV_VERSION_CODE=$((GITHUB_RUN_NUMBER * 100 + GITHUB_RUN_ATTEMPT))" >> "$GITHUB_ENV"
+
       - uses: actions/checkout@v7
         with:
           persist-credentials: false

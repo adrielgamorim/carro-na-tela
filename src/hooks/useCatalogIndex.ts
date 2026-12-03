@@ -7,10 +7,13 @@ type CatalogIndexState =
   | { status: "loading" }
   | { status: "ready"; index: CatalogIndex }
   | { status: "missing" }
-  | { status: "error"; message: string };
+  | { status: "error"; message: string; retry: () => void };
 
 export function useCatalogIndex(): CatalogIndexState {
   const [state, setState] = useState<CatalogIndexState>({ status: "loading" });
+  // Bumped by "Tentar novamente": a failed load is forgotten by the provider,
+  // so loading again fetches the file again.
+  const [attempt, setAttempt] = useState(0);
 
   useEffect(() => {
     let active = true;
@@ -21,13 +24,20 @@ export function useCatalogIndex(): CatalogIndexState {
       })
       .catch((cause: unknown) => {
         if (active) {
-          setState({ status: "error", message: requestErrorMessage(cause) });
+          setState({
+            status: "error",
+            message: requestErrorMessage(cause),
+            retry: () => {
+              setState({ status: "loading" });
+              setAttempt((count) => count + 1);
+            },
+          });
         }
       });
     return () => {
       active = false;
     };
-  }, []);
+  }, [attempt]);
 
   return state;
 }

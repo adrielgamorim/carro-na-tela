@@ -507,6 +507,9 @@ export function CatalogPage(props: CatalogPageProps) {
         <>
           <strong>Não foi possível carregar o catálogo.</strong>
           <p>{state.message}</p>
+          <button type="button" className="link-button" onClick={state.retry}>
+            Tentar novamente
+          </button>
         </>
       )}
     </div>

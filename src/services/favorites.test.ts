@@ -31,6 +31,17 @@ describe("favorites", () => {
     expect(getFavorites().map((item) => item.id)).toEqual([pulse.id]);
   });
 
+  it("drops a price or reference of the wrong type instead of trusting it", () => {
+    localStorage.setItem(
+      "carro-na-tela:favoritos:v1",
+      JSON.stringify([{ ...pulse, savedAt: "x", price: "100.000", reference: 10 }]),
+    );
+    resetFavoritesStore();
+    const [favorite] = getFavorites();
+    expect(favorite).toMatchObject({ id: pulse.id, price: null, reference: null });
+    expect(priceChange(favorite!, 110_000)).toBeNull();
+  });
+
   it("tells how the price moved since it was marked", () => {
     const favorite = { ...pulse, savedAt: "2026-01-01" };
     expect(priceChange(favorite, 102_500)).toEqual({ difference: 2_500, percent: 2.5 });
