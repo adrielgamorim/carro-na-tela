@@ -36,7 +36,19 @@ function isRunning(pid: number) {
 const monthMs = 30 * 24 * 60 * 60 * 1000;
 
 /** True when the file is missing or older than a month. */
+/**
+ * Whether a generated file is a month old, by the date it stores (generatedAt,
+ * fetchedAt): a fresh checkout, as on GitHub's runners, gives every file the
+ * checkout time as its modification time.
+ */
 async function isStale(file: string) {
+  const stored = await readFile(file, "utf8")
+    .then((text) => {
+      const json = JSON.parse(text) as { generatedAt?: string; fetchedAt?: string };
+      return Date.parse(json.generatedAt ?? json.fetchedAt ?? "");
+    })
+    .catch(() => Number.NaN);
+  if (!Number.isNaN(stored)) return Date.now() - stored > monthMs;
   const info = await stat(file).catch(() => null);
   return !info || Date.now() - info.mtimeMs > monthMs;
 }
@@ -82,14 +94,15 @@ try {
   // Monthly Senatran fleet; downloads only when a new month is out, and a
   // failure keeps the last month's totals.
   const frota = await run("scripts/frota/fetch-frota.ts");
-  // Wikidata photos/descriptions and the chassis WMI list change slowly:
-  // refreshed once their files are a month old.
+  // Wikidata photos/descriptions and (below) the chassis WMI list change
+  // slowly: refreshed once their files are a month old.
   const wikidata = (await isStale("data/wikidata/models.json"))
     ? await run("scripts/wikidata/fetch-wikidata.ts")
     : 0;
-  const wmi = (await isStale("public/catalog/wmi.json")) ? await run("scripts/vin/fetch-wmi.ts") : 0;
   // A crawl stopped by the daily limit still writes a snapshot worth indexing.
   const build = await run("scripts/catalog/build-index.ts");
+  // After the index: it reads the brands from it (not in git, generated above).
+  const wmi = build === 0 && (await isStale("public/catalog/wmi.json")) ? await run("scripts/vin/fetch-wmi.ts") : 0;
   // Weekly fuel prices; a failure keeps last week's file. gov.br often refuses
   // GitHub's runners, so a failure only counts once the prices are old.
   const anpRun = await run("scripts/anp/fetch-anp.ts");

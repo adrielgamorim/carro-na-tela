@@ -30,7 +30,12 @@ jobs:
       - run: npm ci
       - name: Lint
         run: npm run lint
-      - name: Testes
-        run: npm test
+      # The build first: its prebuild generates public/catalog from data/ (not
+      # in git), which some tests read (server/headers.test.ts).
       - name: Typecheck e build
         run: npm run build
+      # Also after a failed build: the test that needs the catalog skips itself
+      # when it is missing, and the rest still give their signal.
+      - name: Testes
+        if: ${{ !cancelled() }}
+        run: npm test

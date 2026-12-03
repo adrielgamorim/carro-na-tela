@@ -96,14 +96,17 @@ jobs:
         id: publish
         env:
           DEPLOY_KEY: ${{ secrets.DAILY_DEPLOY_KEY }}
-        run: bash scripts/catalog/publish-daily.sh
+        # A copy: its own rebase may rewrite the file while bash is reading it.
+        run: |
+          cp scripts/catalog/publish-daily.sh "$RUNNER_TEMP/publish-daily.sh"
+          bash "$RUNNER_TEMP/publish-daily.sh"
 
       # The site (Cloudflare Worker, wrangler.toml) with the build the publish step checked.
       # Its FIPE key (FIPE_PROXY_TOKEN) is the Worker's own secret, not these.
       # Skipped until the repository has the CLOUDFLARE_API_TOKEN secret (a
       # token from the "Edit Cloudflare Workers" template) and CLOUDFLARE_ACCOUNT_ID.
       - name: Publicar o site na Cloudflare
-        if: steps.publish.outputs.changed == 'true'
+        if: steps.publish.outputs.deploy == 'true'
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

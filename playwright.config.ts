@@ -7,7 +7,14 @@
 //
 //   npm run test:e2e
 
+import { execSync } from "node:child_process";
+import { existsSync } from "node:fs";
 import { defineConfig } from "@playwright/test";
+
+// The dev server serves the generated catalog (not in git): a fresh clone needs it made once.
+if (!process.env.E2E_BASE_URL && !existsSync("public/catalog/index.json")) {
+  execSync("npm run build:catalog", { stdio: "inherit" });
+}
 
 const port = 5180;
 const baseURL = process.env.E2E_BASE_URL ?? `http://localhost:${port}`;

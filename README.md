@@ -95,14 +95,21 @@ gerado por scripts Node, e a consulta ao vivo passa por um proxy fino da API FIP
 ```bash
 npm install
 cp .env.example .env   # e defina FIPE_TOKEN (chave gratuita do fipe.api.br)
+npm run build:catalog  # gera o catálogo (fora do git) a partir de data/; o build já roda sozinho
 npm run dev            # servidor de desenvolvimento, com o proxy da FIPE embutido
 npm test               # testes (Vitest)
 npm run test:e2e       # ponta a ponta (Playwright, no Chrome instalado; E2E_BASE_URL=http://localhost:5173 usa o dev já aberto)
 npm run lint           # ESLint
-npm run build          # typecheck + build de produção em dist/
+npm run build          # catálogo (prebuild) + typecheck + build de produção em dist/
 ```
 
-A CI (`.github/workflows/ci.yml`) roda lint, testes e build em cada push e pull request; o
+O catálogo gerado (`public/catalog/index.json`, `equipamentos.json`, `marcas/`, `galeria/` e
+`historico/`) fica fora do git: sai de `data/`, que está no git, a cada `npm run build` (no
+`prebuild`, ~20 s). Assim a daily commita só os dados novos, e o repositório deixa de crescer com o
+índice inteiro duas vezes por dia. O resto de `public/catalog` (`wmi.json`, `fuel-prices.json`,
+`imprensa/`) vem de outros scripts e continua no git.
+
+A CI (`.github/workflows/ci.yml`) roda lint, build (que gera o catálogo) e testes em cada push e pull request; o
 CodeQL analisa o código e os workflows, e o Dependabot abre PRs semanais de atualização.
 
 As chaves ficam só no servidor (`.env`, lido pelo Vite e pelos scripts). Nunca crie uma variável
@@ -339,7 +346,7 @@ com uma trava contra execuções simultâneas e log em `logs/daily-<data>.log`.
 - **No GitHub (padrão):** o workflow `.github/workflows/daily.yml` roda às 04:00 e às 18:00 UTC (o GitHub atrasa a primeira para 11–12 UTC; a segunda pega a
   cota da FIPE quando a primeira a acha esgotada) com as
   chaves dos segredos `FIPE_TOKEN*`, guarda `.cache/` no cache do Actions para a varredura
-  continuar de onde parou e commita `data/` e `public/catalog/` no `main`. Quando os dados mudam, publica o site na Cloudflare
+  continuar de onde parou e commita `data/` (e o que não é gerado de `public/catalog/`) no `main`. Em toda execução que termina bem publica o site na Cloudflare (o catálogo vem do código do `main`, então muda mesmo sem dado novo)
   (`wrangler deploy`, com os segredos `CLOUDFLARE_API_TOKEN` e `CLOUDFLARE_ACCOUNT_ID`). Se uma fonte falhar,
   as outras são publicadas e a execução fica marcada como falha. A publicação
   (`scripts/catalog/publish-daily.sh`) grava a deploy key só durante o `git push` e a apaga em

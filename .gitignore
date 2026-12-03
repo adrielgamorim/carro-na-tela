@@ -65,3 +65,12 @@ android-tv/build/
 android-tv/app/build/
 android-tv/local.properties
 *.jks
+
+# Catálogo gerado pelo `npm run build:catalog` a partir de data/ (roda sozinho antes do
+# `npm run build`): fica fora do git para o repositório não crescer a cada daily. O resto de
+# public/catalog (wmi.json, fuel-prices.json, imprensa/) vem de outros scripts e continua no git.
+/public/catalog/index.json
+/public/catalog/equipamentos.json
+/public/catalog/marcas/
+/public/catalog/galeria/
+/public/catalog/historico/

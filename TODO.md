@@ -12,12 +12,7 @@ de prioridade.
 
 **Alta**
 
-- [ ] **Repositório crescendo rápido:** 810 MB compactados em 5 semanas (57 commits da daily desde
-      26/10/2026). Cada execução recommita o índice (6,3 MB), as fatias de `public/catalog/marcas`,
-      as galerias e o histórico, duas vezes por dia. Nesse ritmo passa de 1 GB em poucas semanas
-      (clone lento, limites do GitHub). Saídas: gerar `public/catalog` no build (CI e daily) a
-      partir de `data/` e tirar do git, ou publicar o gerado fora do git (R2, release); depois,
-      enxugar o histórico.
+- (nenhum item de alta prioridade em aberto)
 
 **Média**
 
@@ -139,6 +134,13 @@ O que se sabe de cada um, para rever se algo mudar. Não são tarefas.
 
 ## Concluído
 
+- [x] Crescimento do repositório (02/12/2026): eram 132 MB no GitHub (os 810 MB eram só pacotes não
+      compactados nesta máquina; `git gc` levou a 134 MB), crescendo ~3,5 MB por dia, ~40% disso com o
+      catálogo gerado recommitado a cada daily. Agora `index.json`, `equipamentos.json`, `marcas/`,
+      `galeria/` e `historico/` de `public/catalog` ficam fora do git e saem de `data/` no `prebuild`;
+      a CI faz o build antes dos testes, e o `fetch-wmi` da daily roda depois do índice. Se o
+      repositório passar de ~800 MB, mover `data/fipe` (45 MB no histórico) para fora do git ou enxugar
+      o histórico.
 - [x] Itens da revisão de 02/12/2026 (feitos em 02/12): o service worker apaga os assets de builds
       anteriores aos dois últimos (`asset-list.json`; uma aba aberta antes do deploy ainda acha os seus),
       não guarda como `.js` a página que o servidor devolve para um arquivo que não existe, guarda só a

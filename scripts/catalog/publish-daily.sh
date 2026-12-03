@@ -7,20 +7,17 @@
 #   no dependency code (npm ci, the builds, wrangler in the next step) runs
 #   with it. Fetching needs no key: the repository is public.
 # - main may have moved during the run, which takes hours. The data commit is
-#   replayed on top of it without the files build:catalog generates (so a
-#   gallery deleted on main cannot stop the rebase), the catalog is then
-#   regenerated from the merged code and data, the build is checked, and the
-#   push is retried. In data files both sides changed, the daily's wins.
+#   replayed on top of it, the catalog (generated, not in git) is made again
+#   from the merged code and data, the build is checked, and the push is
+#   retried. In data files both sides changed, the daily's wins.
 #
-# Writes changed=true to $GITHUB_OUTPUT when it pushed, for the deploy step.
+# Writes to $GITHUB_OUTPUT changed=true when it pushed, and deploy=true whenever
+# it built the site: the catalog is generated (not in git), so a code change on
+# main can change the site even on a day without new data.
 # Outside GitHub Actions it pushes to the origin as configured (tests).
 set -euo pipefail
 
 output="${GITHUB_OUTPUT:-/dev/null}"
-# What `npm run build:catalog` writes (scripts/catalog/build-index.ts). The rest
-# of public/catalog (wmi.json, fuel-prices.json, imprensa/) comes from other
-# scripts and is replayed like the data.
-generated=(public/catalog/index.json public/catalog/equipamentos.json public/catalog/galeria public/catalog/marcas public/catalog/historico)
 
 if [ "${GITHUB_ACTIONS:-}" = "true" ] && [ -z "${DEPLOY_KEY:-}" ]; then
   echo "::error::Falta o segredo DAILY_DEPLOY_KEY: sem ele não dá para publicar no main (scripts/setup-github-daily.sh)."
@@ -58,9 +55,11 @@ git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 message="Atualização diária $(date -u +%Y-%m-%d)"
 git add data public/catalog
 if git diff --cached --quiet; then
-  echo "Nada mudou."
-  # The site still has to build, as before this script.
+  echo "Nada mudou nos dados."
+  # The site is built (and deployed) anyway: the catalog comes from the code
+  # checked out at the start of the run, which may be newer than the live site.
   npm run -s build
+  echo "deploy=true" >> "$output"
   exit 0
 fi
 git commit -q -m "$message"
@@ -71,21 +70,16 @@ for attempt in 1 2 3; do
   git fetch -q origin main
   if ! git merge-base --is-ancestor origin/main HEAD; then
     echo "O main andou durante a execução: o commit dos dados vai para cima dele."
-    # Leave the generated files out of the replay: they are made again below.
-    rm -rf "${generated[@]}"
-    for path in "${generated[@]}"; do
-      if git cat-file -e "$base:$path" 2>/dev/null; then git checkout -q "$base" -- "$path"; fi
-    done
-    git add -A -- public/catalog
-    git commit -q --amend --allow-empty --no-edit
     git rebase -q --empty=keep --keep-empty -X theirs origin/main
     if git diff --name-only "$base" origin/main | grep -qx "package-lock.json"; then npm ci; fi
-    # From main's code and the merged data.
+    # The catalog (not in git) from main's code and the merged data.
     npm run -s build:catalog
     git add data public/catalog
     git commit -q --amend --allow-empty --no-edit
     if git diff --quiet origin/main HEAD; then
       echo "Com o main novo, os dados da daily não mudam nada."
+      npm run -s build
+      echo "deploy=true" >> "$output"
       exit 0
     fi
   fi
@@ -93,6 +87,7 @@ for attempt in 1 2 3; do
   npm run -s build
   if push; then
     echo "changed=true" >> "$output"
+    echo "deploy=true" >> "$output"
     exit 0
   fi
   echo "O push foi recusado (tentativa $attempt de 3)."

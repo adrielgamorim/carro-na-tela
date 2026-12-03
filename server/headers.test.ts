@@ -2,7 +2,7 @@
 // inline script (and the TV test page's) by hash, and photos only from the
 // hosts the catalog points to.
 import { createHash } from "node:crypto";
-import { readdirSync, readFileSync } from "node:fs";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 
@@ -27,7 +27,9 @@ describe("public/_headers", () => {
     for (const hash of inlineScriptHashes("public/tv-teste.html")) expect(csp("/tv-teste")).toContain(hash);
   });
 
-  it("allows every photo host of the catalog", () => {
+  // The catalog is generated (npm run build:catalog), not in git: a fresh clone
+  // has none until the first build.
+  it.skipIf(!existsSync("public/catalog/index.json"))("allows every photo host of the catalog", () => {
     const hosts = new Set<string>();
     const scan = (text: string) => {
       for (const match of text.matchAll(/"thumb":"(https?:\/\/[^/"]+)/g)) if (match[1]) hosts.add(match[1]);
