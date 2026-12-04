@@ -1,5 +1,5 @@
 // public/_headers must keep up with the pages: the CSP allows index.html's
-// inline script (and the TV test page's) by hash, and photos only from the
+// inline script by hash, and photos only from the
 // hosts the catalog points to.
 import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
@@ -8,7 +8,7 @@ import { describe, expect, it } from "vitest";
 
 const headersFile = readFileSync("public/_headers", "utf8");
 
-/** The CSP of the rule for `path` ("/*", "/tv-teste"). */
+/** The CSP of the rule for `path` ("/*"). */
 function csp(path: string): string {
   const rule = headersFile.split(/\n(?=\S)/).find((block) => block.split("\n")[0]?.trim() === path);
   const line = rule?.split("\n").find((entry) => entry.trim().startsWith("Content-Security-Policy:"));
@@ -24,7 +24,6 @@ function inlineScriptHashes(file: string): string[] {
 describe("public/_headers", () => {
   it("allows the inline scripts by their current hash", () => {
     for (const hash of inlineScriptHashes("index.html")) expect(csp("/*")).toContain(hash);
-    for (const hash of inlineScriptHashes("public/tv-teste.html")) expect(csp("/tv-teste")).toContain(hash);
   });
 
   // The catalog is generated (npm run build:catalog), not in git: a fresh clone

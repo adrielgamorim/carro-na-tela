@@ -20,8 +20,7 @@ de prioridade.
 
 **Baixa**
 
-- [ ] **`/tv-teste` publicada:** a página de diagnóstico da TV segue no ar (com `noindex`).
-      Manter para os próximos testes ou tirar.
+- (nenhum item de baixa prioridade em aberto)
 
 ## Manutenção
 
@@ -116,6 +115,8 @@ O que se sabe de cada um, para rever se algo mudar. Não são tarefas.
 
 ## Concluído
 
+- [x] `/tv-teste` removida (04/12/2026): a página de diagnóstico da TV saiu do ar, com a regra de
+      CSP dela no `_headers` e o teste do hash.
 - [x] Limite por IP nos proxies (03/12/2026): ligação de rate limit do Worker (vale no `workers.dev`,
       sem WAF), 120/min no `/api/fipe` e 600/min no `/api/foto`, com 429 e `Retry-After`; testado no
       `wrangler dev` (60 passaram e o resto levou 429 com o limite de teste).

@@ -102,7 +102,7 @@ self.addEventListener("fetch", (event) => {
   if (path.startsWith("api/") || path === "asset-list.json") return;
   if (request.mode === "navigate") {
     // Every view of the app is the same page (?view=…): one cached copy serves
-    // all. Other pages (/tv-teste) keep their own copy.
+    // all. Other pages keep their own copy.
     event.respondWith(networkFirst(event, path === "" ? scope.href : undefined));
     event.waitUntil(pruneAssets());
   } else if (path.startsWith("assets/")) {

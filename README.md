@@ -73,8 +73,7 @@ gerado por scripts Node, e a consulta ao vivo passa por um proxy fino da API FIP
   Voltar fecha a galeria ou o comparador ou volta à página anterior. O foco ganha contorno grosso,
   e a linha do filtro inteira acende. `?tv=1` liga e `?tv=0` desliga o modo (a escolha fica
   guardada no navegador), para TVs que se passam por computador e para testar no PC
-  (`src/services/tvMode.ts`, `remoteNavigation.ts`). `/tv-teste` mostra o que o navegador da TV
-  faz: user agent, teclas do controle, mouse e quais servidores de fotos carregam.
+  (`src/services/tvMode.ts`, `remoteNavigation.ts`).
 - App Android TV (`android-tv/`): alguns navegadores de TV (o da Philips Google TV, por exemplo)
   transformam as setas num ponteiro de mouse e não as repassam ao site. O app abre o site numa
   WebView, que repassa as teclas, então a navegação do modo TV funciona; o Voltar do controle
@@ -382,7 +381,7 @@ não mudam, então ficam 30 dias no cache; a lista de referências, 6 horas.
   todas as páginas levam CSP, `nosniff`, `Referrer-Policy` e `Permissions-Policy`. A CSP libera o
   script de tema do `index.html` pelo hash e as fotos só de `upload.wikimedia.org` e
   `live.staticflickr.com`; `server/headers.test.ts` confere os hashes e os servidores de fotos do
-  catálogo. A `/tv-teste` tem a sua.
+  catálogo.
 
 - A lógica fica em `server/fipe-proxy.ts` (rotas, cache, CORS, erros), a mesma nos dois ambientes.
 - **Limite por IP** (`server/rate-limit.ts`, `[[ratelimits]]` no `wrangler.toml`): no Worker, 120 chamadas
