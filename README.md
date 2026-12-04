@@ -385,6 +385,11 @@ não mudam, então ficam 30 dias no cache; a lista de referências, 6 horas.
   catálogo. A `/tv-teste` tem a sua.
 
 - A lógica fica em `server/fipe-proxy.ts` (rotas, cache, CORS, erros), a mesma nos dois ambientes.
+- **Limite por IP** (`server/rate-limit.ts`, `[[ratelimits]]` no `wrangler.toml`): no Worker, 120 chamadas
+  por minuto ao `/api/fipe` e 600 ao `/api/foto`; acima disso, 429 com `Retry-After: 60`. Vale no
+  `workers.dev` (é uma ligação do Worker, não regra do WAF), contado por local da Cloudflare e
+  aproximado: impede que um cliente só gaste a cota da FIPE ou as requisições do dia. No Vite não há
+  limite.
 
 ## Arquitetura
 

@@ -24,3 +24,18 @@ ALLOWED_ORIGINS = ""
 #
 # O cache das respostas da FIPE (caches.default) só tem efeito num domínio
 # próprio; em *.workers.dev as gravações de cache são ignoradas.
+
+# Limite por IP dos proxies (server/rate-limit.ts), contado por local da Cloudflare e aproximado:
+# impede que um cliente só gaste a cota da FIPE ou as requisições do Worker. O período é de 10 ou 60 s.
+# A FIPE: uma consulta abre ~5 chamadas. 120 por minuto cobre quem navega, com folga para quem divide
+# o IP com outros (as operadoras de celular põem muitos clientes atrás de um IP), mas não um robô.
+[[ratelimits]]
+name = "FIPE_LIMIT"
+namespace_id = "1001"
+simple = { limit = 120, period = 60 }
+
+# As fotos pelo site: numa TV todas as fotos passam por aqui (um catálogo rolado são dezenas).
+[[ratelimits]]
+name = "PHOTO_LIMIT"
+namespace_id = "1002"
+simple = { limit = 600, period = 60 }

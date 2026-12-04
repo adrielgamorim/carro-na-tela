@@ -10,6 +10,8 @@
 import { createFipeProxy, proxyTokensFromEnv } from "../server/fipe-proxy.ts";
 import type { ProxyCache } from "../server/fipe-proxy.ts";
 import { proxyPhoto } from "../server/photo-proxy.ts";
+import { overLimit } from "../server/rate-limit.ts";
+import type { RateLimiter } from "../server/rate-limit.ts";
 
 interface Env {
   /** FIPE_PROXY_TOKEN, FIPE_TOKEN, FIPE_TOKEN1…: secrets with the FIPE keys. */
@@ -18,6 +20,9 @@ interface Env {
   ALLOWED_ORIGINS?: string;
   /** The static assets (dist/). */
   ASSETS: { fetch(request: Request): Promise<Response> };
+  /** Per-IP limits of the proxies (wrangler.toml, [[ratelimits]]). */
+  FIPE_LIMIT?: RateLimiter;
+  PHOTO_LIMIT?: RateLimiter;
 }
 
 interface ExecutionContext {
@@ -35,8 +40,10 @@ export default {
   async fetch(request: Request, env: Env, context: ExecutionContext): Promise<Response> {
     const url = new URL(request.url);
     // Commons photos for devices that cannot load them directly (server/photo-proxy.ts).
-    if (url.pathname === "/api/foto") return proxyPhoto(request);
+    if (url.pathname === "/api/foto") return (await overLimit(request, env.PHOTO_LIMIT)) ?? proxyPhoto(request);
     if (!proxyPrefix.test(url.pathname)) return env.ASSETS.fetch(request);
+    const limited = await overLimit(request, env.FIPE_LIMIT);
+    if (limited) return limited;
     const path = `${url.pathname.replace(proxyPrefix, "") || "/"}${url.search}`;
     handle ??= createFipeProxy({
       tokens: proxyTokensFromEnv(env),

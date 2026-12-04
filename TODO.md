@@ -16,9 +16,7 @@ de prioridade.
 
 **Média**
 
-- [ ] **`/api/fipe` e `/api/foto` abertos sem limite:** qualquer um pode gastar a cota da FIPE e as
-      requisições do Worker (100 mil/dia no plano grátis). Regra de rate limit da Cloudflare quando
-      houver domínio próprio (no `workers.dev` não há WAF).
+- (nenhum item de média prioridade em aberto)
 
 **Baixa**
 
@@ -118,6 +116,9 @@ O que se sabe de cada um, para rever se algo mudar. Não são tarefas.
 
 ## Concluído
 
+- [x] Limite por IP nos proxies (03/12/2026): ligação de rate limit do Worker (vale no `workers.dev`,
+      sem WAF), 120/min no `/api/fipe` e 600/min no `/api/foto`, com 429 e `Retry-After`; testado no
+      `wrangler dev` (60 passaram e o resto levou 429 com o limite de teste).
 - [x] Itens de baixa prioridade da revisão (03/12/2026): navegação da TV mede cada contêiner com
       rolagem uma vez por tecla (~11 ms por tecla no PC); app Android TV com nome e código por tentativa
       do workflow (`1.<run>.<tentativa>`, run × 100 + tentativa) e que recria a tela se o motor da
