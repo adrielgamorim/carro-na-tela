@@ -108,13 +108,13 @@ O que se sabe de cada um, para rever se algo mudar. Não são tarefas.
 - Conta para sincronizar os favoritos entre aparelhos: login pelo Cloudflare Access (código por
   e-mail, grátis até 50 usuários) e os favoritos numa tabela do D1, por rotas `/api/favoritos` no
   Worker; os do navegador sobem no primeiro login. Depois, aviso quando um favorito mudar X% na FIPE.
-- Teste de ponta a ponta da Consulta (consulta → comparar), com as respostas da FIPE simuladas
-  (`page.route("**/api/fipe/**")`); o do catálogo já existe (`npm run test:e2e`, só local: na CI
-  não, por decisão de 10/11/2026).
 - APIs pagas de consulta por placa (exige backend e atenção à LGPD).
 
 ## Concluído
 
+- [x] Teste de ponta a ponta da Consulta (10/12/2026): `e2e/consulta.e2e.ts`, com a FIPE simulada por
+      `page.route`: consulta dois carros, compara, abre e fecha a tabela, tira um; e a FIPE fora do ar
+      com "Tentar novamente". Os 8 testes de `npm run test:e2e` passam (só local, ~2 min).
 - [x] `/tv-teste` removida (04/12/2026): a página de diagnóstico da TV saiu do ar, com a regra de
       CSP dela no `_headers` e o teste do hash.
 - [x] Limite por IP nos proxies (03/12/2026): ligação de rate limit do Worker (vale no `workers.dev`,
