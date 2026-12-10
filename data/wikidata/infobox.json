@@ -15008,5 +15008,43 @@
  "en:Aprilia RS50": {},
  "en:Yamaha TDM850": {},
  "en:Aprilia RS250": {},
- "en:Honda Super Hawk": {}
+ "en:Honda Super Hawk": {},
+ "pt:Volkswagen_13.130": {
+  "power": [
+   130,
+   130
+  ],
+  "length": [
+   5.427,
+   6.138
+  ],
+  "width": [
+   2.244,
+   2.244
+  ],
+  "height": [
+   2.517,
+   2.517
+  ]
+ },
+ "en:Chery Tiggo 8 Plus": {},
+ "en:Triumph Daytona T300": {},
+ "en:Maserati Ghibli (AM115)": {
+  "wheelbase": [
+   2.55,
+   2.55
+  ],
+  "length": [
+   4.7,
+   4.7
+  ],
+  "width": [
+   1.79,
+   1.79
+  ],
+  "height": [
+   1.16,
+   1.16
+  ]
+ }
 }

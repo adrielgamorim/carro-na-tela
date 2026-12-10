@@ -9085,28 +9085,6 @@
  "KAHENA\nmoto:125 TOP": null,
  "KAHENA\nmoto:250 DUAL": null,
  "KAHENA\nmoto:250": null,
- "BYD\neT3": {
-  "id": "wikipedia:en:BYD M3",
-  "label": "BYD M3",
-  "wikipedia": "https://en.wikipedia.org/wiki/BYD_M3",
-  "image": {
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/BYD_M3_DM_01_--_Auto_China_--_2014-04-23.jpg/500px-BYD_M3_DM_01_--_Auto_China_--_2014-04-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:BYD_M3_DM_01_--_Auto_China_--_2014-04-23.jpg",
-   "artist": "Navigator84",
-   "license": "CC BY-SA 3.0"
-  }
- },
- "MG\n550": {
-  "id": "wikipedia:en:Roewe 550",
-  "label": "Roewe 550",
-  "wikipedia": "https://en.wikipedia.org/wiki/Roewe_550",
-  "image": {
-   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Roewe_550_facelift_01_China_2014-05-01.jpg/500px-Roewe_550_facelift_01_China_2014-05-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "page": "https://commons.wikimedia.org/wiki/File:Roewe_550_facelift_01_China_2014-05-01.jpg",
-   "artist": "Navigator84",
-   "license": "CC BY-SA 4.0"
-  }
- },
  "HONDA\nmoto:CG 160": {
   "id": "commons:Belo Horizonte (December 2024) 622.jpg",
   "label": "Honda CG 160",
@@ -9149,5 +9127,27 @@
  "GREEN\nSAFARI": null,
  "GREEN\nmoto:SAFARI 150": null,
  "PEUGEOT\nZENITH": null,
- "HONDA\nCH": null
+ "HONDA\nCH": null,
+ "BYD\neT3": {
+  "id": "wikipedia:en:BYD M3",
+  "label": "BYD M3",
+  "wikipedia": "https://en.wikipedia.org/wiki/BYD_M3",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/BYD_M3_DM_01_--_Auto_China_--_2014-04-23.jpg/500px-BYD_M3_DM_01_--_Auto_China_--_2014-04-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:BYD_M3_DM_01_--_Auto_China_--_2014-04-23.jpg",
+   "artist": "Navigator84",
+   "license": "CC BY-SA 3.0"
+  }
+ },
+ "MG\n550": {
+  "id": "wikipedia:en:Roewe 550",
+  "label": "Roewe 550",
+  "wikipedia": "https://en.wikipedia.org/wiki/Roewe_550",
+  "image": {
+   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Roewe_550_facelift_01_China_2014-05-01.jpg/500px-Roewe_550_facelift_01_China_2014-05-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "page": "https://commons.wikimedia.org/wiki/File:Roewe_550_facelift_01_China_2014-05-01.jpg",
+   "artist": "Navigator84",
+   "license": "CC BY-SA 4.0"
+  }
+ }
 }
